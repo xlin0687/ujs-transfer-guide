@@ -1,0 +1,213 @@
+{
+  "checkedAt": "2026-10-21T14:40:21.335Z",
+  "mode": "preparation-only",
+  "performed": {
+    "built": false,
+    "archived": false,
+    "imageExported": false,
+    "deployed": false,
+    "modelCalled": false
+  },
+  "readyForSourcePackaging": true,
+  "containerBuildVerified": false,
+  "environment": {
+    "node": "v24.14.0",
+    "docker": null,
+    "compose": null
+  },
+  "content": {
+    "sourcePlans": 94,
+    "visiblePlans": 89,
+    "courseRecords": 8815,
+    "publicPdfs": 94,
+    "sourcePackageFiles": 367,
+    "sourcePackageMiB": 57.93
+  },
+  "localConfiguration": {
+    "rootEnvPresent": false,
+    "webEnvPresent": true
+  },
+  "sourceSelection": [
+    "Dockerfile",
+    "compose.yaml",
+    ".dockerignore",
+    ".gitignore",
+    ".env.example",
+    "README.md",
+    "docs/packaging-preparation.md",
+    "pyfa_json",
+    "web/package.json",
+    "web/server.mjs",
+    "web/README.md",
+    "web/.env.example",
+    "web/.gitignore",
+    "web/src",
+    "web/scripts",
+    "web/tests",
+    "web/public"
+  ],
+  "checks": [
+    {
+      "name": "必需文件：Dockerfile",
+      "passed": true,
+      "detail": "Dockerfile"
+    },
+    {
+      "name": "必需文件：compose.yaml",
+      "passed": true,
+      "detail": "compose.yaml"
+    },
+    {
+      "name": "必需文件：.dockerignore",
+      "passed": true,
+      "detail": ".dockerignore"
+    },
+    {
+      "name": "必需文件：.env.example",
+      "passed": true,
+      "detail": ".env.example"
+    },
+    {
+      "name": "必需文件：pyfa_json",
+      "passed": true,
+      "detail": "pyfa_json"
+    },
+    {
+      "name": "必需文件：web/package.json",
+      "passed": true,
+      "detail": "web/package.json"
+    },
+    {
+      "name": "必需文件：web/server.mjs",
+      "passed": true,
+      "detail": "web/server.mjs"
+    },
+    {
+      "name": "必需文件：web/src/index.html",
+      "passed": true,
+      "detail": "web/src/index.html"
+    },
+    {
+      "name": "必需文件：web/src/prompts.js",
+      "passed": true,
+      "detail": "web/src/prompts.js"
+    },
+    {
+      "name": "必需文件：web/src/ask-context.js",
+      "passed": true,
+      "detail": "web/src/ask-context.js"
+    },
+    {
+      "name": "必需文件：web/scripts/build.mjs",
+      "passed": true,
+      "detail": "web/scripts/build.mjs"
+    },
+    {
+      "name": "必需文件：web/public/data/catalog.json",
+      "passed": true,
+      "detail": "web/public/data/catalog.json"
+    },
+    {
+      "name": "必需文件：web/public/data/courses.json",
+      "passed": true,
+      "detail": "web/public/data/courses.json"
+    },
+    {
+      "name": "必需文件：web/public/files/physics-lab-transfer-2026.docx",
+      "passed": true,
+      "detail": "web/public/files/physics-lab-transfer-2026.docx"
+    },
+    {
+      "name": "Node.js 满足最低版本",
+      "passed": true,
+      "detail": "v24.14.0"
+    },
+    {
+      "name": "运行时无需额外 npm 依赖",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "源码相对模块引用完整",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "首页引用的本地资源完整",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "随源码附带的培养方案数据完整",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "随源码附带的培养方案 PDF 完整",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "原始结构化方案数量与数据目录一致",
+      "passed": true,
+      "detail": {
+        "raw": 94,
+        "bundled": 94
+      }
+    },
+    {
+      "name": "公开资源不含环境配置或私钥文件",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Docker 上下文排除开发记录与真实配置",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "当前静态构建不含环境配置或私钥文件",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "建议交付文件清单不含真实配置和私钥",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "warnings": [
+    {
+      "code": "STALE_LOCAL_DIST",
+      "message": "当前预览构建有旧文件。交付源码不带 web/dist；Docker 会在干净镜像内重建。",
+      "files": [
+        "flow-rework-v2.html",
+        "flow-rework.html",
+        "replacement.css",
+        "replacement.js"
+      ]
+    },
+    {
+      "code": "DOCKER_NOT_AVAILABLE",
+      "message": "当前环境未检测到可用的 Docker / Compose；尚未验证镜像构建与容器启动。"
+    },
+    {
+      "code": "COMPOSE_ENV_NOT_CONFIGURED",
+      "message": "现有本地配置位于 web/.env，根目录 Compose 不会自动读取它。目标环境需使用根目录 .env；交付只带空白模板。"
+    }
+  ],
+  "preparationValidation": {
+    "unitTests": {
+      "total": 84,
+      "passed": 84,
+      "command": "node --test tests/*.test.mjs",
+      "cwd": "web"
+    },
+    "isolatedApiChecks": {
+      "total": 18,
+      "passed": 18,
+      "command": "node web/scripts/api-check.cjs",
+      "externalModelCalls": false
+    }
+  }
+}

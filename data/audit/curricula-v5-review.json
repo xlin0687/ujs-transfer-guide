@@ -1,0 +1,41 @@
+{
+  "date": "2026-10-19",
+  "version": "v5",
+  "plans": 94,
+  "structural_findings": {},
+  "checks": {
+    "新能源科学与工程": true,
+    "储能科学与工程": true,
+    "会计学体育": true,
+    "机械设计制造及其自动化体育": true,
+    "食品科学与工程体育": true,
+    "食品质量与安全体育": true,
+    "化学12": true,
+    "人力16.5与14": true,
+    "智能52.5及170": true,
+    "智能说明完整": true,
+    "国贸子组": true,
+    "吴班实践": true,
+    "吴班专业": true,
+    "能源必修及方向": true,
+    "能源28/5/5及4/2/2": true,
+    "能源学科交叉子组同步": false,
+    "药学五子组及父组20": true
+  },
+  "focused_remaining": {
+    "plan": "能源与动力工程",
+    "group": "G06",
+    "parent_member_count": 28,
+    "child_member_count": 20,
+    "missing_child_ids": [
+      "R0094",
+      "R0095",
+      "R0096",
+      "R0097",
+      "R0098",
+      "R0099",
+      "R0100",
+      "R0101"
+    ]
+  }
+}

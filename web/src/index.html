@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f8fc">
+  <meta name="description" content="江苏大学转专业流程、专业课程查询与课程对比工具。没有全年排名，也可以提前做好准备。">
+  <title>江大转专业指北 · 江苏大学转专业工具</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <script>try{const t=localStorage.getItem('zhuanxiang-glass-theme');document.documentElement.dataset.theme=t==='light'||t==='dark'?t:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}catch{document.documentElement.dataset.theme='light'}</script>
+  <link rel="stylesheet" href="./glass.css">
+  <link rel="stylesheet" href="./compare-replacements.css">
+  <link rel="stylesheet" href="./flow.css">
+  <link rel="stylesheet" href="./physics-lab-replacement.css">
+  <link rel="stylesheet" href="./downgrade-reference.css">
+  <link rel="stylesheet" href="./transfer-categories.css">
+  <link rel="stylesheet" href="./plan-details.css">
+  <link rel="stylesheet" href="./assistant.css">
+  <link rel="stylesheet" href="./announcement.css">
+  <link rel="stylesheet" href="./preparation.css">
+  <script type="module" src="./theme.js"></script>
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <header class="header"><div class="header-inner">
+    <a class="brand" href="#/flow" aria-label="江大转专业指北首页"><span class="brand-symbol" aria-hidden="true">↗</span><span>江大转专业指北<small>江苏大学 · 转专业工具</small></span></a>
+    <nav aria-label="主导航">
+      <a href="#/flow" data-nav="flow">转专业流程</a><a href="#/majors" data-nav="majors">专业与课程</a><a href="#/compare" data-nav="compare">课程对比</a><a href="#/sources" data-nav="sources">官方资料</a>
+    </nav>
+<div class="profile-shortcuts"><button class="my-major-open" id="my-major-open" type="button" data-edit-major disabled>我的专业 <span class="my-major-indicator">设置</span></button><button class="my-major-open" id="target-major-open" type="button" data-edit-target-major disabled>目标专业 <span class="my-major-indicator">设置</span></button></div>
+    <a href="#/saved" class="saved-link" id="saved-link">我的收藏 <span id="saved-count">0</span></a>
+    <div class="header-tools">
+      <div class="theme-switch" role="group" aria-label="页面主题"><button class="theme-button" type="button" data-theme-choice="light" aria-label="浅色" title="浅色主题" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button><button class="theme-button" type="button" data-theme-choice="dark" aria-label="深色" title="深色主题" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20.5 14.5A9 9 0 0 1 9.5 3.5a9 9 0 1 0 11 11Z"/></svg></button></div>
+      <button class="announcement-open" id="announcement-open" type="button" aria-label="公告与使用方法" title="公告与使用方法" aria-haspopup="dialog" aria-controls="welcome-dialog" aria-expanded="false" disabled><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-8 4H3v6h4l8 4V5Z M7 15l2 6h3l-2-4.5 M19 8a7 7 0 0 1 0 8 M18 11a2 2 0 0 1 0 2"/></svg></button>
+    </div>
+  </div></header>
+  <main id="main" tabindex="-1"><div class="loading" role="status">正在载入专业资料…</div></main>
+  <footer class="footer"><div><a class="footer-brand" href="#/flow">江大转专业指北</a><span>让每一次选择，都有据可依。</span></div><p>学生制作的辅助工具 · 具体申请与学分认定以学校审核为准</p><a href="https://www.ujs.edu.cn/" target="_blank" rel="noopener noreferrer">江苏大学官网 ↗</a></footer>
+  <button class="assistant-launch" id="assistant-launch" aria-haspopup="dialog" aria-controls="assistant" aria-expanded="false"><span class="assistant-launch-mark" aria-hidden="true">AI</span><span>AI助手</span></button>
+  <dialog id="assistant" aria-labelledby="assistant-title">
+    <header class="assistant-header">
+      <div class="assistant-heading-row">
+        <span class="assistant-avatar" aria-hidden="true">AI</span>
+        <div class="assistant-heading-copy"><h2 id="assistant-title">AI助手</h2><p>专业选择、课程衔接与申请准备</p></div>
+        <div class="assistant-header-actions"><button type="button" id="assistant-reset" title="清空当前对话">新对话</button><button type="button" id="assistant-close" aria-label="关闭AI助手">×</button></div>
+      </div>
+      <div class="assistant-page-context"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 3h10l4 4v14H5Z M14 3v5h5 M8 12h8 M8 16h5"/></svg><span id="assistant-context">结合当前页面回答</span></div>
+    </header>
+    <div class="assistant-scroll" id="assistant-scroll">
+      <section class="assistant-welcome" aria-label="开始对话">
+        <h3>从你最在意的问题开始</h3><p>选专业、准备考核，或整理转入后的课程问题。把你的想法说给我听。</p>
+        <div class="suggestions">
+          <button type="button" data-ask="我不确定自己是不是真的想转专业，该怎么判断？"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 3v18M3 12h18 M4.5 4.5 19.5 19.5M4.5 19.5 19.5 4.5"/></svg><span>还没确定，要不要转专业？</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></button>
+          <button type="button" data-ask="转专业面试一般会问什么，怎么准备？"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 2v6m8-6v6M4 11h16m-11 4h6"/></svg><span>笔试和面试，该怎么准备？</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></button>
+          <button type="button" data-ask="课程名字相同，就能直接认定学分吗？"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 4h7l2 2 2-2h7v16h-7l-2 2-2-2H3ZM12 6v16"/></svg><span>已修课程，转过去能认吗？</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></button>
+        </div>
+      </section>
+      <div id="assistant-result" role="log" aria-label="与AI助手的对话" aria-live="polite" aria-relevant="additions text"></div>
+    </div>
+    <form id="ask-form">
+      <label for="ask-input" class="assistant-visually-hidden">你的问题</label>
+      <div class="assistant-composer"><textarea id="ask-input" maxlength="1200" rows="2" placeholder="说说你现在的问题或想法…" required></textarea><div class="assistant-composer-footer"><span id="assistant-character-count">0 / 1200</span><button type="button" id="assistant-stop" hidden>停止回答</button><button class="assistant-send" type="submit" disabled><span>发送</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></button></div></div>
+      <div class="assistant-composer-note"><span>重要事项请结合学校正式通知确认</span><span class="keyboard-note">Enter 发送，Shift + Enter 换行</span></div>
+    </form>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <dialog id="my-major-dialog" aria-labelledby="my-major-title"><div class="dialog-heading"><div><span class="eyebrow">为每次比较省一步</span><h2 id="my-major-title">设置我的专业</h2></div><button class="icon-btn" id="my-major-close" type="button" aria-label="关闭我的专业设置">×</button></div><p class="muted profile-note">选择你正在就读的学院和专业。之后比较会默认带入，也可以在比较时临时调整。</p><form id="my-major-form"><label>所在学院<select id="profile-college"></select></label><label>我的专业<select id="profile-plan" required></select></label><p class="local-hint">仅保存在当前浏览器，可随个人记录导出备份。</p><div class="profile-actions"><button type="button" class="text-link" id="my-major-clear">清除设置</button><button type="button" class="btn" id="my-major-cancel">取消</button><button type="submit" class="btn primary">保存我的专业</button></div></form></dialog>
+  <dialog id="target-major-dialog" aria-labelledby="target-major-title"><div class="dialog-heading"><div><span class="eyebrow">为每次比较省一步</span><h2 id="target-major-title">设置目标专业</h2></div><button class="icon-btn" id="target-major-close" type="button" aria-label="关闭目标专业设置">×</button></div><p class="muted profile-note">选择你决定转入的学院和专业。之后比较会默认带入这个目标，也可以在比较时临时调整。</p><form id="target-major-form"><label>目标学院<select id="target-profile-college"></select></label><label>目标专业<select id="target-profile-plan" required></select></label><p class="local-hint">仅保存在当前浏览器，可随个人记录导出备份。</p><div class="profile-actions"><button type="button" class="text-link" id="target-major-clear">清除设置</button><button type="button" class="btn" id="target-major-cancel">取消</button><button type="submit" class="btn primary">保存目标专业</button></div></form></dialog>
+  <dialog id="welcome-dialog" aria-labelledby="welcome-title" aria-describedby="welcome-description">
+    <header class="welcome-heading"><div><span class="welcome-label">江大转专业指北 · 网站公告</span><h2 id="welcome-title" tabindex="-1" autofocus>如何使用</h2></div><button class="icon-btn" id="welcome-close" type="button" aria-label="关闭公告">×</button></header>
+    <div class="welcome-scroll">
+      <p id="welcome-description" class="welcome-intro">欢迎使用江大转专业指北喵！在这里，你可以寻找心仪的专业、了解转专业的完整流程，也可以对比课程、查询资料，为自己的选择多做一点准备。快来试试吧！</p>
+      <ol class="welcome-guide">
+        <li><div><h3>先设置我的专业</h3><p>第一次来的同学，请先设置自己目前就读的专业，之后进行课程对比时，就会自动带入你的原专业。如果还没想好转去哪里，可以先到<a href="#/majors">「专业与课程」</a>逛一逛，看看各个专业到底学什么，把感兴趣的专业收藏起来。</p><div class="welcome-major-prompt"><span id="welcome-major-icon" aria-hidden="true"></span><div><h4 id="welcome-major-title">先选择你现在就读的专业</h4><p id="welcome-major-description">点击底部「选择我的专业」，之后也可以随时从顶部更改。</p></div></div></div></li>
+        <li><div><h3>了解目标专业，对比课程</h3><p>已经有心仪专业的同学，可以在专业详情中查看课程安排、转专业考试科目及相关说明，再到<a href="#/compare?mode=personal">「课程对比」</a>中选择目标专业，<strong>勾选自己已经修读且通过的课程</strong>，预估待修课程和学分。还可以结合<a href="#/downgrade-reference">「往年降级参考」</a>了解相近的转专业案例，提前考虑补修压力与降级风险。</p><p class="welcome-caution">具体补修要求和转入年级，仍由转入学院审核确定噢。</p></div></li>
+        <li><div><h3>做好决定，就开始准备</h3><p>首先，要把目前所在专业的课程学好。如果通过一年级Ⅰ类申请转专业，第一学年必修课平均学分绩点排名需要进入<strong>专业前50%</strong>，以学院公布的正式排名为准；其他申请类型的条件，可以在<a href="#/flow">「转专业流程」</a>中查看。</p></div></li>
+        <li><div><h3>准备笔试和面试</h3><p>可以先在<a href="#/flow">「转专业流程」</a>中查看考核准备建议，再结合目标专业详情中的考试范围、题型和参考教材安排复习。计算机笔试的复习资料，可以到<a href="#/preparation">「笔试备考资料」</a>中查看。具体考核要求与时间，请留意当年学校和学院的正式通知。有疑问时，也可以点开右下角的<button class="welcome-inline-button" id="welcome-open-assistant" type="button">「AI助手」</button>聊一聊。</p></div></li>
+      </ol>
+      <p class="welcome-wish"><span aria-hidden="true">✦</span> 最后，祝大家都能找到适合自己的方向，转专业顺利喵！</p>
+      <p class="welcome-local-note">专业设置、收藏和个人课程记录保存在当前浏览器，可在<a href="#/saved">「我的收藏」</a>中导出备份。</p>
+    </div>
+    <footer class="welcome-actions"><button class="btn primary" id="welcome-choose-major" type="button"><span>选择我的专业</span></button><button class="text-link" id="welcome-skip" type="button">先逛一逛</button></footer>
+  </dialog>
+</body>
+</html>

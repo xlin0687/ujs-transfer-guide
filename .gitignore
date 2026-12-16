@@ -1,0 +1,27 @@
+# 构建产物与测试结果
+web/dist/
+web/test-results/
+**/node_modules/
+
+# 本地配置（可能含模型密钥）
+.env
+web/.env
+
+# 运行日志与临时文件
+*.log
+tmp/
+
+# 本机生成/交付产物（体积大，不入库）
+outputs/
+pyfa_json_v1_backup/
+
+# 与 web/public 重复的原始资料（仓库只保留网页内的公开副本）
+培养方案/
+转专业相关文件/备考资料/
+
+# 开发工具与编辑器记录
+.workbuddy/
+.workbuddy-ai/
+**/.openai/
+__pycache__/
+*.pyc

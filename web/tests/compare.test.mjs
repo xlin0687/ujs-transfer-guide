@@ -1,0 +1,16 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { comparePlans, electiveProgress } from '../src/compare.js';
+const course=(id,changes={})=>({id,kind:'课程',code:'00123456',name:'课程A',credits:2,hours:32,weeks:null,semester:1,nature:'必修',...changes});
+const plan=(courses,groups=[])=>({courses,groups});
+test('unknown hours do not establish direct correspondence',()=>{const r=comparePlans(plan([course('s',{hours:null})]),plan([course('t')]));assert.equal(r.pending.length,1);assert.equal(r.matched.length,0);assert.equal(r.missingRequiredCredits,2);});
+test('same name with different codes remains pending',()=>{const r=comparePlans(plan([course('s',{code:'other'})]),plan([course('t')]));assert.equal(r.pending.length,1);});
+test('same code is preserved as a string, not inferred from names',()=>{const r=comparePlans(plan([course('s')]),plan([course('t')]));assert.equal(r.matched.length,1);assert.equal(r.missingRequiredCredits,0);});
+test('one passed course cannot satisfy two target requirements',()=>{const r=comparePlans(plan([course('s')]),plan([course('t1'),course('t2')]));assert.equal(r.matched.length,1);assert.equal(r.missing.length,1);});
+test('personal mode never assumes all planned courses were passed',()=>{const r=comparePlans(plan([course('s')]),plan([course('t')]),{passedIds:[]});assert.equal(r.matched.length,0);assert.equal(r.missingRequiredCredits,2);});
+test('first year excludes future and unknown-term target courses',()=>{const r=comparePlans(plan([]),plan([course('t',{semester:3}),course('u',{semester:null})]));assert.equal(r.rows.length,0);assert.equal(r.unknownTerm.length,1);});
+test('extra original credits cannot subtract from target requirements',()=>{const r=comparePlans(plan([course('s',{code:'other',name:'其他课',credits:10})]),plan([course('t')]));assert.equal(r.extra.length,1);assert.equal(r.missingRequiredCredits,2);});
+test('elective pool uses minimum group requirement and caps satisfied credits',()=>{const target=plan([course('t',{nature:'选修'})],[{'组编号':'G1','包含课程':['00123456'],'最低学分':1,'完整选择规则':'选修1学分'}]);const r=comparePlans(plan([course('s')]),target);const g=electiveProgress(target,r)[0];assert.equal(g.satisfied,1);assert.equal(g.remaining,0);assert.equal(r.missingRequiredCredits,0);});
+test('directional elective groups stay out of precise aggregation',()=>{const target=plan([], [{'组编号':'G1','包含课程':['00123456'],'最低学分':2,'完整选择规则':'每个模块各选2学分'}]);assert.equal(electiveProgress(target,{matched:[]})[0].simple,false);});
+test('practice weeks are not silently treated as classroom hours',()=>{const r=comparePlans(plan([course('s',{weeks:1,hours:null})]),plan([course('t',{weeks:2,hours:null})]));assert.equal(r.matched.length,0);assert.equal(r.pending.length,1);});
+test('a course cannot contribute the same credits to two elective groups',()=>{const g={'包含课程':['00123456'],'最低学分':2,'完整选择规则':'选修2学分'};const target=plan([course('t',{nature:'选修'})],[{...g,'组编号':'G1'},{...g,'组编号':'G2'}]);const progress=electiveProgress(target,comparePlans(plan([course('s')]),target));assert.equal(progress[0].satisfied,2);assert.equal(progress[1].satisfied,0);});

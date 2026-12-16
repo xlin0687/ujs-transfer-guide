@@ -1,0 +1,16 @@
+{
+  "name": "ujs-transfer-guide",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node --env-file-if-exists=.env server.mjs",
+    "dev": "node scripts/build.mjs && node --env-file-if-exists=.env server.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "package:check": "node scripts/package-preflight.mjs"
+  }
+}

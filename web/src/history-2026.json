@@ -1,0 +1,712 @@
+{
+  "year": 2026,
+  "asOf": "2026-07-01 00:00",
+  "source": "2026江苏大学转专业数据.xlsx",
+  "sheet": "全部专业详情",
+  "rows": [
+    {
+      "rank": 1,
+      "college": "能源与动力工程学院",
+      "name": "能源与动力工程",
+      "applicants": 227,
+      "places": 112,
+      "sourceRow": 2
+    },
+    {
+      "rank": 2,
+      "college": "汽车与交通工程学院",
+      "name": "车辆工程",
+      "applicants": 209,
+      "places": 83,
+      "sourceRow": 3
+    },
+    {
+      "rank": 3,
+      "college": "机械工程学院",
+      "name": "机械电子工程",
+      "applicants": 143,
+      "places": 39,
+      "sourceRow": 4
+    },
+    {
+      "rank": 4,
+      "college": "汽车与交通工程学院",
+      "name": "新能源汽车工程",
+      "applicants": 107,
+      "places": 45,
+      "sourceRow": 5
+    },
+    {
+      "rank": 5,
+      "college": "电气信息工程学院",
+      "name": "电气工程及其自动化",
+      "applicants": 100,
+      "places": 61,
+      "sourceRow": 6
+    },
+    {
+      "rank": 6,
+      "college": "机械工程学院",
+      "name": "智能制造工程",
+      "applicants": 88,
+      "places": 36,
+      "sourceRow": 7
+    },
+    {
+      "rank": 7,
+      "college": "机械工程学院",
+      "name": "机械设计制造及其自动化",
+      "applicants": 83,
+      "places": 83,
+      "sourceRow": 8
+    },
+    {
+      "rank": 8,
+      "college": "临床医学与医学检验学院",
+      "name": "临床医学",
+      "applicants": 81,
+      "places": 83,
+      "sourceRow": 9
+    },
+    {
+      "rank": 9,
+      "college": "财经学院",
+      "name": "会计学",
+      "applicants": 77,
+      "places": 45,
+      "sourceRow": 10
+    },
+    {
+      "rank": 10,
+      "college": "电气信息工程学院",
+      "name": "自动化",
+      "applicants": 68,
+      "places": 53,
+      "sourceRow": 11
+    },
+    {
+      "rank": 11,
+      "college": "能源与动力工程学院",
+      "name": "新能源科学与工程",
+      "applicants": 67,
+      "places": 33,
+      "sourceRow": 12
+    },
+    {
+      "rank": 12,
+      "college": "文学院",
+      "name": "汉语言文学",
+      "applicants": 62,
+      "places": 20,
+      "sourceRow": 13
+    },
+    {
+      "rank": 13,
+      "college": "法学院",
+      "name": "法学",
+      "applicants": 59,
+      "places": 45,
+      "sourceRow": 14
+    },
+    {
+      "rank": 14,
+      "college": "农业工程学院",
+      "name": "农业机械化及其自动化",
+      "applicants": 58,
+      "places": 36,
+      "sourceRow": 15
+    },
+    {
+      "rank": 15,
+      "college": "智能科学与工程学院",
+      "name": "测控技术与仪器",
+      "applicants": 55,
+      "places": 21,
+      "sourceRow": 16
+    },
+    {
+      "rank": 16,
+      "college": "知识产权学院",
+      "name": "知识产权",
+      "applicants": 51,
+      "places": 18,
+      "sourceRow": 17
+    },
+    {
+      "rank": 17,
+      "college": "电气信息工程学院",
+      "name": "农业电气化",
+      "applicants": 50,
+      "places": 27,
+      "sourceRow": 18
+    },
+    {
+      "rank": 18,
+      "college": "农业工程学院",
+      "name": "农业智能装备工程",
+      "applicants": 41,
+      "places": 33,
+      "sourceRow": 19
+    },
+    {
+      "rank": 19,
+      "college": "电气信息工程学院",
+      "name": "电子信息工程",
+      "applicants": 36,
+      "places": 35,
+      "sourceRow": 20
+    },
+    {
+      "rank": 20,
+      "college": "能源与动力工程学院",
+      "name": "储能科学与工程",
+      "applicants": 33,
+      "places": 17,
+      "sourceRow": 21
+    },
+    {
+      "rank": 21,
+      "college": "临床医学与医学检验学院",
+      "name": "医学影像学",
+      "applicants": 27,
+      "places": 31,
+      "sourceRow": 22
+    },
+    {
+      "rank": 22,
+      "college": "马克思主义学院",
+      "name": "思想政治教育(师范)",
+      "applicants": 26,
+      "places": 20,
+      "sourceRow": 23
+    },
+    {
+      "rank": 23,
+      "college": "材料科学与工程学院",
+      "name": "材料类",
+      "applicants": 23,
+      "places": 48,
+      "sourceRow": 24
+    },
+    {
+      "rank": 24,
+      "college": "计算机科学与通信工程学院",
+      "name": "计算机科学与技术",
+      "applicants": 23,
+      "places": 30,
+      "sourceRow": 25
+    },
+    {
+      "rank": 25,
+      "college": "外国语学院",
+      "name": "英语(师范)",
+      "applicants": 19,
+      "places": 21,
+      "sourceRow": 26
+    },
+    {
+      "rank": 26,
+      "college": "财经学院",
+      "name": "统计学",
+      "applicants": 18,
+      "places": 18,
+      "sourceRow": 27
+    },
+    {
+      "rank": 27,
+      "college": "数学科学学院",
+      "name": "数据计算及应用",
+      "applicants": 17,
+      "places": 18,
+      "sourceRow": 28
+    },
+    {
+      "rank": 28,
+      "college": "未来技术学院",
+      "name": "氢能科学与工程",
+      "applicants": 16,
+      "places": 8,
+      "sourceRow": 29
+    },
+    {
+      "rank": 29,
+      "college": "文学院",
+      "name": "汉语言文学(师范)",
+      "applicants": 16,
+      "places": 21,
+      "sourceRow": 30
+    },
+    {
+      "rank": 30,
+      "college": "财经学院",
+      "name": "金融学",
+      "applicants": 16,
+      "places": 20,
+      "sourceRow": 31
+    },
+    {
+      "rank": 31,
+      "college": "设计艺术学院",
+      "name": "视觉传达设计",
+      "applicants": 15,
+      "places": 15,
+      "sourceRow": 32
+    },
+    {
+      "rank": 32,
+      "college": "数学科学学院",
+      "name": "数学与应用数学",
+      "applicants": 13,
+      "places": 11,
+      "sourceRow": 33
+    },
+    {
+      "rank": 33,
+      "college": "汽车与交通工程学院",
+      "name": "交通运输",
+      "applicants": 12,
+      "places": 20,
+      "sourceRow": 34
+    },
+    {
+      "rank": 34,
+      "college": "设计艺术学院",
+      "name": "数字媒体艺术",
+      "applicants": 12,
+      "places": 12,
+      "sourceRow": 35
+    },
+    {
+      "rank": 35,
+      "college": "计算机科学与通信工程学院",
+      "name": "信息安全",
+      "applicants": 12,
+      "places": 26,
+      "sourceRow": 36
+    },
+    {
+      "rank": 36,
+      "college": "物理与电子工程学院",
+      "name": "微电子科学与工程",
+      "applicants": 10,
+      "places": 18,
+      "sourceRow": 37
+    },
+    {
+      "rank": 37,
+      "college": "文学院",
+      "name": "汉语国际教育",
+      "applicants": 10,
+      "places": 18,
+      "sourceRow": 38
+    },
+    {
+      "rank": 38,
+      "college": "外国语学院",
+      "name": "英语",
+      "applicants": 10,
+      "places": 21,
+      "sourceRow": 39
+    },
+    {
+      "rank": 39,
+      "college": "食品科学与工程学院",
+      "name": "食品科学与工程类",
+      "applicants": 10,
+      "places": 63,
+      "sourceRow": 40
+    },
+    {
+      "rank": 40,
+      "college": "材料科学与工程学院",
+      "name": "材料成型及控制工程",
+      "applicants": 9,
+      "places": 27,
+      "sourceRow": 41
+    },
+    {
+      "rank": 41,
+      "college": "财经学院",
+      "name": "国际经济与贸易",
+      "applicants": 8,
+      "places": 30,
+      "sourceRow": 42
+    },
+    {
+      "rank": 42,
+      "college": "智能科学与工程学院",
+      "name": "智能科学与技术",
+      "applicants": 8,
+      "places": 21,
+      "sourceRow": 43
+    },
+    {
+      "rank": 43,
+      "college": "基础医学与公共卫生学院",
+      "name": "口腔医学",
+      "applicants": 7,
+      "places": 17,
+      "sourceRow": 44
+    },
+    {
+      "rank": 44,
+      "college": "计算机科学与通信工程学院",
+      "name": "软件工程",
+      "applicants": 7,
+      "places": 26,
+      "sourceRow": 45
+    },
+    {
+      "rank": 45,
+      "college": "化学化工学院",
+      "name": "化学工程与工艺",
+      "applicants": 6,
+      "places": 33,
+      "sourceRow": 46
+    },
+    {
+      "rank": 46,
+      "college": "低空技术学院",
+      "name": "工程力学",
+      "applicants": 6,
+      "places": 9,
+      "sourceRow": 47
+    },
+    {
+      "rank": 47,
+      "college": "数学科学学院",
+      "name": "数学与应用数学(师范)",
+      "applicants": 6,
+      "places": 27,
+      "sourceRow": 48
+    },
+    {
+      "rank": 48,
+      "college": "管理学院",
+      "name": "信息管理与信息系统",
+      "applicants": 5,
+      "places": 17,
+      "sourceRow": 49
+    },
+    {
+      "rank": 49,
+      "college": "电气信息工程学院",
+      "name": "机器人工程",
+      "applicants": 5,
+      "places": 11,
+      "sourceRow": 50
+    },
+    {
+      "rank": 50,
+      "college": "材料科学与工程学院",
+      "name": "金属材料工程",
+      "applicants": 5,
+      "places": 27,
+      "sourceRow": 51
+    },
+    {
+      "rank": 51,
+      "college": "管理学院",
+      "name": "公共事业管理",
+      "applicants": 4,
+      "places": 17,
+      "sourceRow": 52
+    },
+    {
+      "rank": 52,
+      "college": "管理学院",
+      "name": "工业工程",
+      "applicants": 4,
+      "places": 17,
+      "sourceRow": 53
+    },
+    {
+      "rank": 53,
+      "college": "物理与电子工程学院",
+      "name": "物理学(师范)",
+      "applicants": 4,
+      "places": 26,
+      "sourceRow": 54
+    },
+    {
+      "rank": 54,
+      "college": "设计艺术学院",
+      "name": "产品设计",
+      "applicants": 3,
+      "places": 15,
+      "sourceRow": 55
+    },
+    {
+      "rank": 55,
+      "college": "管理学院",
+      "name": "人力资源管理",
+      "applicants": 3,
+      "places": 19,
+      "sourceRow": 56
+    },
+    {
+      "rank": 56,
+      "college": "机械工程学院",
+      "name": "光电信息科学与工程",
+      "applicants": 3,
+      "places": 30,
+      "sourceRow": 57
+    },
+    {
+      "rank": 57,
+      "college": "环境与安全工程学院",
+      "name": "安全工程",
+      "applicants": 3,
+      "places": 30,
+      "sourceRow": 58
+    },
+    {
+      "rank": 58,
+      "college": "设计艺术学院",
+      "name": "工业设计",
+      "applicants": 3,
+      "places": 9,
+      "sourceRow": 59
+    },
+    {
+      "rank": 59,
+      "college": "计算机科学与通信工程学院",
+      "name": "物联网工程",
+      "applicants": 3,
+      "places": 25,
+      "sourceRow": 60
+    },
+    {
+      "rank": 60,
+      "college": "药学院",
+      "name": "药学类",
+      "applicants": 3,
+      "places": 46,
+      "sourceRow": 61
+    },
+    {
+      "rank": 61,
+      "college": "汽车与交通工程学院",
+      "name": "交通工程",
+      "applicants": 2,
+      "places": 18,
+      "sourceRow": 62
+    },
+    {
+      "rank": 62,
+      "college": "管理学院",
+      "name": "信息管理与信息系统(与智能制造工程双学士学位培养项目)",
+      "applicants": 2,
+      "places": 9,
+      "sourceRow": 63
+    },
+    {
+      "rank": 63,
+      "college": "化学化工学院",
+      "name": "化学类",
+      "applicants": 2,
+      "places": 36,
+      "sourceRow": 64
+    },
+    {
+      "rank": 64,
+      "college": "临床医学与医学检验学院",
+      "name": "医学检验技术",
+      "applicants": 2,
+      "places": 34,
+      "sourceRow": 65
+    },
+    {
+      "rank": 65,
+      "college": "环境与安全工程学院",
+      "name": "环境工程(与工业工程双学士学位培养项目)",
+      "applicants": 2,
+      "places": 9,
+      "sourceRow": 66
+    },
+    {
+      "rank": 66,
+      "college": "电气信息工程学院",
+      "name": "电气工程及其自动化(中澳学分互认联合培养)",
+      "applicants": 2,
+      "places": 6,
+      "sourceRow": 67
+    },
+    {
+      "rank": 67,
+      "college": "计算机科学与通信工程学院",
+      "name": "通信工程",
+      "applicants": 2,
+      "places": 26,
+      "sourceRow": 68
+    },
+    {
+      "rank": 68,
+      "college": "材料科学与工程学院",
+      "name": "复合材料与工程",
+      "applicants": 1,
+      "places": 18,
+      "sourceRow": 69
+    },
+    {
+      "rank": 69,
+      "college": "管理学院",
+      "name": "工商管理",
+      "applicants": 1,
+      "places": 20,
+      "sourceRow": 70
+    },
+    {
+      "rank": 70,
+      "college": "环境与安全工程学院",
+      "name": "应急技术与管理",
+      "applicants": 1,
+      "places": 17,
+      "sourceRow": 71
+    },
+    {
+      "rank": 71,
+      "college": "外国语学院",
+      "name": "日语",
+      "applicants": 1,
+      "places": 9,
+      "sourceRow": 72
+    },
+    {
+      "rank": 72,
+      "college": "智能科学与工程学院",
+      "name": "智能建造",
+      "applicants": 1,
+      "places": 10,
+      "sourceRow": 73
+    },
+    {
+      "rank": 73,
+      "college": "管理学院",
+      "name": "物流管理",
+      "applicants": 1,
+      "places": 17,
+      "sourceRow": 74
+    },
+    {
+      "rank": 74,
+      "college": "环境与安全工程学院",
+      "name": "环境工程",
+      "applicants": 1,
+      "places": 18,
+      "sourceRow": 75
+    },
+    {
+      "rank": 75,
+      "college": "生物科学与技术学院",
+      "name": "生物技术",
+      "applicants": 1,
+      "places": 17,
+      "sourceRow": 76
+    },
+    {
+      "rank": 76,
+      "college": "设计艺术学院",
+      "name": "美术学(师范)",
+      "applicants": 1,
+      "places": 15,
+      "sourceRow": 77
+    },
+    {
+      "rank": 77,
+      "college": "计算机科学与通信工程学院",
+      "name": "计算机科学与技术(中澳学分互认联合培养)",
+      "applicants": 1,
+      "places": 5,
+      "sourceRow": 78
+    },
+    {
+      "rank": 78,
+      "college": "基础医学与公共卫生学院",
+      "name": "预防医学",
+      "applicants": 1,
+      "places": 10,
+      "sourceRow": 79
+    },
+    {
+      "rank": 79,
+      "college": "管理学院",
+      "name": "信息管理与信息系统(中美学分互认联合培养)",
+      "applicants": 0,
+      "places": 7,
+      "sourceRow": 80
+    },
+    {
+      "rank": 80,
+      "college": "药学院",
+      "name": "制药工程",
+      "applicants": 0,
+      "places": 20,
+      "sourceRow": 81
+    },
+    {
+      "rank": 81,
+      "college": "智能科学与工程学院",
+      "name": "土木工程",
+      "applicants": 0,
+      "places": 10,
+      "sourceRow": 82
+    },
+    {
+      "rank": 82,
+      "college": "能源与动力工程学院",
+      "name": "新能源科学与工程(中澳学分互认联合培养)",
+      "applicants": 0,
+      "places": 7,
+      "sourceRow": 83
+    },
+    {
+      "rank": 83,
+      "college": "材料科学与工程学院",
+      "name": "材料科学与工程(中英学分互认联合培养项目)",
+      "applicants": 0,
+      "places": 5,
+      "sourceRow": 84
+    },
+    {
+      "rank": 84,
+      "college": "环境与安全工程学院",
+      "name": "环保设备工程",
+      "applicants": 0,
+      "places": 17,
+      "sourceRow": 85
+    },
+    {
+      "rank": 85,
+      "college": "设计艺术学院",
+      "name": "环境设计",
+      "applicants": 0,
+      "places": 15,
+      "sourceRow": 86
+    },
+    {
+      "rank": 86,
+      "college": "生物科学与技术学院",
+      "name": "生物科学",
+      "applicants": 0,
+      "places": 18,
+      "sourceRow": 87
+    },
+    {
+      "rank": 87,
+      "college": "汽车与交通工程学院",
+      "name": "车辆工程(中美学分互认联合培养项目)",
+      "applicants": 0,
+      "places": 7,
+      "sourceRow": 88
+    },
+    {
+      "rank": 88,
+      "college": "财经学院",
+      "name": "金融学(中澳学分互认联合培养项目)",
+      "applicants": 0,
+      "places": 6,
+      "sourceRow": 89
+    }
+  ]
+}

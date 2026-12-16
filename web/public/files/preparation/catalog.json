@@ -1,0 +1,103 @@
+{
+  "updated": "2026-10-23",
+  "source": "同学分享的备考资料",
+  "files": [
+    {
+      "id": "computer-basics",
+      "title": "计算机基础练习题",
+      "section": "basics",
+      "description": "计算机基础与人工智能相关知识的练习题整理，适合复习知识点、查漏补缺。",
+      "format": "pdf",
+      "bytes": 762865,
+      "pages": 19,
+      "fileName": "计算机基础.pdf",
+      "url": "/files/preparation/computer-basics.pdf",
+      "sha256": "0c8a33a4a683b49d7a4d0ea67a4f7f687d2e8751939d93f74ac319fd60b41ecd"
+    },
+    {
+      "id": "c-programming-practice",
+      "title": "C语言实训练习资料",
+      "section": "basics",
+      "description": "C语言实训练习的扫描选编，可配合课程梳理基础知识，并进行程序阅读与编程练习。",
+      "note": "扫描件",
+      "format": "pdf",
+      "bytes": 46094377,
+      "pages": 124,
+      "fileName": "C语言程序设计.pdf",
+      "url": "/files/preparation/c-programming-practice.pdf",
+      "sha256": "c00fa10c91de23f392a061a3fafa089837e3c8f8b659a3c1279065325169ca0e"
+    },
+    {
+      "id": "c-pointers",
+      "title": "C语言指针专题",
+      "section": "topics",
+      "description": "围绕取地址、解引用、指针与数组及字符串等内容整理知识点，配有题目讲解。",
+      "format": "pdf",
+      "bytes": 504868,
+      "pages": 12,
+      "fileName": "C语言指针.pdf",
+      "url": "/files/preparation/c-pointers.pdf",
+      "sha256": "cf6e6c1e4a673ce3e9165a71ad75f6ee4814687382c499e1dd39bc0f459ee47a"
+    },
+    {
+      "id": "c-structs",
+      "title": "结构体专题",
+      "section": "topics",
+      "description": "梳理结构体定义、成员访问及相关用法，结合代码示例帮助复习。",
+      "format": "pdf",
+      "bytes": 254157,
+      "pages": 7,
+      "fileName": "结构体.pdf",
+      "url": "/files/preparation/c-structs.pdf",
+      "sha256": "40bb7be910766ecc27f28d06a6932b7abb9e1480aa04f2ac5183b87387e4830a"
+    },
+    {
+      "id": "c-algorithms",
+      "title": "C语言算法讲解",
+      "section": "topics",
+      "description": "从两数交换、数位拆分等基础算法入手，结合示例讲解常见编程思路。",
+      "format": "pdf",
+      "bytes": 309876,
+      "pages": 11,
+      "fileName": "算法讲解-最终版.pdf",
+      "url": "/files/preparation/c-algorithms.pdf",
+      "sha256": "6eb8860b4fbe44742e73c37627f55044f1907547730e258efc8e1134fa75671c"
+    },
+    {
+      "id": "c-algorithm-notes",
+      "title": "C语言算法练习讲义",
+      "section": "topics",
+      "description": "包含素数判断等算法的代码与讲解，可按知识点配合练习。",
+      "format": "pdf",
+      "bytes": 3778593,
+      "pages": 14,
+      "fileName": "算法讲义111.pdf",
+      "url": "/files/preparation/c-algorithm-notes.pdf",
+      "sha256": "1eb7ea660ec65f0403cf3551239b7a570e0ba3f5ef467f2e4cb193788cb246b1"
+    },
+    {
+      "id": "c-course-exams",
+      "title": "程序设计（C语言）课程试卷汇编",
+      "section": "practice",
+      "description": "收录多个学年的课程试卷及部分参考答案，供练习程序阅读、填空与编程等题型。",
+      "note": "课程试卷 · 扫描件",
+      "format": "pdf",
+      "bytes": 17059768,
+      "pages": 52,
+      "fileName": "程序设计C语言试卷-江苏大学试题（A卷）.pdf",
+      "url": "/files/preparation/c-course-exams.pdf",
+      "sha256": "e44df1522ab0d577297b19c7348da65a0b8697e0336a2d9fa3d8b231f9cca69b"
+    },
+    {
+      "id": "c-practice-answers",
+      "title": "C语言实训练习参考答案",
+      "section": "practice",
+      "description": "覆盖实验1至14的选择题、程序填空、程序阅读与改错参考答案，适合配合原实验书练习后核对。",
+      "format": "docx",
+      "bytes": 131519,
+      "fileName": "实训答案-修改版.docx",
+      "url": "/files/preparation/c-practice-answers.docx",
+      "sha256": "a793ed63c7bd51255762f21af496222e36a26878c45252efcb9b07b68b3b2430"
+    }
+  ]
+}

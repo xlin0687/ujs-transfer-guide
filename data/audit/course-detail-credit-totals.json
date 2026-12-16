@@ -1,0 +1,7997 @@
+{
+  "date": "2026-10-20",
+  "policy": "以课程明细为准；必修逐门求和，选修计课程明细表规定学分，互斥方向择一计算；分配表不参与计算。",
+  "planCount": 94,
+  "balancedCount": 94,
+  "resolvedAllocationCount": 27,
+  "unresolvedTotals": [],
+  "confirmedRules": [
+    "交通运输两个10学分组选一",
+    "产品设计指定九门课程池选修11学分，其余两门无最低要求",
+    "信息管理与信息系统忽略G06未标注要求，缺失课程代码留空"
+  ],
+  "plans": [
+    {
+      "id": "p-3f659b59d393",
+      "name": "临床医学",
+      "file": "临床医学专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 188,
+      "elective": 22,
+      "total": 210,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 42,
+          "elective": 10,
+          "total": 52,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 52.5,
+          "elective": 4,
+          "total": 56.5,
+          "requiredPages": [
+            6
+          ],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 60,
+          "elective": 4,
+          "total": 64,
+          "requiredPages": [
+            6,
+            7
+          ],
+          "electivePages": [
+            7
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 33.5,
+          "elective": 0,
+          "total": 33.5,
+          "requiredPages": [
+            7,
+            8
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            8
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 210,
+      "balanced": true,
+      "resolvedAllocationRecords": [
+        {
+          "kind": "resolved",
+          "type": "课程明细核算结果",
+          "description": "课程表『通识教育』非方向必修课程学分求和42.0，学分学时分配表该类别必修学分45；两表口径或原文数值存在差异",
+          "status": "已按课程明细核算",
+          "detail": "通识教育必修课程逐门合计 42 学分；分配表的 45 学分不用于网站统计。",
+          "impact": "已按课程明细重新核算，分配表的差异数值不参与计算。",
+          "pages": [
+            5
+          ],
+          "planName": "临床医学",
+          "url": "/pdfs/p-3f659b59d393.pdf",
+          "verifiedAt": "2026-10-19",
+          "calculatedAt": "2026-10-19",
+          "resolution": "course-details",
+          "computedCredits": 42,
+          "allocationCredits": 45,
+          "originalStatus": "待核对"
+        },
+        {
+          "kind": "resolved",
+          "type": "课程明细核算结果",
+          "description": "课程表『学科专业基础』非方向必修课程学分求和52.5，学分学时分配表该类别必修学分58；两表口径或原文数值存在差异",
+          "status": "已按课程明细核算",
+          "detail": "学科专业基础必修课程逐门合计 52.5 学分；分配表的 58 学分不用于网站统计。",
+          "impact": "已按课程明细重新核算，分配表的差异数值不参与计算。",
+          "pages": [
+            6
+          ],
+          "planName": "临床医学",
+          "url": "/pdfs/p-3f659b59d393.pdf",
+          "verifiedAt": "2026-10-19",
+          "calculatedAt": "2026-10-19",
+          "resolution": "course-details",
+          "computedCredits": 52.5,
+          "allocationCredits": 58,
+          "originalStatus": "待核对"
+        },
+        {
+          "kind": "resolved",
+          "type": "课程明细核算结果",
+          "description": "课程表『实验实践环节』非方向必修课程学分求和33.5，学分学时分配表该类别必修学分60；两表口径或原文数值存在差异",
+          "status": "已按课程明细核算",
+          "detail": "实验实践环节必修课程逐门合计 33.5 学分；分配表的 60 学分不用于网站统计。",
+          "impact": "已按课程明细重新核算，分配表的差异数值不参与计算。",
+          "pages": [
+            7,
+            8
+          ],
+          "planName": "临床医学",
+          "url": "/pdfs/p-3f659b59d393.pdf",
+          "verifiedAt": "2026-10-19",
+          "calculatedAt": "2026-10-19",
+          "resolution": "course-details",
+          "computedCredits": 33.5,
+          "allocationCredits": 60,
+          "originalStatus": "待核对"
+        }
+      ]
+    },
+    {
+      "id": "p-03e842ae4d3c",
+      "name": "交通工程",
+      "file": "交通工程专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 136,
+      "elective": 34,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 61,
+          "elective": 10,
+          "total": 71,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 22,
+          "elective": 10,
+          "total": 32,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 16,
+          "elective": 10,
+          "total": 26,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 37,
+          "elective": 0,
+          "total": 37,
+          "requiredPages": [
+            5,
+            6
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-ebe371c46c4a",
+      "name": "交通运输",
+      "file": "交通运输专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 137,
+      "elective": 33,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 60,
+          "elective": 10,
+          "total": 70,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 27.5,
+          "elective": 8,
+          "total": 35.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 16,
+          "elective": 10,
+          "total": 26,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 33.5,
+          "elective": 1,
+          "total": 34.5,
+          "requiredPages": [
+            5,
+            6
+          ],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-54e58e0d7add",
+      "name": "产品设计",
+      "file": "产品设计专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 124,
+      "elective": 36,
+      "total": 160,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 36.5,
+          "elective": 10,
+          "total": 46.5,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            3
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 34.5,
+          "elective": 5,
+          "total": 39.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 23,
+          "elective": 6,
+          "total": 29,
+          "requiredPages": [
+            4,
+            5
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 30,
+          "elective": 11,
+          "total": 41,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 160,
+      "balanced": true,
+      "resolvedAllocationRecords": [
+        {
+          "kind": "resolved",
+          "type": "课程明细核算结果",
+          "description": "课程表『通识教育』非方向必修课程学分求和36.5，学分学时分配表该类别必修学分35.5；两表口径或原文数值存在差异",
+          "status": "已按课程明细核算",
+          "detail": "通识教育必修课程逐门合计 36.5 学分；分配表的 35.5 学分不用于网站统计。",
+          "impact": "已按课程明细重新核算，分配表的差异数值不参与计算。",
+          "pages": [
+            3
+          ],
+          "planName": "产品设计",
+          "url": "/pdfs/p-54e58e0d7add.pdf",
+          "verifiedAt": null,
+          "calculatedAt": "2026-10-19",
+          "resolution": "course-details",
+          "computedCredits": 36.5,
+          "allocationCredits": 35.5,
+          "originalStatus": "待核对"
+        }
+      ]
+    },
+    {
+      "id": "p-08b927182312",
+      "name": "人力资源管理",
+      "file": "人力资源管理专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 116,
+      "elective": 44,
+      "total": 160,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 48.5,
+          "elective": 10,
+          "total": 58.5,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            3
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 26,
+          "elective": 16,
+          "total": 42,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 16.5,
+          "elective": 14,
+          "total": 30.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 25,
+          "elective": 0,
+          "total": 25,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 160,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-33409dd50b93",
+      "name": "会计学",
+      "file": "会计学专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 122,
+      "elective": 38,
+      "total": 160,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 48.5,
+          "elective": 10,
+          "total": 58.5,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 17.5,
+          "elective": 12,
+          "total": 29.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 29,
+          "elective": 12,
+          "total": 41,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 27,
+          "elective": 0,
+          "total": 27,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 160,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-297bf9cfd28c",
+      "name": "信息安全",
+      "file": "信息安全专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 145,
+      "elective": 25,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 55,
+          "elective": 7,
+          "total": 62,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            3
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 28.5,
+          "elective": 6,
+          "total": 34.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 25.5,
+          "elective": 4,
+          "total": 29.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 36,
+          "elective": 4,
+          "total": 40,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": [
+        {
+          "kind": "resolved",
+          "type": "课程明细核算结果",
+          "description": "课程表『学科专业基础』非方向必修课程学分求和28.5，学分学时分配表该类别必修学分26.5；两表口径或原文数值存在差异",
+          "status": "已按课程明细核算",
+          "detail": "学科专业基础必修课程逐门合计 28.5 学分；分配表的 26.5 学分不用于网站统计。",
+          "impact": "已按课程明细重新核算，分配表的差异数值不参与计算。",
+          "pages": [
+            4
+          ],
+          "planName": "信息安全",
+          "url": "/pdfs/p-297bf9cfd28c.pdf",
+          "verifiedAt": null,
+          "calculatedAt": "2026-10-19",
+          "resolution": "course-details",
+          "computedCredits": 28.5,
+          "allocationCredits": 26.5,
+          "originalStatus": "待核对"
+        }
+      ]
+    },
+    {
+      "id": "p-d9b58e116f64",
+      "name": "信息管理与信息系统",
+      "file": "信息管理与信息系统专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 130.5,
+      "elective": 29.5,
+      "total": 160,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 48.5,
+          "elective": 10,
+          "total": 58.5,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            3
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 27.5,
+          "elective": 6,
+          "total": 33.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 26.5,
+          "elective": 9.5,
+          "total": 36,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 28,
+          "elective": 0,
+          "total": 28,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 160,
+      "balanced": true,
+      "resolvedAllocationRecords": [
+        {
+          "kind": "resolved",
+          "type": "课程明细核算结果",
+          "description": "课程表『实验实践环节』非方向必修课程学分求和28，学分学时分配表该类别必修学分27；两表口径或原文数值存在差异",
+          "status": "已按课程明细核算",
+          "detail": "实验实践环节必修课程逐门合计 28 学分；分配表的 27 学分不用于网站统计。",
+          "impact": "已按课程明细重新核算，分配表的差异数值不参与计算。",
+          "pages": [
+            5
+          ],
+          "planName": "信息管理与信息系统",
+          "url": "/pdfs/p-d9b58e116f64.pdf",
+          "verifiedAt": null,
+          "calculatedAt": "2026-10-19",
+          "resolution": "course-details",
+          "computedCredits": 28,
+          "allocationCredits": 27,
+          "originalStatus": "待核对"
+        }
+      ]
+    },
+    {
+      "id": "p-d7541309c822",
+      "name": "储能科学与工程",
+      "file": "储能科学与工程专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 150,
+      "elective": 20,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 60.5,
+          "elective": 10,
+          "total": 70.5,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 31.5,
+          "elective": 0,
+          "total": 31.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 13,
+          "elective": 6,
+          "total": 19,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 45,
+          "elective": 0,
+          "total": 45,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-82df9ac462de",
+      "name": "光电信息科学与工程",
+      "file": "光电信息科学与工程专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 137.5,
+      "elective": 32.5,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 59,
+          "elective": 10,
+          "total": 69,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 21.5,
+          "elective": 8.5,
+          "total": 30,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 14.5,
+          "elective": 10,
+          "total": 24.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 42.5,
+          "elective": 0,
+          "total": 42.5,
+          "requiredPages": [
+            5,
+            6
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-60c74aa3c453",
+      "name": "公共事业管理",
+      "file": "公共事业管理专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 116,
+      "elective": 44,
+      "total": 160,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 43.5,
+          "elective": 10,
+          "total": 53.5,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            3
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 29.5,
+          "elective": 16,
+          "total": 45.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 11,
+          "elective": 14,
+          "total": 25,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 32,
+          "elective": 0,
+          "total": 32,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 160,
+      "balanced": true,
+      "resolvedAllocationRecords": [
+        {
+          "kind": "resolved",
+          "type": "课程明细核算结果",
+          "description": "课程表『通识教育』非方向必修课程学分求和43.5，学分学时分配表该类别必修学分45.5；两表口径或原文数值存在差异",
+          "status": "已按课程明细核算",
+          "detail": "通识教育必修课程逐门合计 43.5 学分；分配表的 45.5 学分不用于网站统计。",
+          "impact": "已按课程明细重新核算，分配表的差异数值不参与计算。",
+          "pages": [
+            3
+          ],
+          "planName": "公共事业管理",
+          "url": "/pdfs/p-60c74aa3c453.pdf",
+          "verifiedAt": null,
+          "calculatedAt": "2026-10-19",
+          "resolution": "course-details",
+          "computedCredits": 43.5,
+          "allocationCredits": 45.5,
+          "originalStatus": "待核对"
+        }
+      ]
+    },
+    {
+      "id": "p-4d430188dc89",
+      "name": "公共事业管理",
+      "file": "公共事业管理（第二学士学位）专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 46,
+      "elective": 24,
+      "total": 70,
+      "rows": [
+        {
+          "category": "专业课程",
+          "required": 36,
+          "elective": 24,
+          "total": 60,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 10,
+          "elective": 0,
+          "total": 10,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 70,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-4eadf3ffccea",
+      "name": "农业智能装备工程",
+      "file": "农业智能装备工程专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 136,
+      "elective": 34,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 60.5,
+          "elective": 10,
+          "total": 70.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 25,
+          "elective": 10,
+          "total": 35,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 8,
+          "elective": 10,
+          "total": 18,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 42.5,
+          "elective": 0,
+          "total": 42.5,
+          "requiredPages": [
+            6
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            7
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-52aae8452bab",
+      "name": "农业机械化及其自动化",
+      "file": "农业机械化及其自动化专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 135.5,
+      "elective": 34.5,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 58.5,
+          "elective": 10,
+          "total": 68.5,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 29,
+          "elective": 13,
+          "total": 42,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 7,
+          "elective": 7.5,
+          "total": 14.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 41,
+          "elective": 0,
+          "total": 41,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-b6bd80fab23f",
+      "name": "农业电气化",
+      "file": "农业电气化专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 142,
+      "elective": 28,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 59,
+          "elective": 10,
+          "total": 69,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 26,
+          "elective": 8,
+          "total": 34,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 14.5,
+          "elective": 6,
+          "total": 20.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 42.5,
+          "elective": 0,
+          "total": 42.5,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": [
+        {
+          "kind": "resolved",
+          "type": "课程明细核算结果",
+          "description": "课程表『通识教育』非方向必修课程学分求和59.0，学分学时分配表该类别必修学分60.0；两表口径或原文数值存在差异",
+          "status": "已按课程明细核算",
+          "detail": "通识教育必修课程逐门合计 59 学分；分配表的 60 学分不用于网站统计。",
+          "impact": "已按课程明细重新核算，分配表的差异数值不参与计算。",
+          "pages": [
+            3
+          ],
+          "planName": "农业电气化",
+          "url": "/pdfs/p-b6bd80fab23f.pdf",
+          "verifiedAt": null,
+          "calculatedAt": "2026-10-19",
+          "resolution": "course-details",
+          "computedCredits": 59,
+          "allocationCredits": 60,
+          "originalStatus": "待核对"
+        }
+      ]
+    },
+    {
+      "id": "p-308e3f939bee",
+      "name": "冶金工程",
+      "file": "冶金工程专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 138,
+      "elective": 32,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 58.5,
+          "elective": 10,
+          "total": 68.5,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 25.5,
+          "elective": 8,
+          "total": 33.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 13.5,
+          "elective": 10,
+          "total": 23.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 40.5,
+          "elective": 0,
+          "total": 40.5,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-e3fc298281cc",
+      "name": "制药工程",
+      "file": "制药工程专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 148,
+      "elective": 22,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 53,
+          "elective": 10,
+          "total": 63,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 35.5,
+          "elective": 6,
+          "total": 41.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 20,
+          "elective": 2,
+          "total": 22,
+          "requiredPages": [
+            4,
+            5
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 39.5,
+          "elective": 0,
+          "total": 39.5,
+          "requiredPages": [
+            5,
+            6
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-d7d091ea96f2",
+      "name": "化学",
+      "file": "化学专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 132,
+      "elective": 38,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 48,
+          "elective": 10,
+          "total": 58,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            3
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 29.5,
+          "elective": 12,
+          "total": 41.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 12,
+          "elective": 12,
+          "total": 24,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 42.5,
+          "elective": 0,
+          "total": 42.5,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-0c964951e05d",
+      "name": "化学工程与工艺",
+      "file": "化学工程与工艺专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 136,
+      "elective": 34,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 53,
+          "elective": 10,
+          "total": 63,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 28,
+          "elective": 8,
+          "total": 36,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 13.5,
+          "elective": 12,
+          "total": 25.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 41.5,
+          "elective": 0,
+          "total": 41.5,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": [
+        {
+          "kind": "resolved",
+          "type": "课程明细核算结果",
+          "description": "课程表『通识教育』非方向必修课程学分求和53.0，学分学时分配表该类别必修学分50；两表口径或原文数值存在差异",
+          "status": "已按课程明细核算",
+          "detail": "通识教育必修课程逐门合计 53 学分；分配表的 50 学分不用于网站统计。",
+          "impact": "已按课程明细重新核算，分配表的差异数值不参与计算。",
+          "pages": [
+            3
+          ],
+          "planName": "化学工程与工艺",
+          "url": "/pdfs/p-0c964951e05d.pdf",
+          "verifiedAt": null,
+          "calculatedAt": "2026-10-19",
+          "resolution": "course-details",
+          "computedCredits": 53,
+          "allocationCredits": 50,
+          "originalStatus": "待核对"
+        }
+      ]
+    },
+    {
+      "id": "p-98fa9aedd9d4",
+      "name": "化学（师范）",
+      "file": "化学（师范）专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 136,
+      "elective": 34,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 48,
+          "elective": 10,
+          "total": 58,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 31,
+          "elective": 10,
+          "total": 41,
+          "requiredPages": [
+            6
+          ],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 8,
+          "elective": 10,
+          "total": 18,
+          "requiredPages": [
+            6
+          ],
+          "electivePages": [
+            7
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 49,
+          "elective": 0,
+          "total": 49,
+          "requiredPages": [
+            7
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            8
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-1e464a82da48",
+      "name": "医学影像学",
+      "file": "医学影像学专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 188,
+      "elective": 22,
+      "total": 210,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 42,
+          "elective": 10,
+          "total": 52,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 54,
+          "elective": 4,
+          "total": 58,
+          "requiredPages": [
+            6
+          ],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 56.5,
+          "elective": 4,
+          "total": 60.5,
+          "requiredPages": [
+            6,
+            7
+          ],
+          "electivePages": [
+            8
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 35.5,
+          "elective": 0,
+          "total": 35.5,
+          "requiredPages": [
+            8
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            8
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 210,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-aa60775e9129",
+      "name": "医学检验技术",
+      "file": "医学检验技术专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 146,
+      "elective": 24,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 42,
+          "elective": 10,
+          "total": 52,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            3
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 34.5,
+          "elective": 4,
+          "total": 38.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 35.5,
+          "elective": 6,
+          "total": 41.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 34,
+          "elective": 0,
+          "total": 34,
+          "requiredPages": [
+            5,
+            6
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-cf0c956576e2",
+      "name": "口腔医学",
+      "file": "口腔医学专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 186,
+      "elective": 24,
+      "total": 210,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 42,
+          "elective": 10,
+          "total": 52,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 49.5,
+          "elective": 4,
+          "total": 53.5,
+          "requiredPages": [
+            6
+          ],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 55,
+          "elective": 6,
+          "total": 61,
+          "requiredPages": [
+            6,
+            7
+          ],
+          "electivePages": [
+            7
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 39.5,
+          "elective": 0,
+          "total": 39.5,
+          "requiredPages": [
+            7,
+            8
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            8
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 210,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-8ae50b385464",
+      "name": "国际经济与贸易",
+      "file": "国际经济与贸易专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 126,
+      "elective": 34,
+      "total": 160,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 48.5,
+          "elective": 10,
+          "total": 58.5,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            3
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 26,
+          "elective": 8,
+          "total": 34,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 19,
+          "elective": 12,
+          "total": 31,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 32.5,
+          "elective": 0,
+          "total": 32.5,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 160,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-bca5f8e983dc",
+      "name": "土木工程",
+      "file": "土木工程专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 132.5,
+      "elective": 37.5,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 60.5,
+          "elective": 10,
+          "total": 70.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 39,
+          "elective": 5,
+          "total": 44,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 5,
+          "elective": 10.5,
+          "total": 15.5,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 28,
+          "elective": 8,
+          "total": 36,
+          "requiredPages": [
+            6
+          ],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-5889a4bbba0e",
+      "name": "复合材料与工程",
+      "file": "复合材料与工程专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 146,
+      "elective": 24,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 60.5,
+          "elective": 10,
+          "total": 70.5,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 32,
+          "elective": 4,
+          "total": 36,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 17.5,
+          "elective": 6,
+          "total": 23.5,
+          "requiredPages": [
+            4,
+            5
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 36,
+          "elective": 0,
+          "total": 36,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-9822d045ddbf",
+      "name": "安全工程",
+      "file": "安全工程专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 144.5,
+      "elective": 25.5,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 53,
+          "elective": 10,
+          "total": 63,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 31.5,
+          "elective": 4,
+          "total": 35.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 19.5,
+          "elective": 7.5,
+          "total": 27,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 40.5,
+          "elective": 0,
+          "total": 40.5,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-872c68e58249",
+      "name": "工业工程",
+      "file": "工业工程专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 127.5,
+      "elective": 32.5,
+      "total": 160,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 57,
+          "elective": 10,
+          "total": 67,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 21,
+          "elective": 8.5,
+          "total": 29.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 17.5,
+          "elective": 10,
+          "total": 27.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 32,
+          "elective": 0,
+          "total": 32,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 160,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-3ff6eb47a963",
+      "name": "工业设计",
+      "file": "工业设计专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 134,
+      "elective": 36,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 40.5,
+          "elective": 10,
+          "total": 50.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 39.5,
+          "elective": 5,
+          "total": 44.5,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 20,
+          "elective": 6,
+          "total": 26,
+          "requiredPages": [
+            6
+          ],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 34,
+          "elective": 11,
+          "total": 45,
+          "requiredPages": [
+            6
+          ],
+          "electivePages": [
+            7
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            7
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": [
+        {
+          "kind": "resolved",
+          "type": "课程明细核算结果",
+          "description": "课程表『通识教育』非方向必修课程学分求和40.5，学分学时分配表该类别必修学分39.5；两表口径或原文数值存在差异",
+          "status": "已按课程明细核算",
+          "detail": "通识教育必修课程逐门合计 40.5 学分；分配表的 39.5 学分不用于网站统计。",
+          "impact": "已按课程明细重新核算，分配表的差异数值不参与计算。",
+          "pages": [
+            4
+          ],
+          "planName": "工业设计",
+          "url": "/pdfs/p-3ff6eb47a963.pdf",
+          "verifiedAt": null,
+          "calculatedAt": "2026-10-19",
+          "resolution": "course-details",
+          "computedCredits": 40.5,
+          "allocationCredits": 39.5,
+          "originalStatus": "待核对"
+        }
+      ]
+    },
+    {
+      "id": "p-053a3b60b924",
+      "name": "工商管理",
+      "file": "工商管理专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 117,
+      "elective": 43,
+      "total": 160,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 48.5,
+          "elective": 13,
+          "total": 61.5,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            3
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 18.5,
+          "elective": 12,
+          "total": 30.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 24,
+          "elective": 14,
+          "total": 38,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 26,
+          "elective": 0,
+          "total": 26,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 160,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-7dc21aeedb39",
+      "name": "工程力学",
+      "file": "工程力学专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 135,
+      "elective": 35,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 58.5,
+          "elective": 10,
+          "total": 68.5,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 18.5,
+          "elective": 9,
+          "total": 27.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 15.5,
+          "elective": 12,
+          "total": 27.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 42.5,
+          "elective": 0,
+          "total": 42.5,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-b721e41c556f",
+      "name": "工程管理",
+      "file": "工程管理专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 138,
+      "elective": 32,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 54,
+          "elective": 10,
+          "total": 64,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 20,
+          "elective": 12,
+          "total": 32,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 21,
+          "elective": 6,
+          "total": 27,
+          "requiredPages": [
+            5,
+            6
+          ],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 43,
+          "elective": 0,
+          "total": 43,
+          "requiredPages": [
+            6
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            7
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-548328eb2660",
+      "name": "市场营销",
+      "file": "市场营销专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 122.5,
+      "elective": 37.5,
+      "total": 160,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 48.5,
+          "elective": 10,
+          "total": 58.5,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 24,
+          "elective": 12,
+          "total": 36,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 21,
+          "elective": 11.5,
+          "total": 32.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 29,
+          "elective": 0,
+          "total": 29,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 160,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-3706002d4237",
+      "name": "应急技术与管理",
+      "file": "应急技术与管理专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 146,
+      "elective": 24,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 53,
+          "elective": 10,
+          "total": 63,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            3
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 32,
+          "elective": 4,
+          "total": 36,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 18,
+          "elective": 6,
+          "total": 24,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 43,
+          "elective": 0,
+          "total": 43,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-5b6f78fa9161",
+      "name": "应用化学",
+      "file": "应用化学专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 134,
+      "elective": 36,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 48,
+          "elective": 10,
+          "total": 58,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            3
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 29.5,
+          "elective": 10,
+          "total": 39.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 13,
+          "elective": 12,
+          "total": 25,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 43.5,
+          "elective": 0,
+          "total": 43.5,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-225b69d12637",
+      "name": "微电子科学与工程",
+      "file": "微电子科学与工程专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 141,
+      "elective": 29,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 51.5,
+          "elective": 10,
+          "total": 61.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 27,
+          "elective": 5,
+          "total": 32,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 20,
+          "elective": 10,
+          "total": 30,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 42.5,
+          "elective": 0,
+          "total": 42.5,
+          "requiredPages": [
+            6
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-5bbf11a5743a",
+      "name": "思想政治教育（师范）",
+      "file": "思想政治教育（师范）专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 125,
+      "elective": 35,
+      "total": 160,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 20.5,
+          "elective": 10,
+          "total": 30.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 42,
+          "elective": 6,
+          "total": 48,
+          "requiredPages": [
+            4,
+            5
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "教师教育",
+          "required": 12,
+          "elective": 2,
+          "total": 14,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 17,
+          "elective": 13,
+          "total": 30,
+          "requiredPages": [
+            5,
+            6
+          ],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 33.5,
+          "elective": 0,
+          "total": 33.5,
+          "requiredPages": [
+            6
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            7
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 160,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-2f368d55e35c",
+      "name": "教育技术学（师范）",
+      "file": "教育技术学（师范）专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 128,
+      "elective": 32,
+      "total": 160,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 46.5,
+          "elective": 7,
+          "total": 53.5,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            3
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 27,
+          "elective": 11,
+          "total": 38,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 14.5,
+          "elective": 10,
+          "total": 24.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 40,
+          "elective": 0,
+          "total": 40,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 160,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-3ca6a3f9117a",
+      "name": "数字媒体艺术",
+      "file": "数字媒体艺术专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 126,
+      "elective": 34,
+      "total": 160,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 36.5,
+          "elective": 10,
+          "total": 46.5,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            3
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 42.5,
+          "elective": 10,
+          "total": 52.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 17,
+          "elective": 8,
+          "total": 25,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 30,
+          "elective": 2,
+          "total": 32,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 160,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-25b4b07872a6",
+      "name": "数学与应用数学",
+      "file": "数学与应用数学专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 135.5,
+      "elective": 34.5,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 42.5,
+          "elective": 10,
+          "total": 52.5,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            3
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 41,
+          "elective": 11,
+          "total": 52,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 14.5,
+          "elective": 9.5,
+          "total": 24,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 37.5,
+          "elective": 0,
+          "total": 37.5,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-9e184734d24e",
+      "name": "数学与应用数学（师范）",
+      "file": "数学与应用数学（师范）专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 146,
+      "elective": 24,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 44.5,
+          "elective": 10,
+          "total": 54.5,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 43.5,
+          "elective": 6,
+          "total": 49.5,
+          "requiredPages": [
+            6
+          ],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 16.5,
+          "elective": 4,
+          "total": 20.5,
+          "requiredPages": [
+            6
+          ],
+          "electivePages": [
+            7
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 41.5,
+          "elective": 0,
+          "total": 41.5,
+          "requiredPages": [
+            7
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            8
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-bf6575647089",
+      "name": "数据计算及应用",
+      "file": "数据计算及应用专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 132,
+      "elective": 38,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 42.5,
+          "elective": 10,
+          "total": 52.5,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            3
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 37.5,
+          "elective": 12,
+          "total": 49.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 14.5,
+          "elective": 12,
+          "total": 26.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 37.5,
+          "elective": 0,
+          "total": 37.5,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-29518b51c577",
+      "name": "新能源汽车工程",
+      "file": "新能源汽车工程专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 152,
+      "elective": 18,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 62.5,
+          "elective": 10,
+          "total": 72.5,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 31,
+          "elective": 0,
+          "total": 31,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 14.5,
+          "elective": 4,
+          "total": 18.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 44,
+          "elective": 0,
+          "total": 44,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-110a0c178129",
+      "name": "新能源科学与工程",
+      "file": "新能源科学与工程专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 142,
+      "elective": 28,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 60.5,
+          "elective": 10,
+          "total": 70.5,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 34,
+          "elective": 2,
+          "total": 36,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 10,
+          "elective": 12,
+          "total": 22,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 37.5,
+          "elective": 0,
+          "total": 37.5,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-a1fd702f83ed",
+      "name": "日语",
+      "file": "日语专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 138,
+      "elective": 22,
+      "total": 160,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 35.5,
+          "elective": 10,
+          "total": 45.5,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            3
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 65,
+          "elective": 0,
+          "total": 65,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 14,
+          "elective": 8,
+          "total": 22,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 23.5,
+          "elective": 0,
+          "total": 23.5,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 160,
+      "balanced": true,
+      "resolvedAllocationRecords": [
+        {
+          "kind": "resolved",
+          "type": "课程明细核算结果",
+          "description": "课程表『实验实践环节』非方向必修课程学分求和23.5，学分学时分配表该类别必修学分20.5；两表口径或原文数值存在差异",
+          "status": "已按课程明细核算",
+          "detail": "实验实践环节必修课程逐门合计 23.5 学分；分配表的 20.5 学分不用于网站统计。",
+          "impact": "已按课程明细重新核算，分配表的差异数值不参与计算。",
+          "pages": [
+            5
+          ],
+          "planName": "日语",
+          "url": "/pdfs/p-a1fd702f83ed.pdf",
+          "verifiedAt": null,
+          "calculatedAt": "2026-10-19",
+          "resolution": "course-details",
+          "computedCredits": 23.5,
+          "allocationCredits": 20.5,
+          "originalStatus": "待核对"
+        }
+      ]
+    },
+    {
+      "id": "p-8831ce17210c",
+      "name": "智能制造工程",
+      "file": "智能制造工程专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 142,
+      "elective": 28,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 59,
+          "elective": 12,
+          "total": 71,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 32,
+          "elective": 2,
+          "total": 34,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 13.5,
+          "elective": 10,
+          "total": 23.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 37.5,
+          "elective": 0,
+          "total": 37.5,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-02500f39d21f",
+      "name": "智能建造",
+      "file": "智能建造专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 136,
+      "elective": 34,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 54,
+          "elective": 10,
+          "total": 64,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 23,
+          "elective": 10,
+          "total": 33,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 16,
+          "elective": 10,
+          "total": 26,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 43,
+          "elective": 0,
+          "total": 43,
+          "requiredPages": [
+            5,
+            6
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-289370d52ba0",
+      "name": "智能科学与技术",
+      "file": "智能科学与技术专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 147,
+      "elective": 23,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 45.5,
+          "elective": 7,
+          "total": 52.5,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            3
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 50,
+          "elective": 4,
+          "total": 54,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 12,
+          "elective": 8,
+          "total": 20,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 39.5,
+          "elective": 0,
+          "total": 39.5,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": [
+        {
+          "kind": "resolved",
+          "type": "课程明细核算结果",
+          "description": "课程表『通识教育』非方向必修课程学分求和45.5，学分学时分配表该类别必修学分52.5；两表口径或原文数值存在差异",
+          "status": "已按课程明细核算",
+          "detail": "通识教育必修课程逐门合计 45.5 学分；分配表的 52.5 学分不用于网站统计。",
+          "impact": "已按课程明细重新核算，分配表的差异数值不参与计算。",
+          "pages": [
+            3
+          ],
+          "planName": "智能科学与技术",
+          "url": "/pdfs/p-289370d52ba0.pdf",
+          "verifiedAt": null,
+          "calculatedAt": "2026-10-19",
+          "resolution": "course-details",
+          "computedCredits": 45.5,
+          "allocationCredits": 52.5,
+          "originalStatus": "待核对"
+        },
+        {
+          "kind": "resolved",
+          "type": "课程明细核算结果",
+          "description": "课程表『学科专业基础』非方向必修课程学分求和50.0，学分学时分配表该类别必修学分55.0；两表口径或原文数值存在差异",
+          "status": "已按课程明细核算",
+          "detail": "学科专业基础必修课程逐门合计 50 学分；分配表的 55 学分不用于网站统计。",
+          "impact": "已按课程明细重新核算，分配表的差异数值不参与计算。",
+          "pages": [
+            4
+          ],
+          "planName": "智能科学与技术",
+          "url": "/pdfs/p-289370d52ba0.pdf",
+          "verifiedAt": null,
+          "calculatedAt": "2026-10-19",
+          "resolution": "course-details",
+          "computedCredits": 50,
+          "allocationCredits": 55,
+          "originalStatus": "待核对"
+        }
+      ]
+    },
+    {
+      "id": "p-3a4c8c7d9773",
+      "name": "机器人工程",
+      "file": "机器人工程专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 144,
+      "elective": 26,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 60.5,
+          "elective": 10,
+          "total": 70.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 29,
+          "elective": 8,
+          "total": 37,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 12,
+          "elective": 4,
+          "total": 16,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 42.5,
+          "elective": 0,
+          "total": 42.5,
+          "requiredPages": [
+            6
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-fc317cc906ce",
+      "name": "机械电子工程",
+      "file": "机械电子工程专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 134,
+      "elective": 36,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 60.5,
+          "elective": 10,
+          "total": 70.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 21,
+          "elective": 12,
+          "total": 33,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 14,
+          "elective": 7,
+          "total": 21,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 38.5,
+          "elective": 3,
+          "total": 41.5,
+          "requiredPages": [
+            6,
+            7
+          ],
+          "electivePages": [
+            7
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            7
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-3d8ef866a4af",
+      "name": "机械设计制造及其自动化",
+      "file": "机械设计制造及其自动化专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 138,
+      "elective": 32,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 60.5,
+          "elective": 12,
+          "total": 72.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 23,
+          "elective": 2,
+          "total": 25,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 17,
+          "elective": 14,
+          "total": 31,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 37.5,
+          "elective": 0,
+          "total": 37.5,
+          "requiredPages": [
+            6,
+            7
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            7
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-c7ea58b27380",
+      "name": "材料成型及控制工程",
+      "file": "材料成型及控制工程专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 145,
+      "elective": 25,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 58.5,
+          "elective": 10,
+          "total": 68.5,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 31,
+          "elective": 0,
+          "total": 31,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 13,
+          "elective": 11,
+          "total": 24,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 42.5,
+          "elective": 0,
+          "total": 42.5,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-d8085b8da852",
+      "name": "材料科学与工程",
+      "file": "材料科学与工程专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 144,
+      "elective": 26,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 58.5,
+          "elective": 10,
+          "total": 68.5,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 39.5,
+          "elective": 6,
+          "total": 45.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 6,
+          "elective": 6,
+          "total": 12,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 40,
+          "elective": 0,
+          "total": 40,
+          "requiredPages": [
+            5,
+            6
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-5383a6e3f323",
+      "name": "汉语国际教育",
+      "file": "汉语国际教育专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 126,
+      "elective": 34,
+      "total": 160,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 36.5,
+          "elective": 10,
+          "total": 46.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 40,
+          "elective": 10,
+          "total": 50,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 18,
+          "elective": 10,
+          "total": 28,
+          "requiredPages": [
+            6
+          ],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 31.5,
+          "elective": 0,
+          "total": 31.5,
+          "requiredPages": [
+            7
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            7
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 160,
+      "balanced": true,
+      "resolvedAllocationRecords": [
+        {
+          "kind": "resolved",
+          "type": "课程明细核算结果",
+          "description": "课程表『通识教育』非方向必修课程学分求和36.5，学分学时分配表该类别必修学分35.5；两表口径或原文数值存在差异",
+          "status": "已按课程明细核算",
+          "detail": "通识教育必修课程逐门合计 36.5 学分；分配表的 35.5 学分不用于网站统计。",
+          "impact": "已按课程明细重新核算，分配表的差异数值不参与计算。",
+          "pages": [
+            4
+          ],
+          "planName": "汉语国际教育",
+          "url": "/pdfs/p-5383a6e3f323.pdf",
+          "verifiedAt": null,
+          "calculatedAt": "2026-10-19",
+          "resolution": "course-details",
+          "computedCredits": 36.5,
+          "allocationCredits": 35.5,
+          "originalStatus": "待核对"
+        },
+        {
+          "kind": "resolved",
+          "type": "课程明细核算结果",
+          "description": "课程表『学科专业基础』非方向必修课程学分求和40，学分学时分配表该类别必修学分38；两表口径或原文数值存在差异",
+          "status": "已按课程明细核算",
+          "detail": "学科专业基础必修课程逐门合计 40 学分；分配表的 38 学分不用于网站统计。",
+          "impact": "已按课程明细重新核算，分配表的差异数值不参与计算。",
+          "pages": [
+            5
+          ],
+          "planName": "汉语国际教育",
+          "url": "/pdfs/p-5383a6e3f323.pdf",
+          "verifiedAt": null,
+          "calculatedAt": "2026-10-19",
+          "resolution": "course-details",
+          "computedCredits": 40,
+          "allocationCredits": 38,
+          "originalStatus": "待核对"
+        }
+      ]
+    },
+    {
+      "id": "p-03c828fc3e5c",
+      "name": "汉语言文学",
+      "file": "汉语言文学专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 126,
+      "elective": 34,
+      "total": 160,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 35.5,
+          "elective": 10,
+          "total": 45.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 35.5,
+          "elective": 10,
+          "total": 45.5,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 21,
+          "elective": 10,
+          "total": 31,
+          "requiredPages": [
+            6
+          ],
+          "electivePages": [
+            7
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 34,
+          "elective": 0,
+          "total": 34,
+          "requiredPages": [
+            7
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            7
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 160,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-0e4419a3bd4a",
+      "name": "汉语言文学（师范）",
+      "file": "汉语言文学（师范）专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 126,
+      "elective": 34,
+      "total": 160,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 35.5,
+          "elective": 10,
+          "total": 45.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 35.5,
+          "elective": 10,
+          "total": 45.5,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 20,
+          "elective": 10,
+          "total": 30,
+          "requiredPages": [
+            6
+          ],
+          "electivePages": [
+            7
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 35,
+          "elective": 0,
+          "total": 35,
+          "requiredPages": [
+            7
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            7
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 160,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-f9329f2e644f",
+      "name": "法学",
+      "file": "法学专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 130,
+      "elective": 30,
+      "total": 160,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 35.5,
+          "elective": 10,
+          "total": 45.5,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            3
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 49,
+          "elective": 8,
+          "total": 57,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 18.5,
+          "elective": 6,
+          "total": 24.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 27,
+          "elective": 0,
+          "total": 27,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 6,
+          "total": 6,
+          "requiredPages": [],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 160,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-7c57755e1a3d",
+      "name": "测控技术与仪器",
+      "file": "测控技术与仪器专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 143,
+      "elective": 27,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 60.5,
+          "elective": 13,
+          "total": 73.5,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 34.5,
+          "elective": 4,
+          "total": 38.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 10,
+          "elective": 6,
+          "total": 16,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 38,
+          "elective": 0,
+          "total": 38,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": [
+        {
+          "kind": "resolved",
+          "type": "课程明细核算结果",
+          "description": "课程表『通识教育』非方向必修课程学分求和60.5，学分学时分配表该类别必修学分59.6；两表口径或原文数值存在差异",
+          "status": "已按课程明细核算",
+          "detail": "通识教育必修课程逐门合计 60.5 学分；分配表的 59.6 学分不用于网站统计。",
+          "impact": "已按课程明细重新核算，分配表的差异数值不参与计算。",
+          "pages": [
+            3
+          ],
+          "planName": "测控技术与仪器",
+          "url": "/pdfs/p-7c57755e1a3d.pdf",
+          "verifiedAt": null,
+          "calculatedAt": "2026-10-19",
+          "resolution": "course-details",
+          "computedCredits": 60.5,
+          "allocationCredits": 59.6,
+          "originalStatus": "待核对"
+        }
+      ]
+    },
+    {
+      "id": "p-880f019eda18",
+      "name": "物流管理",
+      "file": "物流管理专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 124,
+      "elective": 36,
+      "total": 160,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 48.5,
+          "elective": 10,
+          "total": 58.5,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 23,
+          "elective": 11,
+          "total": 34,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 24.5,
+          "elective": 11,
+          "total": 35.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 28,
+          "elective": 0,
+          "total": 28,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 160,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-0ca5d91a6463",
+      "name": "物理学（师范）",
+      "file": "物理学（师范）专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 137,
+      "elective": 33,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 51.5,
+          "elective": 10,
+          "total": 61.5,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 18.5,
+          "elective": 7,
+          "total": 25.5,
+          "requiredPages": [
+            6
+          ],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "教师教育",
+          "required": 13,
+          "elective": 7,
+          "total": 20,
+          "requiredPages": [
+            6
+          ],
+          "electivePages": [
+            7
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 12,
+          "elective": 5,
+          "total": 17,
+          "requiredPages": [
+            7
+          ],
+          "electivePages": [
+            7
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 42,
+          "elective": 0,
+          "total": 42,
+          "requiredPages": [
+            7,
+            8
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            8
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": [
+        {
+          "kind": "resolved",
+          "type": "课程明细核算结果",
+          "description": "课程表『学科专业基础』非方向必修课程学分求和18.5，学分学时分配表该类别必修学分17.5；两表口径或原文数值存在差异",
+          "status": "已按课程明细核算",
+          "detail": "学科专业基础必修课程逐门合计 18.5 学分；分配表的 17.5 学分不用于网站统计。",
+          "impact": "已按课程明细重新核算，分配表的差异数值不参与计算。",
+          "pages": [
+            6
+          ],
+          "planName": "物理学（师范）",
+          "url": "/pdfs/p-0ca5d91a6463.pdf",
+          "verifiedAt": null,
+          "calculatedAt": "2026-10-19",
+          "resolution": "course-details",
+          "computedCredits": 18.5,
+          "allocationCredits": 17.5,
+          "originalStatus": "待核对"
+        }
+      ]
+    },
+    {
+      "id": "p-b2b4ec3e539f",
+      "name": "物联网工程",
+      "file": "物联网工程专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 141,
+      "elective": 29,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 55,
+          "elective": 7,
+          "total": 62,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 36.5,
+          "elective": 2,
+          "total": 38.5,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 17,
+          "elective": 8.5,
+          "total": 25.5,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 32.5,
+          "elective": 7.5,
+          "total": 40,
+          "requiredPages": [
+            6
+          ],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            7
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-c57ae5083c0e",
+      "name": "环保设备工程",
+      "file": "环保设备工程专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 148,
+      "elective": 22,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 53,
+          "elective": 10,
+          "total": 63,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 33.5,
+          "elective": 2,
+          "total": 35.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 20,
+          "elective": 6,
+          "total": 26,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 41.5,
+          "elective": 0,
+          "total": 41.5,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-12e85183e58e",
+      "name": "环境工程",
+      "file": "环境工程专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 147,
+      "elective": 23,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 53,
+          "elective": 10,
+          "total": 63,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            3
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 33,
+          "elective": 3,
+          "total": 36,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 17.5,
+          "elective": 6,
+          "total": 23.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 43.5,
+          "elective": 0,
+          "total": 43.5,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-403d55b00bbb",
+      "name": "环境设计",
+      "file": "环境设计专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 123,
+      "elective": 37,
+      "total": 160,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 35.5,
+          "elective": 10,
+          "total": 45.5,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            3
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 33.5,
+          "elective": 4,
+          "total": 37.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 32,
+          "elective": 15,
+          "total": 47,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 22,
+          "elective": 4,
+          "total": 26,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 160,
+      "balanced": true,
+      "resolvedAllocationRecords": [
+        {
+          "kind": "resolved",
+          "type": "课程明细核算结果",
+          "description": "课程表『实验实践环节』非方向必修课程学分求和22，学分学时分配表该类别必修学分26；两表口径或原文数值存在差异",
+          "status": "已按课程明细核算",
+          "detail": "实验实践环节必修课程逐门合计 22 学分；分配表的 26 学分不用于网站统计。",
+          "impact": "已按课程明细重新核算，分配表的差异数值不参与计算。",
+          "pages": [
+            5
+          ],
+          "planName": "环境设计",
+          "url": "/pdfs/p-403d55b00bbb.pdf",
+          "verifiedAt": null,
+          "calculatedAt": "2026-10-19",
+          "resolution": "course-details",
+          "computedCredits": 22,
+          "allocationCredits": 26,
+          "originalStatus": "待核对"
+        }
+      ]
+    },
+    {
+      "id": "p-310c6132d84d",
+      "name": "生物技术",
+      "file": "生物技术专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 140,
+      "elective": 30,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 48,
+          "elective": 10,
+          "total": 58,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            3
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 37,
+          "elective": 6,
+          "total": 43,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 11,
+          "elective": 10,
+          "total": 21,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 44,
+          "elective": 0,
+          "total": 44,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-3eab553b4eb3",
+      "name": "生物科学",
+      "file": "生物科学专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 136,
+      "elective": 34,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 45,
+          "elective": 10,
+          "total": 55,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            3
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 44,
+          "elective": 8,
+          "total": 52,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 10,
+          "elective": 12,
+          "total": 22,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 37,
+          "elective": 0,
+          "total": 37,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-c614689ad1c7",
+      "name": "电子信息工程",
+      "file": "电子信息工程专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 140,
+      "elective": 30,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 60.5,
+          "elective": 10,
+          "total": 70.5,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 21.5,
+          "elective": 8,
+          "total": 29.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 15.5,
+          "elective": 8,
+          "total": 23.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 42.5,
+          "elective": 0,
+          "total": 42.5,
+          "requiredPages": [
+            5,
+            6
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": [
+        {
+          "kind": "resolved",
+          "type": "课程明细核算结果",
+          "description": "课程表『通识教育』非方向必修课程学分求和60.5，学分学时分配表该类别必修学分63.5；两表口径或原文数值存在差异",
+          "status": "已按课程明细核算",
+          "detail": "通识教育必修课程逐门合计 60.5 学分；分配表的 63.5 学分不用于网站统计。",
+          "impact": "已按课程明细重新核算，分配表的差异数值不参与计算。",
+          "pages": [
+            3
+          ],
+          "planName": "电子信息工程",
+          "url": "/pdfs/p-c614689ad1c7.pdf",
+          "verifiedAt": null,
+          "calculatedAt": "2026-10-19",
+          "resolution": "course-details",
+          "computedCredits": 60.5,
+          "allocationCredits": 63.5,
+          "originalStatus": "待核对"
+        }
+      ]
+    },
+    {
+      "id": "p-68e8c1473e60",
+      "name": "电气工程及其自动化",
+      "file": "电气工程及其自动化专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 149,
+      "elective": 21,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 63.5,
+          "elective": 7,
+          "total": 70.5,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 31.5,
+          "elective": 4,
+          "total": 35.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 12,
+          "elective": 6,
+          "total": 18,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 42,
+          "elective": 0,
+          "total": 42,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-9eeee69b790b",
+      "name": "知识产权",
+      "file": "知识产权专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 124,
+      "elective": 36,
+      "total": 160,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 40.5,
+          "elective": 10,
+          "total": 50.5,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            3
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 23,
+          "elective": 0,
+          "total": 23,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 30.5,
+          "elective": 22,
+          "total": 52.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 30,
+          "elective": 0,
+          "total": 30,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 160,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-4c583f28fdc7",
+      "name": "统计学",
+      "file": "统计学专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 129,
+      "elective": 41,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 52.5,
+          "elective": 7,
+          "total": 59.5,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            3
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 20,
+          "elective": 8,
+          "total": 28,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 22,
+          "elective": 22,
+          "total": 44,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 34.5,
+          "elective": 0,
+          "total": 34.5,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-23e30bc4e585",
+      "name": "美术学（师范）",
+      "file": "美术学（师范）专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 116,
+      "elective": 44,
+      "total": 160,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 35.5,
+          "elective": 10,
+          "total": 45.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 43.5,
+          "elective": 22,
+          "total": 65.5,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 4,
+          "elective": 8,
+          "total": 12,
+          "requiredPages": [
+            6
+          ],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 33,
+          "elective": 0,
+          "total": 33,
+          "requiredPages": [
+            6
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            7
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 160,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-0cf2c24162b8",
+      "name": "能源与动力工程",
+      "file": "能源与动力工程专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 142,
+      "elective": 28,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 60.5,
+          "elective": 10,
+          "total": 70.5,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": [
+            {
+              "name": "课组A",
+              "credits": 60.5
+            },
+            {
+              "name": "课组B",
+              "credits": 60.5
+            },
+            {
+              "name": "课组C",
+              "credits": 60.5
+            },
+            {
+              "name": "课组D",
+              "credits": 60.5
+            },
+            {
+              "name": "课组E",
+              "credits": 60.5
+            }
+          ]
+        },
+        {
+          "category": "学科专业基础",
+          "required": 37.5,
+          "elective": 2,
+          "total": 39.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": [
+            {
+              "name": "课组A",
+              "credits": 37.5
+            },
+            {
+              "name": "课组B",
+              "credits": 37.5
+            },
+            {
+              "name": "课组C",
+              "credits": 37.5
+            },
+            {
+              "name": "课组D",
+              "credits": 37.5
+            },
+            {
+              "name": "课组E",
+              "credits": 37.5
+            }
+          ]
+        },
+        {
+          "category": "专业课程",
+          "required": 9,
+          "elective": 8,
+          "total": 17,
+          "requiredPages": [
+            4,
+            5
+          ],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": [
+            {
+              "name": "课组A",
+              "credits": 9
+            },
+            {
+              "name": "课组B",
+              "credits": 9
+            },
+            {
+              "name": "课组C",
+              "credits": 9
+            },
+            {
+              "name": "课组D",
+              "credits": 9
+            },
+            {
+              "name": "课组E",
+              "credits": 9
+            }
+          ]
+        },
+        {
+          "category": "实验实践环节",
+          "required": 35,
+          "elective": 4,
+          "total": 39,
+          "requiredPages": [
+            6
+          ],
+          "electivePages": [
+            7
+          ],
+          "directionRequired": [
+            {
+              "name": "课组A",
+              "credits": 35
+            },
+            {
+              "name": "课组B",
+              "credits": 35
+            },
+            {
+              "name": "课组C",
+              "credits": 35
+            },
+            {
+              "name": "课组D",
+              "credits": 35
+            },
+            {
+              "name": "课组E",
+              "credits": 35
+            }
+          ]
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            7
+          ],
+          "directionRequired": [
+            {
+              "name": "课组A",
+              "credits": 0
+            },
+            {
+              "name": "课组B",
+              "credits": 0
+            },
+            {
+              "name": "课组C",
+              "credits": 0
+            },
+            {
+              "name": "课组D",
+              "credits": 0
+            },
+            {
+              "name": "课组E",
+              "credits": 0
+            }
+          ]
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": true,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-0bfa151dfce3",
+      "name": "能源与动力工程（卓越）",
+      "file": "能源与动力工程（卓越）专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 148,
+      "elective": 22,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 60.5,
+          "elective": 10,
+          "total": 70.5,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 36.5,
+          "elective": 0,
+          "total": 36.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 9,
+          "elective": 8,
+          "total": 17,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 42,
+          "elective": 0,
+          "total": 42,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-a535fe4ae2e2",
+      "name": "能源与动力工程（吴仲华班）",
+      "file": "能源与动力工程（吴仲华班）专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 146.5,
+      "elective": 23.5,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 60.5,
+          "elective": 10,
+          "total": 70.5,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 38.5,
+          "elective": 0,
+          "total": 38.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "未注明",
+          "required": 9,
+          "elective": 8,
+          "total": 17,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 38.5,
+          "elective": 1.5,
+          "total": 40,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": [
+        {
+          "kind": "resolved",
+          "type": "课程明细核算结果",
+          "description": "课程表『实验实践环节』非方向必修课程学分求和38.5，学分学时分配表该类别必修学分4.3；两表口径或原文数值存在差异",
+          "status": "已按课程明细核算",
+          "detail": "实验实践环节必修课程逐门合计 38.5 学分；分配表的 4.3 学分不用于网站统计。",
+          "impact": "已按课程明细重新核算，分配表的差异数值不参与计算。",
+          "pages": [
+            5
+          ],
+          "planName": "能源与动力工程（吴仲华班）",
+          "url": "/pdfs/p-a535fe4ae2e2.pdf",
+          "verifiedAt": "2026-10-19",
+          "calculatedAt": "2026-10-19",
+          "resolution": "course-details",
+          "computedCredits": 38.5,
+          "allocationCredits": 4.3,
+          "originalStatus": "待核对"
+        }
+      ]
+    },
+    {
+      "id": "p-e4a18e867ad7",
+      "name": "自动化",
+      "file": "自动化专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 147,
+      "elective": 23,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 63.5,
+          "elective": 7,
+          "total": 70.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 29,
+          "elective": 8,
+          "total": 37,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 12,
+          "elective": 4,
+          "total": 16,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 42.5,
+          "elective": 0,
+          "total": 42.5,
+          "requiredPages": [
+            6
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            7
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-1cc846d3fe02",
+      "name": "英语",
+      "file": "英语专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 128,
+      "elective": 32,
+      "total": 160,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 27.5,
+          "elective": 16,
+          "total": 43.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 56.5,
+          "elective": 0,
+          "total": 56.5,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 20,
+          "elective": 12,
+          "total": 32,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 24,
+          "elective": 0,
+          "total": 24,
+          "requiredPages": [
+            6
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            7
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 160,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-6c9e74942009",
+      "name": "英语（师范）",
+      "file": "英语（师范）专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 123,
+      "elective": 37,
+      "total": 160,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 27.5,
+          "elective": 16,
+          "total": 43.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 38.5,
+          "elective": 0,
+          "total": 38.5,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 23,
+          "elective": 17,
+          "total": 40,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 34,
+          "elective": 0,
+          "total": 34,
+          "requiredPages": [
+            6
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            7
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 160,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-f39874f389af",
+      "name": "药学",
+      "file": "药学专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 130,
+      "elective": 40,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 43,
+          "elective": 10,
+          "total": 53,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            3
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 24,
+          "elective": 3,
+          "total": 27,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 24.5,
+          "elective": 20,
+          "total": 44.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 38.5,
+          "elective": 3,
+          "total": 41.5,
+          "requiredPages": [
+            5,
+            6
+          ],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-8f2e796511b3",
+      "name": "药物制剂",
+      "file": "药物制剂专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 141,
+      "elective": 29,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 43,
+          "elective": 10,
+          "total": 53,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            3
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 31,
+          "elective": 4,
+          "total": 35,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 25.5,
+          "elective": 11,
+          "total": 36.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 41.5,
+          "elective": 0,
+          "total": 41.5,
+          "requiredPages": [
+            5,
+            6
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": [
+        {
+          "kind": "resolved",
+          "type": "课程明细核算结果",
+          "description": "课程表『实验实践环节』非方向必修课程学分求和41.5，学分学时分配表该类别必修学分40.0；两表口径或原文数值存在差异",
+          "status": "已按课程明细核算",
+          "detail": "实验实践环节必修课程逐门合计 41.5 学分；分配表的 40 学分不用于网站统计。",
+          "impact": "已按课程明细重新核算，分配表的差异数值不参与计算。",
+          "pages": [
+            5,
+            6
+          ],
+          "planName": "药物制剂",
+          "url": "/pdfs/p-8f2e796511b3.pdf",
+          "verifiedAt": null,
+          "calculatedAt": "2026-10-19",
+          "resolution": "course-details",
+          "computedCredits": 41.5,
+          "allocationCredits": 40,
+          "originalStatus": "待核对"
+        }
+      ]
+    },
+    {
+      "id": "p-3f3a40028779",
+      "name": "视觉传达设计",
+      "file": "视觉传达设计专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 136,
+      "elective": 24,
+      "total": 160,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 36.5,
+          "elective": 10,
+          "total": 46.5,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            3
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 36,
+          "elective": 4,
+          "total": 40,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 31.5,
+          "elective": 6,
+          "total": 37.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 32,
+          "elective": 0,
+          "total": 32,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 160,
+      "balanced": true,
+      "resolvedAllocationRecords": [
+        {
+          "kind": "resolved",
+          "type": "课程明细核算结果",
+          "description": "课程表『通识教育』非方向必修课程学分求和36.5，学分学时分配表该类别必修学分35.5；两表口径或原文数值存在差异",
+          "status": "已按课程明细核算",
+          "detail": "通识教育必修课程逐门合计 36.5 学分；分配表的 35.5 学分不用于网站统计。",
+          "impact": "已按课程明细重新核算，分配表的差异数值不参与计算。",
+          "pages": [
+            3
+          ],
+          "planName": "视觉传达设计",
+          "url": "/pdfs/p-3f3a40028779.pdf",
+          "verifiedAt": null,
+          "calculatedAt": "2026-10-19",
+          "resolution": "course-details",
+          "computedCredits": 36.5,
+          "allocationCredits": 35.5,
+          "originalStatus": "待核对"
+        }
+      ]
+    },
+    {
+      "id": "p-cf01caf090f6",
+      "name": "计算机科学与技术",
+      "file": "计算机科学与技术专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 144,
+      "elective": 26,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 57,
+          "elective": 7,
+          "total": 64,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            3
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 40.5,
+          "elective": 4,
+          "total": 44.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 15,
+          "elective": 8,
+          "total": 23,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 31.5,
+          "elective": 3,
+          "total": 34.5,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-205beef7281c",
+      "name": "计算机科学与技术（拔尖计划）",
+      "file": "计算机科学与技术（拔尖计划）专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 142,
+      "elective": 28,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 44,
+          "elective": 7,
+          "total": 51,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            3
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 49,
+          "elective": 4,
+          "total": 53,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 12,
+          "elective": 10,
+          "total": 22,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 37,
+          "elective": 3,
+          "total": 40,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": [
+        {
+          "kind": "resolved",
+          "type": "课程明细核算结果",
+          "description": "课程表『通识教育』非方向必修课程学分求和44.0，学分学时分配表该类别必修学分55；两表口径或原文数值存在差异",
+          "status": "已按课程明细核算",
+          "detail": "通识教育必修课程逐门合计 44 学分；分配表的 55 学分不用于网站统计。",
+          "impact": "已按课程明细重新核算，分配表的差异数值不参与计算。",
+          "pages": [
+            3
+          ],
+          "planName": "计算机科学与技术（拔尖计划）",
+          "url": "/pdfs/p-205beef7281c.pdf",
+          "verifiedAt": "2026-10-19",
+          "calculatedAt": "2026-10-19",
+          "resolution": "course-details",
+          "computedCredits": 44,
+          "allocationCredits": 55,
+          "originalStatus": "待核对"
+        },
+        {
+          "kind": "resolved",
+          "type": "课程明细核算结果",
+          "description": "课程表『学科专业基础』非方向必修课程学分求和49.0，学分学时分配表该类别必修学分38.0；两表口径或原文数值存在差异",
+          "status": "已按课程明细核算",
+          "detail": "学科专业基础必修课程逐门合计 49 学分；分配表的 38 学分不用于网站统计。",
+          "impact": "已按课程明细重新核算，分配表的差异数值不参与计算。",
+          "pages": [
+            4
+          ],
+          "planName": "计算机科学与技术（拔尖计划）",
+          "url": "/pdfs/p-205beef7281c.pdf",
+          "verifiedAt": "2026-10-19",
+          "calculatedAt": "2026-10-19",
+          "resolution": "course-details",
+          "computedCredits": 49,
+          "allocationCredits": 38,
+          "originalStatus": "待核对"
+        },
+        {
+          "kind": "resolved",
+          "type": "课程明细核算结果",
+          "description": "课程表『实验实践环节』非方向必修课程学分求和37.0，学分学时分配表该类别必修学分30；两表口径或原文数值存在差异",
+          "status": "已按课程明细核算",
+          "detail": "实验实践环节必修课程逐门合计 37 学分；分配表的 30 学分不用于网站统计。",
+          "impact": "已按课程明细重新核算，分配表的差异数值不参与计算。",
+          "pages": [
+            5
+          ],
+          "planName": "计算机科学与技术（拔尖计划）",
+          "url": "/pdfs/p-205beef7281c.pdf",
+          "verifiedAt": "2026-10-19",
+          "calculatedAt": "2026-10-19",
+          "resolution": "course-details",
+          "computedCredits": 37,
+          "allocationCredits": 30,
+          "originalStatus": "待核对"
+        }
+      ]
+    },
+    {
+      "id": "p-5e2f05583c2a",
+      "name": "计算机科学与技术",
+      "file": "计算机科学与技术（第二学士学位）专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 67,
+      "elective": 13,
+      "total": 80,
+      "rows": [
+        {
+          "category": "学科专业基础",
+          "required": 35.5,
+          "elective": 2,
+          "total": 37.5,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            3
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 10.5,
+          "elective": 8,
+          "total": 18.5,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            3
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 21,
+          "elective": 3,
+          "total": 24,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 80,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-d61f57153030",
+      "name": "财务管理",
+      "file": "财务管理专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 121,
+      "elective": 39,
+      "total": 160,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 48.5,
+          "elective": 10,
+          "total": 58.5,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 25,
+          "elective": 13,
+          "total": 38,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 17,
+          "elective": 12,
+          "total": 29,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 30.5,
+          "elective": 0,
+          "total": 30.5,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 160,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-ad18eac0599a",
+      "name": "车辆工程",
+      "file": "车辆工程专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 151.5,
+      "elective": 18.5,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 64.5,
+          "elective": 10,
+          "total": 74.5,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 35,
+          "elective": 0,
+          "total": 35,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 12.5,
+          "elective": 4.5,
+          "total": 17,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 39.5,
+          "elective": 0,
+          "total": 39.5,
+          "requiredPages": [
+            5,
+            6
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-3a7d025fc850",
+      "name": "软件工程",
+      "file": "软件工程专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 136,
+      "elective": 34,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 57,
+          "elective": 7,
+          "total": 64,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 34,
+          "elective": 6,
+          "total": 40,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 8,
+          "elective": 11,
+          "total": 19,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 37,
+          "elective": 6,
+          "total": 43,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-18d5ee9fd9ea",
+      "name": "通信工程",
+      "file": "通信工程专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 145,
+      "elective": 25,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 57,
+          "elective": 10,
+          "total": 67,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            3
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 36,
+          "elective": 4,
+          "total": 40,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 12,
+          "elective": 4,
+          "total": 16,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 40,
+          "elective": 3,
+          "total": 43,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-0d021d26b597",
+      "name": "金属材料工程",
+      "file": "金属材料工程专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 148,
+      "elective": 22,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 58.5,
+          "elective": 10,
+          "total": 68.5,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 36,
+          "elective": 4,
+          "total": 40,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 14,
+          "elective": 4,
+          "total": 18,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 39.5,
+          "elective": 0,
+          "total": 39.5,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-118d9780eea7",
+      "name": "金融学",
+      "file": "金融学专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 123,
+      "elective": 37,
+      "total": 160,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 51.5,
+          "elective": 7,
+          "total": 58.5,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            3
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 26,
+          "elective": 10,
+          "total": 36,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 24,
+          "elective": 12,
+          "total": 36,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 21.5,
+          "elective": 4,
+          "total": 25.5,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 160,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-1e1f5a7f24cb",
+      "name": "预防医学",
+      "file": "预防医学专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 175,
+      "elective": 35,
+      "total": 210,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 42,
+          "elective": 10,
+          "total": 52,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 52,
+          "elective": 9,
+          "total": 61,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 41,
+          "elective": 12,
+          "total": 53,
+          "requiredPages": [
+            5,
+            6
+          ],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 40,
+          "elective": 0,
+          "total": 40,
+          "requiredPages": [
+            6,
+            7
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            7
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 210,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-f44f6b772a90",
+      "name": "食品科学与工程",
+      "file": "食品科学与工程专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 142,
+      "elective": 28,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 53,
+          "elective": 10,
+          "total": 63,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 37,
+          "elective": 6,
+          "total": 43,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 11.5,
+          "elective": 8,
+          "total": 19.5,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 40.5,
+          "elective": 0,
+          "total": 40.5,
+          "requiredPages": [
+            6
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": [
+        {
+          "kind": "resolved",
+          "type": "课程明细核算结果",
+          "description": "课程表『通识教育』非方向必修课程学分求和53.0，学分学时分配表该类别必修学分55.4；两表口径或原文数值存在差异",
+          "status": "已按课程明细核算",
+          "detail": "通识教育必修课程逐门合计 53 学分；分配表的 55.4 学分不用于网站统计。",
+          "impact": "已按课程明细重新核算，分配表的差异数值不参与计算。",
+          "pages": [
+            4
+          ],
+          "planName": "食品科学与工程",
+          "url": "/pdfs/p-f44f6b772a90.pdf",
+          "verifiedAt": null,
+          "calculatedAt": "2026-10-19",
+          "resolution": "course-details",
+          "computedCredits": 53,
+          "allocationCredits": 55.4,
+          "originalStatus": "待核对"
+        },
+        {
+          "kind": "resolved",
+          "type": "课程明细核算结果",
+          "description": "课程表『学科专业基础』非方向必修课程学分求和37.0，学分学时分配表该类别必修学分38；两表口径或原文数值存在差异",
+          "status": "已按课程明细核算",
+          "detail": "学科专业基础必修课程逐门合计 37 学分；分配表的 38 学分不用于网站统计。",
+          "impact": "已按课程明细重新核算，分配表的差异数值不参与计算。",
+          "pages": [
+            5
+          ],
+          "planName": "食品科学与工程",
+          "url": "/pdfs/p-f44f6b772a90.pdf",
+          "verifiedAt": null,
+          "calculatedAt": "2026-10-19",
+          "resolution": "course-details",
+          "computedCredits": 37,
+          "allocationCredits": 38,
+          "originalStatus": "待核对"
+        }
+      ]
+    },
+    {
+      "id": "p-c8e81fbecd85",
+      "name": "食品营养与健康",
+      "file": "食品营养与健康专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 142,
+      "elective": 28,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 53,
+          "elective": 10,
+          "total": 63,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 36,
+          "elective": 6,
+          "total": 42,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 12,
+          "elective": 8,
+          "total": 20,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 41,
+          "elective": 0,
+          "total": 41,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-b50f9f7f25bb",
+      "name": "食品质量与安全",
+      "file": "食品质量与安全专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 146,
+      "elective": 24,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 53,
+          "elective": 10,
+          "total": 63,
+          "requiredPages": [
+            3
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 34,
+          "elective": 4,
+          "total": 38,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            4
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 15,
+          "elective": 6,
+          "total": 21,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 44,
+          "elective": 0,
+          "total": 44,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    },
+    {
+      "id": "p-501c83898b86",
+      "name": "高分子材料与工程",
+      "file": "高分子材料与工程专业人才培养方案（2024版）.pdf",
+      "basis": "course-details",
+      "required": 137,
+      "elective": 33,
+      "total": 170,
+      "rows": [
+        {
+          "category": "通识教育",
+          "required": 56.5,
+          "elective": 10,
+          "total": 66.5,
+          "requiredPages": [
+            4
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "学科专业基础",
+          "required": 28.5,
+          "elective": 5,
+          "total": 33.5,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [
+            5
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "专业课程",
+          "required": 12.5,
+          "elective": 14,
+          "total": 26.5,
+          "requiredPages": [
+            5
+          ],
+          "electivePages": [
+            6
+          ],
+          "directionRequired": []
+        },
+        {
+          "category": "实验实践环节",
+          "required": 39.5,
+          "elective": 0,
+          "total": 39.5,
+          "requiredPages": [
+            6,
+            7
+          ],
+          "electivePages": [],
+          "directionRequired": []
+        },
+        {
+          "category": "进阶研学",
+          "required": 0,
+          "elective": 4,
+          "total": 4,
+          "requiredPages": [],
+          "electivePages": [
+            7
+          ],
+          "directionRequired": []
+        }
+      ],
+      "direction": null,
+      "equalDirectionTotals": false,
+      "electiveBasis": "课程明细表选修小计（规定修读学分）",
+      "statedCredits": 170,
+      "balanced": true,
+      "resolvedAllocationRecords": []
+    }
+  ]
+}

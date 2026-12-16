@@ -1,0 +1,1709 @@
+{
+  "schemaVersion": "stylekit-brief-v1",
+  "slug": "glassmorphism",
+  "name": "玻璃拟态",
+  "nameEn": "Glassmorphism",
+  "category": "modern",
+  "styleType": "visual",
+  "description": "Premium frosted glass with a nocturne temperament. Deep ink scenes and restrained light wells; the glass borrows light instead of carrying color — gaussian blur, saturation boost, lit top edges and film grain make glass that feels believable, not decorative.",
+  "tags": [],
+  "keywords": [
+    "glassmorphism",
+    "frosted glass",
+    "backdrop blur",
+    "backdrop-filter css",
+    "translucent ui",
+    "glass card",
+    "liquid glass",
+    "dark glass theme",
+    "film grain",
+    "glassmorphic dashboard"
+  ],
+  "philosophy": "Glassmorphism is optics, not a color scheme. Real glass has no color of its own — it borrows, bends and softens the light behind it. Apple's Liquid Glass material follows the same principle: glass takes color from the content layer and stays neutral itself.\n\nCore principles:\n- Colorless glass: Panels use only low-opacity white (5%-12%); every color comes from the scene behind\n- Deep night scenes: Near-black ink backgrounds with a few soft light wells give the glass something to refract\n- Light has direction: A lit top edge (inset highlight) and shaded bottom edge (inset shadow) separate real glass from \"translucent rectangles\"\n- One accent: Champagne gold #E4B863 appears only on primary actions and highlights, never as a surface color\n- Film grain: A 2%-3% noise overlay removes the plastic feel\n- Fluid motion: All transitions use spring easing to simulate glass physical inertia",
+  "aiRules": "# Nocturne Glassmorphism Design System\n\nYou are an expert frontend developer specializing in premium nocturne glassmorphism. Generate all code strictly following these specifications.\n\n## Style Identity\n- **Name**: Nocturne Glassmorphism\n- **Category**: Modern, Premium\n- **Essence**: Colorless glass over deep night scenes — the scene carries the color, the glass borrows the light\n- **Mood**: Quiet luxury, cinematic, composed, believable\n- **Inspiration**: Apple Liquid Glass material rules (glass takes color from content, never itself), architectural glazing, city lights through a rain-washed window\n\n---\n\n## Core Visual Principles\n\n### 1. Scene Before Glass (CRITICAL)\n```\nMANDATORY: Deep ink night base + 2-3 soft light wells. NEVER a flat or purple-pink gradient.\n\nBase: #0B1322 (deep ink blue) or #060A13 (near black)\nLight wells (radial gradients, large radius, soft):\n<div class=\"absolute -top-32 -right-20 w-[560px] h-[560px] rounded-full\"\n  style=\"background: radial-gradient(circle, rgba(124,156,196,0.28) 0%, transparent 65%)\" />\n<div class=\"absolute -bottom-36 -left-24 w-[520px] h-[520px] rounded-full\"\n  style=\"background: radial-gradient(circle, rgba(51,81,122,0.35) 0%, transparent 65%)\" />\nOptional single warm counterpoint:\n  radial-gradient(circle, rgba(228,184,99,0.12) 0%, transparent 60%)\n```\n\n### 2. Glass Panel Three-Layer Structure\n```\nLAYER 1 — Colorless Glass Surface:\nbg-white/5 to bg-white/12  (NEVER tinted, NEVER above 15%)\nbackdrop-blur-[40px] or backdrop-blur-[60px]\nbackdrop-saturate-[180%]\n\nLAYER 2 — Inner Luminance:\n<span class=\"absolute inset-0 bg-gradient-to-b from-white/12 to-transparent pointer-events-none\" />\n\nLAYER 3 — Directional Shadows (light comes from above):\nshadow-[0_16px_40px_rgba(3,7,18,0.5),inset_0_1px_0_rgba(255,255,255,0.22),inset_0_-1px_0_rgba(2,6,16,0.35)]\n```\n\n### 3. Film Grain\n```\nFull-viewport 2%-3% SVG feTurbulence noise overlay removes the plastic feel:\nopacity: 0.025; background-image: url(\"data:image/svg+xml,...feTurbulence type='fractalNoise' baseFrequency='0.8'...\")\n```\n\n### 4. Border System\n```\nDefault: border border-white/15\nHover: border-white/30 to border-white/35\n```\n\n### 5. Border Radius\n```\nREQUIRED: rounded-2xl (16px) or rounded-3xl (24px)\n```\n\n---\n\n## Interaction Specifications\n\n### Hover Effects\n| Element | Effect | Implementation |\n|---------|--------|----------------|\n| Cards | Lift + deeper shadow | hover:-translate-y-1 hover:shadow-[0_24px_64px_rgba(3,7,18,0.6),inset_0_1px_0_rgba(255,255,255,0.32),inset_0_-1px_0_rgba(2,6,16,0.35)] |\n| Buttons | Subtle lift + border brighten | hover:-translate-y-0.5 hover:border-white/35 hover:bg-white/15 |\n| Links | Background reveal | hover:bg-white/8 |\n\n### Specular Sweep (Light Reflection)\n```jsx\n<span className=\"absolute inset-0 -translate-x-[150%] skew-x-[-20deg]\n  bg-gradient-to-r from-transparent via-white/25 to-transparent\n  group-hover:translate-x-[150%] transition-transform duration-700 ease-out\n  pointer-events-none\" />\n```\n\n### Active State\n```\nactive:scale-[0.97]\n```\n\n---\n\n## Animation Rules\n\n### Spring Physics\n```\ntransition-all duration-500 ease-[cubic-bezier(0.16,1,0.3,1)]\n```\n\n### Timing Guidelines\n| Interaction | Duration | Easing |\n|-------------|----------|--------|\n| Hover lift | 500ms | cubic-bezier(0.16,1,0.3,1) |\n| Specular sweep | 700ms | ease-out |\n| Focus glow | 500ms | cubic-bezier(0.16,1,0.3,1) |\n| Active press | 150ms | ease-out |\n\n---\n\n## Color Palette\n\n### Night Scene (the background owns ALL color)\n| Token | Hex | Usage |\n|-------|-----|-------|\n| Night Deep | #060A13 | Darkest base, page edges |\n| Night | #0B1322 | Primary background |\n| Night Steel | #16233A | Elevated fields, section bands |\n| Moon Steel | #33517A | Light well color (deep) |\n| Moonlight | #7C9CC4 | Light well color (bright) |\n\n### Glass Surface (ALWAYS colorless)\n| Token | Value | Usage |\n|-------|-------|-------|\n| Glass BG | bg-white/5 to bg-white/12 | Panel backgrounds |\n| Glass BG Hover | bg-white/10 to bg-white/16 | Hover states |\n| Border | border-white/15 | Default borders |\n| Border Hover | border-white/30 | Hover borders |\n| Text Primary | text-white | Headlines |\n| Text Secondary | text-white/60 | Body copy |\n| Text Muted | text-white/40 | Captions |\n\n### The One Accent (use sparingly)\n| Token | Hex | Usage |\n|-------|-----|-------|\n| Champagne | #E4B863 | Primary CTA fills (at /15-/22 alpha), key numbers, borders (at /40) |\n| Champagne Bright | #F3DCA8 | Text on champagne buttons, highlighted words |\n\nChampagne button recipe:\n```\nbg-[#E4B863]/15 border border-[#E4B863]/40 text-[#F3DCA8]\nshadow-[0_4px_20px_rgba(228,184,99,0.15),inset_0_1px_0_rgba(243,220,168,0.35)]\nhover:bg-[#E4B863]/22 hover:border-[#E4B863]/55\n```\n\n---\n\n## Forbidden Patterns\n\n| Pattern | Reason |\n|---------|--------|\n| #667eea / #764ba2 / #f093fb gradients | The generic AI purple-pink look this style explicitly rejects |\n| Tinted glass panels (bg-purple-500/20 etc.) | Glass is colorless; color belongs to the scene |\n| Glass opacity above 15% | Becomes a solid block, kills the glass illusion |\n| Flat solid backgrounds | Nothing to refract |\n| bg-white, bg-black on panels | Glass requires translucency |\n| backdrop-blur-sm, backdrop-blur | Insufficient blur |\n| Omitting backdrop-saturate | Scene lights stop glowing through |\n| Single-layer shadow | No light direction, reads as flat translucency |\n| rounded-none, rounded-sm | Sharp corners break glass |\n| duration-100, duration-150 | Too fast, loses fluidity |\n| Multiple accent colors | One champagne accent only |\n\n---\n\n## Responsive Guidelines\n\n### Blur Scaling\n```\nMobile: backdrop-blur-[30px]\nDesktop (md:): backdrop-blur-[40px] to backdrop-blur-[60px]\n```\n\n### Shadow Scaling\n```\nMobile: shadow-[0_8px_24px_rgba(3,7,18,0.45),inset_0_1px_0_rgba(255,255,255,0.18)]\nDesktop: shadow-[0_16px_40px_rgba(3,7,18,0.5),inset_0_1px_0_rgba(255,255,255,0.22),inset_0_-1px_0_rgba(2,6,16,0.35)]\n```\n\n### Padding\n```\nCards: p-6 md:p-8 lg:p-10\nButtons: px-5 py-3 md:px-6 md:py-3.5\n```\n\n---\n\n## Component Templates\n\n### Glass Card\n```jsx\n<div className=\"group relative p-6 md:p-8\n  bg-white/8 backdrop-blur-[60px] backdrop-saturate-[180%]\n  border border-white/15 rounded-3xl\n  shadow-[0_16px_40px_rgba(3,7,18,0.5),inset_0_1px_0_rgba(255,255,255,0.22),inset_0_-1px_0_rgba(2,6,16,0.35)]\n  hover:border-white/30\n  hover:shadow-[0_24px_64px_rgba(3,7,18,0.6),inset_0_1px_0_rgba(255,255,255,0.32),inset_0_-1px_0_rgba(2,6,16,0.35)]\n  hover:-translate-y-1\n  transition-all duration-500 ease-[cubic-bezier(0.16,1,0.3,1)]\n  overflow-hidden\">\n  {/* Inner luminance */}\n  <span className=\"absolute inset-0 bg-gradient-to-b from-white/12 to-transparent pointer-events-none\" />\n  {/* Content */}\n  <div className=\"relative z-10\">...</div>\n</div>\n```\n\n---\n\n## Self-Verification Checklist\n\nBefore outputting code, verify:\n- [ ] Background is a deep ink night scene with soft light wells (NOT flat, NOT purple-pink)\n- [ ] Glass panels are colorless white at 5%-12% opacity\n- [ ] backdrop-blur-[40px] or higher present\n- [ ] backdrop-saturate-[180%] present\n- [ ] Shadows are directional (outer depth + lit top edge + shaded bottom edge)\n- [ ] Film grain overlay added\n- [ ] Champagne #E4B863 appears ONLY on primary actions/highlights\n- [ ] Borders use border-white/15\n- [ ] Corners are rounded-2xl or rounded-3xl\n- [ ] Transitions use spring easing cubic-bezier(0.16,1,0.3,1)\n- [ ] Body text is white/60 or brighter",
+  "doList": [
+    "Use a deep ink night base (like #0B1322) with 2-3 soft large-radius light wells (radial gradients)",
+    "Glass panels use bg-white/5 to bg-white/12 with backdrop-blur-[40px] or backdrop-blur-[60px]",
+    "Add saturation boost backdrop-saturate-[180%]",
+    "Give light a direction: inset 0 1px 0 white highlight (lit top edge) + inset 0 -1px 0 dark shade (bottom edge) + outer depth shadow",
+    "Overlay 2%-3% film grain (SVG feTurbulence) to remove the plastic feel",
+    "One accent only: champagne gold #E4B863 for primary CTAs, key numbers and highlighted text",
+    "Borders use border-white/15, increase to border-white/30 on hover",
+    "Rounded corners use rounded-2xl or rounded-3xl",
+    "Transitions use duration-500 + cubic-bezier(0.16,1,0.3,1) spring easing with slight hover lift"
+  ],
+  "dontList": [
+    "Do not use purple-pink AI gradients (#667eea, #764ba2, #f093fb style indigo-purple-pink combos)",
+    "Do not use glass on flat solid backgrounds (needs light wells or imagery to blur)",
+    "Do not exceed 15% glass opacity (it becomes a solid tinted block, not glass)",
+    "Do not use low blur values backdrop-blur-sm or backdrop-blur",
+    "Do not omit backdrop-saturate (the boost makes dark-scene lights glow through the glass)",
+    "Do not tint the glass panel itself (glass is colorless; color belongs to the scene)",
+    "Do not use opaque backgrounds bg-white, bg-black",
+    "Do not use sharp or small corners rounded-none, rounded-sm",
+    "Do not use fast transitions duration-100, duration-150",
+    "Do not use single-layer flat shadows (needs outer depth + lit top edge + shaded bottom edge)"
+  ],
+  "colors": {
+    "primary": "rgba(255, 255, 255, 0.08)",
+    "secondary": "rgba(255, 255, 255, 0.05)",
+    "accent": [
+      "#0B1322",
+      "#33517A",
+      "#7C9CC4",
+      "#E4B863"
+    ]
+  },
+  "globalCss": "/* Nocturne Glassmorphism Global Styles */\n\n:root {\n  --glass-blur: 40px;\n  --glass-blur-heavy: 60px;\n  --glass-saturate: 180%;\n  --glass-bg: rgba(255, 255, 255, 0.08);\n  --glass-bg-hover: rgba(255, 255, 255, 0.14);\n  --glass-border: rgba(255, 255, 255, 0.15);\n  --glass-border-hover: rgba(255, 255, 255, 0.3);\n  --glass-shadow: 0 16px 40px rgba(3, 7, 18, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.22), inset 0 -1px 0 rgba(2, 6, 16, 0.35);\n  --glass-shadow-hover: 0 24px 64px rgba(3, 7, 18, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.32), inset 0 -1px 0 rgba(2, 6, 16, 0.35);\n  --glass-spring: cubic-bezier(0.16, 1, 0.3, 1);\n  --night-deep: #060A13;\n  --night: #0B1322;\n  --night-steel: #16233A;\n  --moon-steel: #33517A;\n  --moonlight: #7C9CC4;\n  --champagne: #E4B863;\n}\n\n.glass {\n  background: var(--glass-bg);\n  backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate));\n  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate));\n  border: 1px solid var(--glass-border);\n  box-shadow: var(--glass-shadow);\n}\n\n.glass::before {\n  content: \"\";\n  position: absolute;\n  inset: 0;\n  background: linear-gradient(to bottom, rgba(255, 255, 255, 0.12), transparent 50%);\n  border-radius: inherit;\n  pointer-events: none;\n}\n\n.glass-container {\n  position: relative;\n  background:\n    radial-gradient(640px circle at 85% 12%, rgba(124, 156, 196, 0.22), transparent 60%),\n    radial-gradient(560px circle at 8% 85%, rgba(51, 81, 122, 0.3), transparent 60%),\n    radial-gradient(420px circle at 30% 40%, rgba(228, 184, 99, 0.08), transparent 55%),\n    linear-gradient(165deg, var(--night-deep) 0%, var(--night) 55%, var(--night-steel) 100%);\n  min-height: 100vh;\n}\n\n/* 2.5% film grain removes the plastic feel */\n.glass-grain::after {\n  content: \"\";\n  position: fixed;\n  inset: 0;\n  opacity: 0.025;\n  pointer-events: none;\n  background-image: url(\"data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E\");\n}\n\n@keyframes glassmorphism-fade-in {\n  from { opacity: 0; transform: translateY(8px); }\n  to { opacity: 1; transform: translateY(0); }\n}\n\n@keyframes glassmorphism-pulse {\n  0%, 100% { opacity: 1; }\n  50% { opacity: 0.7; }\n}\n\n.glassmorphism-accent-corner {\n  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 2rem), calc(100% - 2rem) 100%, 0 100%);\n}\n\n.glassmorphism-animate-in {\n  animation: glassmorphism-fade-in 0.5s ease-out both;\n}",
+  "components": {
+    "button": {
+      "name": "Button",
+      "description": "Nocturne glass button with directional edge light, specular sweep, and champagne primary variant",
+      "code": "<button className=\"group relative\n  px-6 py-3\n  bg-white/10 backdrop-blur-[40px] backdrop-saturate-[180%]\n  border border-white/20\n  rounded-2xl\n  text-white font-medium\n  shadow-[0_4px_16px_rgba(3,7,18,0.45),inset_0_1px_0_rgba(255,255,255,0.25),inset_0_-1px_0_rgba(2,6,16,0.3)]\n  hover:bg-white/15 hover:border-white/35\n  hover:shadow-[0_10px_32px_rgba(3,7,18,0.55),inset_0_1px_0_rgba(255,255,255,0.35),inset_0_-1px_0_rgba(2,6,16,0.3)]\n  hover:-translate-y-0.5\n  active:scale-[0.97]\n  transition-all duration-500 ease-[cubic-bezier(0.16,1,0.3,1)]\n  overflow-hidden\n\">\n  <span className=\"absolute inset-0 bg-gradient-to-b from-white/12 to-transparent pointer-events-none\" />\n  <span className=\"absolute inset-0 -translate-x-[150%] skew-x-[-20deg] bg-gradient-to-r from-transparent via-white/25 to-transparent group-hover:translate-x-[150%] transition-transform duration-700 ease-out pointer-events-none\" />\n  <span className=\"relative z-10\">Frosted Glass</span>\n</button>\n\n{/* Primary action: the ONLY place the champagne accent appears */}\n<button className=\"group relative\n  px-6 py-3\n  bg-[#E4B863]/15 backdrop-blur-[40px] backdrop-saturate-[180%]\n  border border-[#E4B863]/40\n  rounded-2xl\n  text-[#F3DCA8] font-medium\n  shadow-[0_4px_20px_rgba(228,184,99,0.15),inset_0_1px_0_rgba(243,220,168,0.35),inset_0_-1px_0_rgba(2,6,16,0.3)]\n  hover:bg-[#E4B863]/22 hover:border-[#E4B863]/55\n  hover:-translate-y-0.5\n  active:scale-[0.97]\n  transition-all duration-500 ease-[cubic-bezier(0.16,1,0.3,1)]\n  overflow-hidden\n\">\n  <span className=\"absolute inset-0 bg-gradient-to-b from-[#F3DCA8]/15 to-transparent pointer-events-none\" />\n  <span className=\"relative z-10\">Primary Action</span>\n</button>"
+    },
+    "card": {
+      "name": "Card",
+      "description": "Nocturne glass card with directional edge light, grain-friendly surface, and depth hover",
+      "code": "<div className=\"group relative\n  p-6 md:p-8\n  bg-white/8 backdrop-blur-[60px] backdrop-saturate-[180%]\n  border border-white/15\n  rounded-3xl\n  shadow-[0_16px_40px_rgba(3,7,18,0.5),inset_0_1px_0_rgba(255,255,255,0.22),inset_0_-1px_0_rgba(2,6,16,0.35)]\n  hover:border-white/30\n  hover:shadow-[0_24px_64px_rgba(3,7,18,0.6),inset_0_1px_0_rgba(255,255,255,0.32),inset_0_-1px_0_rgba(2,6,16,0.35)]\n  hover:-translate-y-1\n  transition-all duration-500 ease-[cubic-bezier(0.16,1,0.3,1)]\n  overflow-hidden\n\">\n  <span className=\"absolute inset-0 bg-gradient-to-b from-white/12 to-transparent pointer-events-none\" />\n  <span className=\"absolute inset-0 -translate-x-[150%] skew-x-[-20deg] bg-gradient-to-r from-transparent via-white/12 to-transparent group-hover:translate-x-[150%] transition-transform duration-1000 ease-out pointer-events-none\" />\n  <div className=\"relative z-10\">\n    <h3 className=\"text-xl font-semibold text-white mb-2\">\n      Nocturne Glass Card\n    </h3>\n    <p className=\"text-white/60\">\n      The scene carries the color; the glass stays neutral\n    </p>\n  </div>\n</div>"
+    },
+    "input": {
+      "name": "Input",
+      "description": "Nocturne glass input with inner shade and quiet focus luminance",
+      "code": "<input\n  type=\"text\"\n  placeholder=\"Type here...\"\n  className=\"\n    w-full px-5 py-3.5\n    bg-white/6 backdrop-blur-[40px] backdrop-saturate-[180%]\n    border border-white/15\n    rounded-2xl\n    text-white placeholder-white/35\n    shadow-[inset_0_1px_0_rgba(255,255,255,0.15),inset_0_-1px_0_rgba(2,6,16,0.3)]\n    focus:outline-none focus:border-white/35 focus:bg-white/10\n    focus:shadow-[0_0_0_3px_rgba(228,184,99,0.15),inset_0_1px_0_rgba(255,255,255,0.25)]\n    transition-all duration-500 ease-[cubic-bezier(0.16,1,0.3,1)]\n  \"\n/>"
+    },
+    "nav": {
+      "name": "Navigation",
+      "description": "Fixed nocturne glass navigation bar with subtle depth",
+      "code": "<nav className=\"\n  fixed top-0 left-0 right-0 z-50\n  px-6 py-3\n  bg-white/6 backdrop-blur-[60px] backdrop-saturate-[180%]\n  border-b border-white/10\n  shadow-[0_1px_0_rgba(255,255,255,0.08)]\n\">\n  <div className=\"max-w-6xl mx-auto flex items-center justify-between\">\n    <a href=\"/\" className=\"text-white font-bold text-lg tracking-tight\">\n      Logo\n    </a>\n    <div className=\"flex items-center gap-1\">\n      <a href=\"#\" className=\"px-4 py-2 rounded-xl text-white/65 hover:text-white hover:bg-white/8 transition-all duration-300\">\n        Home\n      </a>\n      <a href=\"#\" className=\"px-4 py-2 rounded-xl text-white/65 hover:text-white hover:bg-white/8 transition-all duration-300\">\n        About\n      </a>\n    </div>\n  </div>\n</nav>"
+    },
+    "hero": {
+      "name": "Hero",
+      "description": "Nocturne glass hero with deep ink scene, soft light wells, and film grain",
+      "code": "<section className=\"\n  relative min-h-screen\n  flex items-center justify-center\n  bg-[#0B1322]\n  px-6 overflow-hidden\n\">\n  {/* Light wells: the scene provides the color, not the glass */}\n  <div className=\"absolute top-[-120px] right-[-80px] w-[560px] h-[560px] rounded-full pointer-events-none\"\n    style={{ background: \"radial-gradient(circle, rgba(124,156,196,0.28) 0%, transparent 65%)\" }} />\n  <div className=\"absolute bottom-[-140px] left-[-100px] w-[520px] h-[520px] rounded-full pointer-events-none\"\n    style={{ background: \"radial-gradient(circle, rgba(51,81,122,0.35) 0%, transparent 65%)\" }} />\n  <div className=\"absolute top-1/3 left-1/4 w-[300px] h-[300px] rounded-full pointer-events-none\"\n    style={{ background: \"radial-gradient(circle, rgba(228,184,99,0.12) 0%, transparent 60%)\" }} />\n\n  <div className=\"\n    relative max-w-2xl mx-auto text-center\n    p-10 md:p-14\n    bg-white/8 backdrop-blur-[60px] backdrop-saturate-[180%]\n    border border-white/15\n    rounded-3xl\n    shadow-[0_24px_64px_rgba(3,7,18,0.55),inset_0_1px_0_rgba(255,255,255,0.25),inset_0_-1px_0_rgba(2,6,16,0.35)]\n    overflow-hidden\n  \">\n    <span className=\"absolute inset-0 bg-gradient-to-b from-white/12 to-transparent pointer-events-none\" />\n    <h1 className=\"relative text-4xl md:text-6xl font-bold text-white mb-6\">\n      Glass Borrows Light\n    </h1>\n    <p className=\"relative text-lg text-white/65 mb-8\">\n      Deep scenes, soft light wells, one champagne accent\n    </p>\n    <button className=\"\n      relative px-8 py-4\n      bg-[#E4B863]/15 backdrop-blur-[40px] backdrop-saturate-[180%]\n      border border-[#E4B863]/40\n      rounded-2xl\n      text-[#F3DCA8] font-semibold\n      shadow-[0_4px_20px_rgba(228,184,99,0.15),inset_0_1px_0_rgba(243,220,168,0.35)]\n      hover:bg-[#E4B863]/22 hover:border-[#E4B863]/55\n      transition-all duration-500 ease-[cubic-bezier(0.16,1,0.3,1)]\n    \">\n      Explore\n    </button>\n  </div>\n</section>"
+    }
+  },
+  "variants": [
+    {
+      "id": "glassmorphism-warm",
+      "name": "玻璃拟态·暖夜",
+      "nameEn": "Glassmorphism Ember",
+      "description": "Warm ember-night variant: near-black coffee base with amber light wells",
+      "colors": {
+        "primary": "rgba(255, 255, 255, 0.08)",
+        "secondary": "rgba(255, 255, 255, 0.05)",
+        "accent": [
+          "#120D0A",
+          "#5C3A1E",
+          "#C98F4E",
+          "#F0C987"
+        ]
+      }
+    },
+    {
+      "id": "glassmorphism-cool",
+      "name": "玻璃拟态·松夜",
+      "nameEn": "Glassmorphism Pine",
+      "description": "Cool pine-night variant: deep forest base with sage light wells",
+      "colors": {
+        "primary": "rgba(255, 255, 255, 0.08)",
+        "secondary": "rgba(255, 255, 255, 0.05)",
+        "accent": [
+          "#081210",
+          "#1F4D3A",
+          "#7FB69E",
+          "#DCE8DF"
+        ]
+      }
+    }
+  ],
+  "tokens": {
+    "border": {
+      "width": "border",
+      "color": "border-white/15",
+      "radius": "rounded-3xl",
+      "style": "border-solid"
+    },
+    "shadow": {
+      "sm": "shadow-[0_2px_8px_rgba(3,7,18,0.35),inset_0_1px_0_rgba(255,255,255,0.18)]",
+      "md": "shadow-[0_8px_24px_rgba(3,7,18,0.45),inset_0_1px_0_rgba(255,255,255,0.22),inset_0_-1px_0_rgba(2,6,16,0.3)]",
+      "lg": "shadow-[0_16px_48px_rgba(3,7,18,0.55),0_0_0_1px_rgba(255,255,255,0.08),inset_0_1px_0_rgba(255,255,255,0.25),inset_0_-1px_0_rgba(2,6,16,0.35)]",
+      "none": "shadow-none",
+      "hover": "hover:shadow-[0_20px_60px_rgba(3,7,18,0.65),0_0_0_1px_rgba(255,255,255,0.12),inset_0_1px_0_rgba(255,255,255,0.32)]",
+      "focus": "focus:shadow-[0_0_0_3px_rgba(228,184,99,0.18),0_8px_24px_rgba(3,7,18,0.45)]",
+      "colored": {
+        "inner": "shadow-[inset_0_1px_1px_rgba(255,255,255,0.3),inset_0_-1px_1px_rgba(2,6,16,0.35)]",
+        "glow": "shadow-[0_0_40px_rgba(124,156,196,0.15),0_0_80px_rgba(124,156,196,0.05)]",
+        "blue": "shadow-[0_0_24px_rgba(124,156,196,0.3),inset_0_1px_0_rgba(124,156,196,0.2)]",
+        "green": "shadow-[0_0_16px_rgba(228,184,99,0.3),inset_0_1px_0_rgba(228,184,99,0.2)]"
+      }
+    },
+    "interaction": {
+      "transition": "transition-all duration-500 ease-[cubic-bezier(0.16,1,0.3,1)]",
+      "active": "active:scale-[0.97]",
+      "hoverOpacity": "hover:bg-white/15"
+    },
+    "typography": {
+      "heading": "font-semibold text-white",
+      "body": "text-white/80",
+      "mono": "font-mono text-white/85",
+      "sizes": {
+        "hero": "text-4xl md:text-6xl",
+        "h1": "text-3xl md:text-5xl",
+        "h2": "text-2xl md:text-3xl",
+        "h3": "text-xl md:text-2xl",
+        "body": "text-sm md:text-base",
+        "small": "text-xs"
+      }
+    },
+    "spacing": {
+      "section": "py-16 md:py-24",
+      "container": "px-6 md:px-8",
+      "card": "p-6 md:p-8",
+      "gap": {
+        "sm": "gap-4",
+        "md": "gap-6",
+        "lg": "gap-8"
+      }
+    },
+    "colors": {
+      "background": {
+        "primary": "bg-white/8 backdrop-blur-[40px] backdrop-saturate-[180%]",
+        "secondary": "bg-white/12 backdrop-blur-[60px] backdrop-saturate-[180%]",
+        "accent": [
+          "bg-[radial-gradient(640px_circle_at_85%_10%,rgba(124,156,196,0.25),transparent_60%),radial-gradient(560px_circle_at_10%_90%,rgba(51,81,122,0.3),transparent_60%)] bg-[#0B1322]",
+          "bg-[radial-gradient(640px_circle_at_80%_15%,rgba(201,143,78,0.22),transparent_60%),radial-gradient(560px_circle_at_12%_88%,rgba(92,58,30,0.35),transparent_60%)] bg-[#120D0A]",
+          "bg-[radial-gradient(640px_circle_at_85%_12%,rgba(127,182,158,0.2),transparent_60%),radial-gradient(560px_circle_at_10%_88%,rgba(31,77,58,0.35),transparent_60%)] bg-[#081210]"
+        ]
+      },
+      "text": {
+        "primary": "text-white",
+        "secondary": "text-white/80",
+        "muted": "text-white/50"
+      },
+      "button": {
+        "primary": "bg-white/12 text-white backdrop-blur-[40px] backdrop-saturate-[180%]",
+        "secondary": "bg-white/6 text-white/85 backdrop-blur-[30px] backdrop-saturate-[160%]"
+      }
+    },
+    "forbidden": {
+      "classes": [
+        "rounded-none",
+        "rounded-sm",
+        "rounded",
+        "bg-white",
+        "bg-black",
+        "bg-gray-100",
+        "bg-gray-900",
+        "shadow-none",
+        "backdrop-blur-sm",
+        "backdrop-blur",
+        "duration-100",
+        "duration-150",
+        "border-black",
+        "border-gray-500",
+        "from-indigo-600",
+        "via-purple-600",
+        "to-pink-500"
+      ],
+      "patterns": [
+        "^rounded-none",
+        "^rounded-sm$",
+        "^rounded$",
+        "^bg-(?!white\\/|gradient|\\[|transparent)",
+        "^border-(?!white\\/|\\[)",
+        "^backdrop-blur$",
+        "^backdrop-blur-sm$",
+        "^duration-(100|150)$"
+      ],
+      "reasons": {
+        "rounded-none": "Glassmorphism requires large rounded corners (rounded-2xl or rounded-3xl)",
+        "rounded-sm": "Glassmorphism requires large rounded corners (rounded-2xl or rounded-3xl)",
+        "rounded": "Glassmorphism requires large rounded corners (rounded-2xl or rounded-3xl)",
+        "bg-white": "Glassmorphism uses semi-transparent surfaces (bg-white/5 to bg-white/12)",
+        "bg-black": "Glassmorphism requires semi-transparent surfaces, not opaque colors",
+        "backdrop-blur-sm": "Glassmorphism requires high blur (backdrop-blur-[40px] or higher)",
+        "backdrop-blur": "Glassmorphism requires high blur (backdrop-blur-[40px] or higher)",
+        "duration-100": "Glassmorphism uses fluid animations (duration-500 with spring easing)",
+        "duration-150": "Glassmorphism uses fluid animations (duration-500 with spring easing)",
+        "border-black": "Glassmorphism uses luminous white borders (border-white/15 to border-white/35)",
+        "from-indigo-600": "The purple-pink AI gradient is the exact cliche this style rejects; use deep night scenes with light wells",
+        "via-purple-600": "The purple-pink AI gradient is the exact cliche this style rejects; use deep night scenes with light wells",
+        "to-pink-500": "The purple-pink AI gradient is the exact cliche this style rejects; use deep night scenes with light wells"
+      }
+    },
+    "required": {
+      "button": [
+        "bg-white/10 backdrop-blur-[40px] backdrop-saturate-[180%]",
+        "border border-white/20",
+        "rounded-2xl",
+        "text-white",
+        "shadow-[0_4px_16px_rgba(3,7,18,0.45),inset_0_1px_0_rgba(255,255,255,0.25),inset_0_-1px_0_rgba(2,6,16,0.3)]",
+        "hover:bg-white/15 hover:border-white/35 hover:shadow-[0_10px_32px_rgba(3,7,18,0.55),inset_0_1px_0_rgba(255,255,255,0.35)]",
+        "hover:-translate-y-0.5",
+        "transition-all duration-500 ease-[cubic-bezier(0.16,1,0.3,1)]"
+      ],
+      "card": [
+        "bg-white/8 backdrop-blur-[60px] backdrop-saturate-[180%]",
+        "border border-white/15",
+        "rounded-3xl",
+        "shadow-[0_16px_40px_rgba(3,7,18,0.5),inset_0_1px_0_rgba(255,255,255,0.22),inset_0_-1px_0_rgba(2,6,16,0.35)]",
+        "[background-image:linear-gradient(to_bottom,rgba(255,255,255,0.12),transparent_50%)]"
+      ],
+      "input": [
+        "bg-white/6 backdrop-blur-[40px] backdrop-saturate-[180%]",
+        "border border-white/15",
+        "rounded-2xl",
+        "text-white placeholder-white/35",
+        "shadow-[inset_0_1px_0_rgba(255,255,255,0.15),inset_0_-1px_0_rgba(2,6,16,0.3)]",
+        "focus:outline-none focus:border-white/35 focus:bg-white/10",
+        "focus:shadow-[0_0_0_3px_rgba(228,184,99,0.15),inset_0_1px_0_rgba(255,255,255,0.25)]",
+        "transition-all duration-500 ease-[cubic-bezier(0.16,1,0.3,1)]"
+      ]
+    }
+  },
+  "recipes": {
+    "button": {
+      "id": "button",
+      "name": "Button",
+      "nameZh": "按钮",
+      "description": "Liquid glass button with edge highlight, saturation boost and fluid transition",
+      "skeleton": {
+        "element": "button",
+        "baseClasses": [
+          "font-medium",
+          "backdrop-blur-2xl backdrop-saturate-150",
+          "rounded-2xl",
+          "border border-white/40",
+          "ring-1 ring-inset ring-white/20",
+          "transition-all duration-300 ease-out"
+        ]
+      },
+      "parameters": [
+        {
+          "id": "size",
+          "label": "Size",
+          "labelZh": "尺寸",
+          "type": "select",
+          "options": [
+            {
+              "value": "sm",
+              "label": "Small",
+              "labelZh": "小",
+              "classes": "px-4 py-2 text-sm"
+            },
+            {
+              "value": "md",
+              "label": "Medium",
+              "labelZh": "中",
+              "classes": "px-5 py-2.5 md:px-6 md:py-3 text-sm md:text-base"
+            },
+            {
+              "value": "lg",
+              "label": "Large",
+              "labelZh": "大",
+              "classes": "px-6 py-3 md:px-8 md:py-4 text-base md:text-lg"
+            }
+          ],
+          "default": "md"
+        },
+        {
+          "id": "fullWidth",
+          "label": "Full Width",
+          "labelZh": "全宽",
+          "type": "boolean",
+          "default": false,
+          "trueClasses": "w-full"
+        }
+      ],
+      "variants": {
+        "primary": {
+          "id": "primary",
+          "label": "Primary",
+          "labelZh": "主要",
+          "classes": [
+            "bg-white/25 text-white",
+            "shadow-lg shadow-black/5"
+          ]
+        },
+        "secondary": {
+          "id": "secondary",
+          "label": "Secondary",
+          "labelZh": "次要",
+          "classes": [
+            "bg-white/15 text-white",
+            "shadow-md shadow-black/5"
+          ]
+        },
+        "accent": {
+          "id": "accent",
+          "label": "Accent",
+          "labelZh": "强调",
+          "classes": [
+            "bg-[#007AFF]/30 text-white",
+            "shadow-lg shadow-[#007AFF]/20"
+          ]
+        },
+        "outline": {
+          "id": "outline",
+          "label": "Outline",
+          "labelZh": "轮廓",
+          "classes": [
+            "bg-transparent text-white",
+            "border-white/50",
+            "ring-white/30"
+          ]
+        }
+      },
+      "slots": [
+        {
+          "id": "icon",
+          "label": "Icon",
+          "labelZh": "图标",
+          "required": false,
+          "type": "icon"
+        },
+        {
+          "id": "label",
+          "label": "Label",
+          "labelZh": "文字",
+          "required": true,
+          "default": "Click Me",
+          "type": "text"
+        }
+      ],
+      "states": {
+        "hover": [
+          "hover:bg-white/35",
+          "hover:ring-white/30",
+          "hover:shadow-xl hover:shadow-black/10"
+        ],
+        "active": [
+          "active:scale-[0.98]"
+        ],
+        "disabled": [
+          "opacity-50 cursor-not-allowed"
+        ]
+      }
+    },
+    "card": {
+      "id": "card",
+      "name": "Card",
+      "nameZh": "卡片",
+      "description": "Liquid glass card with multi-layer depth, edge refraction and top highlight gradient",
+      "skeleton": {
+        "element": "div",
+        "baseClasses": [
+          "bg-white/20",
+          "backdrop-blur-3xl backdrop-saturate-150",
+          "rounded-3xl",
+          "border border-white/30",
+          "ring-1 ring-inset ring-white/25",
+          "shadow-xl shadow-black/10",
+          "[background-image:linear-gradient(to_bottom,rgba(255,255,255,0.15),transparent)]",
+          "transition-all duration-300 ease-out"
+        ]
+      },
+      "parameters": [
+        {
+          "id": "padding",
+          "label": "Padding",
+          "labelZh": "内边距",
+          "type": "select",
+          "options": [
+            {
+              "value": "sm",
+              "label": "Small",
+              "labelZh": "小",
+              "classes": "p-4 md:p-5"
+            },
+            {
+              "value": "md",
+              "label": "Medium",
+              "labelZh": "中",
+              "classes": "p-5 md:p-7"
+            },
+            {
+              "value": "lg",
+              "label": "Large",
+              "labelZh": "大",
+              "classes": "p-6 md:p-8"
+            }
+          ],
+          "default": "md"
+        },
+        {
+          "id": "interactive",
+          "label": "Interactive",
+          "labelZh": "可交互",
+          "type": "boolean",
+          "default": true,
+          "trueClasses": "hover:-translate-y-1 cursor-pointer"
+        }
+      ],
+      "variants": {
+        "default": {
+          "id": "default",
+          "label": "Default",
+          "labelZh": "默认",
+          "classes": []
+        },
+        "light": {
+          "id": "light",
+          "label": "Light",
+          "labelZh": "浅色",
+          "classes": [
+            "bg-white/30",
+            "ring-white/30"
+          ]
+        },
+        "dark": {
+          "id": "dark",
+          "label": "Dark",
+          "labelZh": "深色",
+          "classes": [
+            "bg-black/20",
+            "border-white/20",
+            "ring-white/15"
+          ]
+        },
+        "accent": {
+          "id": "accent",
+          "label": "Accent",
+          "labelZh": "强调",
+          "classes": [
+            "bg-[#007AFF]/20",
+            "border-[#007AFF]/30",
+            "ring-[#007AFF]/20"
+          ]
+        }
+      },
+      "slots": [
+        {
+          "id": "title",
+          "label": "Title",
+          "labelZh": "标题",
+          "required": false,
+          "default": "Card Title",
+          "type": "text"
+        },
+        {
+          "id": "children",
+          "label": "Content",
+          "labelZh": "内容",
+          "required": true,
+          "default": "Card content goes here",
+          "type": "children"
+        }
+      ],
+      "states": {
+        "hover": [
+          "hover:bg-white/25",
+          "hover:ring-white/35",
+          "hover:shadow-2xl hover:shadow-black/15"
+        ]
+      }
+    },
+    "input": {
+      "id": "input",
+      "name": "Input",
+      "nameZh": "输入框",
+      "description": "Liquid glass input with enhanced focus glow and edge highlights",
+      "skeleton": {
+        "element": "input",
+        "baseClasses": [
+          "w-full",
+          "bg-white/15",
+          "backdrop-blur-2xl backdrop-saturate-150",
+          "rounded-2xl",
+          "border border-white/30",
+          "ring-1 ring-inset ring-white/20",
+          "text-white",
+          "placeholder:text-white/50",
+          "focus:outline-none",
+          "transition-all duration-300 ease-out"
+        ]
+      },
+      "parameters": [
+        {
+          "id": "size",
+          "label": "Size",
+          "labelZh": "尺寸",
+          "type": "select",
+          "options": [
+            {
+              "value": "sm",
+              "label": "Small",
+              "labelZh": "小",
+              "classes": "px-3 py-2 text-sm"
+            },
+            {
+              "value": "md",
+              "label": "Medium",
+              "labelZh": "中",
+              "classes": "px-4 py-2.5 md:px-5 md:py-3 text-sm md:text-base"
+            },
+            {
+              "value": "lg",
+              "label": "Large",
+              "labelZh": "大",
+              "classes": "px-5 py-3 md:px-6 md:py-4 text-base md:text-lg"
+            }
+          ],
+          "default": "md"
+        }
+      ],
+      "variants": {
+        "default": {
+          "id": "default",
+          "label": "Default",
+          "labelZh": "默认",
+          "classes": []
+        },
+        "filled": {
+          "id": "filled",
+          "label": "Filled",
+          "labelZh": "填充",
+          "classes": [
+            "bg-white/25"
+          ]
+        }
+      },
+      "slots": [
+        {
+          "id": "placeholder",
+          "label": "Placeholder",
+          "labelZh": "占位符",
+          "required": false,
+          "default": "Type here...",
+          "type": "text"
+        }
+      ],
+      "states": {
+        "focus": [
+          "focus:bg-white/25",
+          "focus:border-white/50",
+          "focus:ring-white/40",
+          "focus:shadow-[0_0_20px_rgba(255,255,255,0.15)]"
+        ],
+        "disabled": [
+          "opacity-50 cursor-not-allowed"
+        ]
+      }
+    },
+    "modal": {
+      "id": "modal",
+      "name": "Modal",
+      "nameZh": "模态框",
+      "description": "Liquid glass modal with inner glow border and depth shadow",
+      "skeleton": {
+        "element": "div",
+        "baseClasses": [
+          "bg-white/20",
+          "backdrop-blur-3xl backdrop-saturate-150",
+          "rounded-3xl",
+          "border border-white/30",
+          "ring-1 ring-inset ring-white/25",
+          "shadow-2xl shadow-black/20",
+          "[background-image:linear-gradient(to_bottom,rgba(255,255,255,0.15),transparent)]"
+        ]
+      },
+      "parameters": [
+        {
+          "id": "size",
+          "label": "Size",
+          "labelZh": "尺寸",
+          "type": "select",
+          "options": [
+            {
+              "value": "sm",
+              "label": "Small",
+              "labelZh": "小",
+              "classes": "max-w-sm p-5"
+            },
+            {
+              "value": "md",
+              "label": "Medium",
+              "labelZh": "中",
+              "classes": "max-w-md p-6"
+            },
+            {
+              "value": "lg",
+              "label": "Large",
+              "labelZh": "大",
+              "classes": "max-w-lg p-8"
+            }
+          ],
+          "default": "md"
+        }
+      ],
+      "variants": {
+        "default": {
+          "id": "default",
+          "label": "Default",
+          "labelZh": "默认",
+          "classes": []
+        }
+      },
+      "slots": [
+        {
+          "id": "title",
+          "label": "Title",
+          "labelZh": "标题",
+          "required": false,
+          "default": "Modal Title",
+          "type": "text"
+        },
+        {
+          "id": "children",
+          "label": "Content",
+          "labelZh": "内容",
+          "required": true,
+          "type": "children"
+        }
+      ],
+      "states": {}
+    },
+    "pill": {
+      "id": "pill",
+      "name": "Pill Badge",
+      "nameZh": "胶囊徽章",
+      "description": "Capsule-shaped liquid glass badge with inner shadow highlight",
+      "skeleton": {
+        "element": "div",
+        "baseClasses": [
+          "inline-flex items-center gap-1.5",
+          "bg-white/20",
+          "backdrop-blur-xl backdrop-saturate-150",
+          "rounded-full",
+          "border border-white/30",
+          "ring-1 ring-inset ring-white/20",
+          "shadow-[inset_0_1px_1px_rgba(255,255,255,0.3)]",
+          "text-white"
+        ]
+      },
+      "parameters": [
+        {
+          "id": "size",
+          "label": "Size",
+          "labelZh": "尺寸",
+          "type": "select",
+          "options": [
+            {
+              "value": "sm",
+              "label": "Small",
+              "labelZh": "小",
+              "classes": "px-2.5 py-1 text-xs"
+            },
+            {
+              "value": "md",
+              "label": "Medium",
+              "labelZh": "中",
+              "classes": "px-4 py-1.5 text-sm"
+            }
+          ],
+          "default": "sm"
+        }
+      ],
+      "variants": {
+        "default": {
+          "id": "default",
+          "label": "Default",
+          "labelZh": "默认",
+          "classes": []
+        },
+        "success": {
+          "id": "success",
+          "label": "Success",
+          "labelZh": "成功",
+          "classes": [
+            "bg-[#34C759]/25 border-[#34C759]/40"
+          ]
+        },
+        "warning": {
+          "id": "warning",
+          "label": "Warning",
+          "labelZh": "警告",
+          "classes": [
+            "bg-[#FF9500]/25 border-[#FF9500]/40"
+          ]
+        },
+        "error": {
+          "id": "error",
+          "label": "Error",
+          "labelZh": "错误",
+          "classes": [
+            "bg-[#FF2D55]/25 border-[#FF2D55]/40"
+          ]
+        }
+      },
+      "slots": [
+        {
+          "id": "icon",
+          "label": "Icon",
+          "labelZh": "图标",
+          "required": false,
+          "type": "icon"
+        },
+        {
+          "id": "label",
+          "label": "Label",
+          "labelZh": "文字",
+          "required": true,
+          "default": "Badge",
+          "type": "text"
+        }
+      ],
+      "states": {}
+    },
+    "toggle": {
+      "id": "toggle",
+      "name": "Toggle Switch",
+      "nameZh": "开关",
+      "description": "iOS-style liquid glass toggle switch with glow effect",
+      "skeleton": {
+        "element": "button",
+        "baseClasses": [
+          "relative",
+          "w-12 h-7",
+          "bg-white/20",
+          "backdrop-blur-xl backdrop-saturate-150",
+          "rounded-full",
+          "border border-white/30",
+          "ring-1 ring-inset ring-white/15",
+          "transition-all duration-300 ease-out"
+        ]
+      },
+      "parameters": [
+        {
+          "id": "visible",
+          "label": "Visible",
+          "labelZh": "可见",
+          "type": "boolean",
+          "default": true,
+          "trueClasses": "opacity-100",
+          "falseClasses": "opacity-0"
+        }
+      ],
+      "variants": {
+        "default": {
+          "id": "default",
+          "label": "Default",
+          "labelZh": "默认",
+          "classes": []
+        }
+      },
+      "slots": [
+        {
+          "id": "children",
+          "label": "Content",
+          "labelZh": "内容",
+          "required": false,
+          "type": "children"
+        }
+      ],
+      "states": {
+        "active": [
+          "[&.active]:bg-[#34C759]/40",
+          "[&.active]:border-[#34C759]/50",
+          "[&.active]:ring-[#34C759]/30",
+          "[&.active]:shadow-[0_0_12px_rgba(52,199,89,0.4)]"
+        ]
+      }
+    },
+    "nav": {
+      "id": "nav",
+      "name": "Navigation",
+      "nameZh": "导航栏",
+      "description": "Fixed liquid glass navigation bar with bottom highlight edge",
+      "skeleton": {
+        "element": "nav",
+        "baseClasses": [
+          "bg-white/10",
+          "backdrop-blur-3xl backdrop-saturate-150",
+          "border-b border-white/20",
+          "shadow-[0_1px_0_0_rgba(255,255,255,0.1)]",
+          "px-4 md:px-8",
+          "py-3 md:py-4"
+        ]
+      },
+      "parameters": [
+        {
+          "id": "sticky",
+          "label": "Sticky",
+          "labelZh": "固定",
+          "type": "boolean",
+          "default": false,
+          "trueClasses": "fixed top-0 left-0 right-0 z-50"
+        }
+      ],
+      "variants": {
+        "default": {
+          "id": "default",
+          "label": "Default",
+          "labelZh": "默认",
+          "classes": []
+        },
+        "solid": {
+          "id": "solid",
+          "label": "Solid",
+          "labelZh": "实色",
+          "classes": [
+            "bg-white/20"
+          ]
+        }
+      },
+      "slots": [
+        {
+          "id": "logo",
+          "label": "Logo",
+          "labelZh": "Logo",
+          "required": true,
+          "default": "BRAND",
+          "type": "text"
+        },
+        {
+          "id": "children",
+          "label": "Links",
+          "labelZh": "链接",
+          "required": false,
+          "type": "children"
+        }
+      ],
+      "states": {}
+    },
+    "slider": {
+      "id": "slider",
+      "name": "Slider",
+      "nameZh": "滑块",
+      "description": "Liquid glass slider with glowing thumb and translucent track",
+      "skeleton": {
+        "element": "div",
+        "baseClasses": [
+          "relative",
+          "h-2",
+          "bg-white/15",
+          "backdrop-blur-xl",
+          "rounded-full",
+          "ring-1 ring-inset ring-white/20"
+        ]
+      },
+      "parameters": [
+        {
+          "id": "visible",
+          "label": "Visible",
+          "labelZh": "可见",
+          "type": "boolean",
+          "default": true,
+          "trueClasses": "opacity-100",
+          "falseClasses": "opacity-0"
+        }
+      ],
+      "variants": {
+        "default": {
+          "id": "default",
+          "label": "Default",
+          "labelZh": "默认",
+          "classes": []
+        },
+        "accent": {
+          "id": "accent",
+          "label": "Accent",
+          "labelZh": "强调",
+          "classes": [
+            "[&>.fill]:bg-[#007AFF]/60"
+          ]
+        }
+      },
+      "slots": [
+        {
+          "id": "children",
+          "label": "Content",
+          "labelZh": "内容",
+          "required": false,
+          "type": "children"
+        }
+      ],
+      "states": {}
+    },
+    "controlGrid": {
+      "id": "controlGrid",
+      "name": "Control Grid",
+      "nameZh": "控制网格",
+      "description": "iOS Control Center style grid of liquid glass controls",
+      "skeleton": {
+        "element": "div",
+        "baseClasses": [
+          "grid grid-cols-2 gap-3",
+          "p-4",
+          "bg-white/15",
+          "backdrop-blur-3xl backdrop-saturate-150",
+          "rounded-3xl",
+          "border border-white/20",
+          "ring-1 ring-inset ring-white/15"
+        ]
+      },
+      "parameters": [
+        {
+          "id": "visible",
+          "label": "Visible",
+          "labelZh": "可见",
+          "type": "boolean",
+          "default": true,
+          "trueClasses": "opacity-100",
+          "falseClasses": "opacity-0"
+        }
+      ],
+      "variants": {
+        "default": {
+          "id": "default",
+          "label": "Default",
+          "labelZh": "默认",
+          "classes": []
+        }
+      },
+      "slots": [
+        {
+          "id": "children",
+          "label": "Controls",
+          "labelZh": "控制项",
+          "required": true,
+          "type": "children"
+        }
+      ],
+      "states": {}
+    },
+    "controlTile": {
+      "id": "controlTile",
+      "name": "Control Tile",
+      "nameZh": "控制磁贴",
+      "description": "Single control tile for Control Center style grids",
+      "skeleton": {
+        "element": "button",
+        "baseClasses": [
+          "flex flex-col items-center justify-center",
+          "aspect-square",
+          "bg-white/20",
+          "backdrop-blur-xl backdrop-saturate-150",
+          "rounded-2xl",
+          "border border-white/25",
+          "ring-1 ring-inset ring-white/20",
+          "text-white",
+          "transition-all duration-300 ease-out"
+        ]
+      },
+      "parameters": [
+        {
+          "id": "visible",
+          "label": "Visible",
+          "labelZh": "可见",
+          "type": "boolean",
+          "default": true,
+          "trueClasses": "opacity-100",
+          "falseClasses": "opacity-0"
+        }
+      ],
+      "variants": {
+        "default": {
+          "id": "default",
+          "label": "Default",
+          "labelZh": "默认",
+          "classes": []
+        },
+        "active": {
+          "id": "active",
+          "label": "Active",
+          "labelZh": "激活",
+          "classes": [
+            "bg-[#007AFF]/40",
+            "border-[#007AFF]/50",
+            "ring-[#007AFF]/30",
+            "shadow-[0_0_16px_rgba(0,122,255,0.4)]"
+          ]
+        }
+      },
+      "slots": [
+        {
+          "id": "icon",
+          "label": "Icon",
+          "labelZh": "图标",
+          "required": true,
+          "type": "icon"
+        },
+        {
+          "id": "label",
+          "label": "Label",
+          "labelZh": "文字",
+          "required": false,
+          "default": "Control",
+          "type": "text"
+        }
+      ],
+      "states": {
+        "hover": [
+          "hover:bg-white/30",
+          "hover:ring-white/30"
+        ],
+        "active": [
+          "active:scale-[0.95]"
+        ]
+      }
+    }
+  },
+  "readiness": {
+    "styleSlug": "glassmorphism",
+    "source": "curated",
+    "themeModes": [
+      "light",
+      "dark"
+    ],
+    "darkMode": {
+      "support": "partial",
+      "strategy": "explicit-tokens",
+      "guidance": [
+        "Dark glass needs higher surface opacity than light glass to keep text readable.",
+        "Pair translucent panels with solid fallback backgrounds for low-support browsers."
+      ]
+    },
+    "states": {
+      "default": {
+        "support": "complete",
+        "guidance": [
+          "Define a visible default state with semantic tokens, not one-off colors."
+        ]
+      },
+      "hover": {
+        "support": "complete",
+        "guidance": [
+          "Define a visible hover state with semantic tokens, not one-off colors."
+        ]
+      },
+      "focus-visible": {
+        "support": "complete",
+        "guidance": [
+          "Define a visible focus-visible state with semantic tokens, not one-off colors."
+        ]
+      },
+      "active": {
+        "support": "complete",
+        "guidance": [
+          "Define a visible active state with semantic tokens, not one-off colors."
+        ]
+      },
+      "disabled": {
+        "support": "complete",
+        "guidance": [
+          "Define a visible disabled state with semantic tokens, not one-off colors."
+        ]
+      },
+      "loading": {
+        "support": "partial",
+        "guidance": [
+          "Provide a loading state before production use; keep sizing stable across state changes."
+        ]
+      },
+      "skeleton": {
+        "support": "partial",
+        "guidance": [
+          "Provide a skeleton state before production use; keep sizing stable across state changes."
+        ]
+      },
+      "empty": {
+        "support": "partial",
+        "guidance": [
+          "Provide a empty state before production use; keep sizing stable across state changes."
+        ]
+      },
+      "error": {
+        "support": "partial",
+        "guidance": [
+          "Provide a error state before production use; keep sizing stable across state changes."
+        ]
+      },
+      "success": {
+        "support": "partial",
+        "guidance": [
+          "Provide a success state before production use; keep sizing stable across state changes."
+        ]
+      }
+    },
+    "components": {
+      "button": {
+        "states": [
+          "default",
+          "hover",
+          "focus-visible",
+          "active",
+          "disabled",
+          "loading"
+        ],
+        "guidance": [
+          "Keep icon and label positions stable between default and loading states.",
+          "Disabled buttons need lower contrast but must remain readable."
+        ]
+      },
+      "input": {
+        "states": [
+          "default",
+          "hover",
+          "focus-visible",
+          "disabled",
+          "error",
+          "success"
+        ],
+        "guidance": [
+          "Reserve vertical space for helper or error text to avoid layout shift.",
+          "Use focus-visible rings that remain legible against the style background."
+        ]
+      },
+      "card": {
+        "states": [
+          "default",
+          "hover",
+          "focus-visible",
+          "loading",
+          "skeleton",
+          "empty"
+        ],
+        "guidance": [
+          "Card hover should clarify interactivity; static content cards do not need hover lift.",
+          "Skeletons should match the final card rhythm and aspect ratio."
+        ]
+      },
+      "form": {
+        "states": [
+          "default",
+          "focus-visible",
+          "disabled",
+          "loading",
+          "error",
+          "success"
+        ],
+        "guidance": [
+          "Show validation close to the field and include a page-level submit failure message.",
+          "Do not replace form content with a spinner unless the user can still see context."
+        ]
+      },
+      "table": {
+        "states": [
+          "default",
+          "hover",
+          "focus-visible",
+          "loading",
+          "empty",
+          "error"
+        ],
+        "guidance": [
+          "Keep header, density, and horizontal scrolling predictable on mobile.",
+          "Empty and error rows should preserve table structure."
+        ]
+      },
+      "modal": {
+        "states": [
+          "default",
+          "focus-visible",
+          "loading",
+          "error",
+          "success"
+        ],
+        "guidance": [
+          "Trap focus, restore focus on close, and provide Escape plus explicit close controls.",
+          "Avoid long animated entrances; clarity matters more than spectacle."
+        ]
+      },
+      "toast": {
+        "states": [
+          "default",
+          "error",
+          "success"
+        ],
+        "guidance": [
+          "Use polite live-region behavior for non-critical updates.",
+          "Do not rely on color alone for success or error meaning."
+        ]
+      },
+      "empty-state": {
+        "states": [
+          "empty",
+          "loading",
+          "error"
+        ],
+        "guidance": [
+          "Give the user a specific next action, not generic explanatory copy.",
+          "Keep illustrations secondary to the task recovery path."
+        ]
+      }
+    },
+    "motion": {
+      "support": "partial",
+      "duration": "120-220ms",
+      "easing": "cubic-bezier(0.2, 0, 0, 1)",
+      "reducedMotion": "Disable transform-based entrances and preserve opacity-only feedback.",
+      "guidance": [
+        "Use motion for feedback and hierarchy, not decoration.",
+        "Respect prefers-reduced-motion for all non-essential transitions."
+      ]
+    },
+    "accessibility": {
+      "support": "partial",
+      "focus": "Use a 2px visible focus-visible ring with offset from the component edge.",
+      "targetSize": "Interactive controls should be at least 44px tall on touch surfaces.",
+      "aria": "Use native controls first; add ARIA only for composite widgets.",
+      "guidance": [
+        "Check contrast in both light and dark modes.",
+        "Keyboard navigation must cover menus, dialogs, forms, and generated tables."
+      ]
+    },
+    "performance": {
+      "support": "partial",
+      "costs": [
+        "backdrop-filter and large blur radii can hurt scrolling performance on mobile.",
+        "Layered translucent cards increase paint work."
+      ],
+      "guidance": [
+        "Limit backdrop blur to 12-20px and avoid nested glass panels.",
+        "Use transform/opacity animations; do not animate blur values."
+      ]
+    },
+    "promptAddons": [
+      "Use translucent glass surfaces sparingly and include a solid fallback background.",
+      "Keep contrast high enough on every frosted panel in light and dark modes.",
+      "Do not nest multiple backdrop-blur containers."
+    ],
+    "coverage": {
+      "darkMode": 70,
+      "states": 85,
+      "motion": 70,
+      "accessibility": 70,
+      "performance": 70,
+      "overall": 73
+    }
+  },
+  "lintRules": {
+    "schemaVersion": "stylekit-lint-v1",
+    "sources": [
+      "tokens",
+      "curated"
+    ],
+    "forbiddenClasses": [
+      {
+        "className": "rounded-none",
+        "reason": "Use rounded corners (rounded-xl+)",
+        "source": "curated"
+      },
+      {
+        "className": "rounded-sm",
+        "reason": "\"rounded-sm\" is forbidden in Glassmorphism",
+        "source": "curated"
+      },
+      {
+        "className": "rounded",
+        "reason": "Glassmorphism requires large rounded corners (rounded-2xl or rounded-3xl)",
+        "source": "tokens"
+      },
+      {
+        "className": "bg-white",
+        "reason": "Glassmorphism requires translucent backgrounds (bg-white/10)",
+        "source": "curated"
+      },
+      {
+        "className": "bg-black",
+        "reason": "Glassmorphism requires semi-transparent surfaces, not opaque colors",
+        "source": "tokens"
+      },
+      {
+        "className": "bg-gray-100",
+        "reason": "\"bg-gray-100\" is forbidden in this style",
+        "source": "tokens"
+      },
+      {
+        "className": "bg-gray-900",
+        "reason": "\"bg-gray-900\" is forbidden in this style",
+        "source": "tokens"
+      },
+      {
+        "className": "shadow-none",
+        "reason": "\"shadow-none\" is forbidden in this style",
+        "source": "tokens"
+      },
+      {
+        "className": "backdrop-blur-sm",
+        "reason": "Glassmorphism requires high blur (backdrop-blur-[40px] or higher)",
+        "source": "tokens"
+      },
+      {
+        "className": "backdrop-blur",
+        "reason": "Glassmorphism requires high blur (backdrop-blur-[40px] or higher)",
+        "source": "tokens"
+      },
+      {
+        "className": "duration-100",
+        "reason": "Glassmorphism uses fluid animations (duration-500 with spring easing)",
+        "source": "tokens"
+      },
+      {
+        "className": "duration-150",
+        "reason": "Glassmorphism uses fluid animations (duration-500 with spring easing)",
+        "source": "tokens"
+      },
+      {
+        "className": "border-black",
+        "reason": "Use subtle white borders (border-white/20)",
+        "source": "curated"
+      },
+      {
+        "className": "border-gray-500",
+        "reason": "\"border-gray-500\" is forbidden in this style",
+        "source": "tokens"
+      },
+      {
+        "className": "from-indigo-600",
+        "reason": "The purple-pink AI gradient is the exact cliche this style rejects; use deep night scenes with light wells",
+        "source": "tokens"
+      },
+      {
+        "className": "via-purple-600",
+        "reason": "The purple-pink AI gradient is the exact cliche this style rejects; use deep night scenes with light wells",
+        "source": "tokens"
+      },
+      {
+        "className": "to-pink-500",
+        "reason": "The purple-pink AI gradient is the exact cliche this style rejects; use deep night scenes with light wells",
+        "source": "tokens"
+      },
+      {
+        "className": "bg-gray-50",
+        "reason": "\"bg-gray-50\" is forbidden in Glassmorphism",
+        "source": "curated"
+      },
+      {
+        "className": "bg-slate-50",
+        "reason": "\"bg-slate-50\" is forbidden in Glassmorphism",
+        "source": "curated"
+      },
+      {
+        "className": "shadow-[4px_4px_0",
+        "reason": "Use soft shadows, not hard offsets",
+        "source": "curated"
+      },
+      {
+        "className": "border-2",
+        "reason": "\"border-2\" is forbidden in Glassmorphism",
+        "source": "curated"
+      },
+      {
+        "className": "border-4",
+        "reason": "\"border-4\" is forbidden in Glassmorphism",
+        "source": "curated"
+      }
+    ],
+    "forbiddenPatterns": [
+      {
+        "pattern": "^rounded-none",
+        "flags": "",
+        "source": "tokens",
+        "reasons": {
+          "rounded-none": "Glassmorphism requires large rounded corners (rounded-2xl or rounded-3xl)",
+          "rounded-sm": "Glassmorphism requires large rounded corners (rounded-2xl or rounded-3xl)",
+          "rounded": "Glassmorphism requires large rounded corners (rounded-2xl or rounded-3xl)",
+          "bg-white": "Glassmorphism uses semi-transparent surfaces (bg-white/5 to bg-white/12)",
+          "bg-black": "Glassmorphism requires semi-transparent surfaces, not opaque colors",
+          "backdrop-blur-sm": "Glassmorphism requires high blur (backdrop-blur-[40px] or higher)",
+          "backdrop-blur": "Glassmorphism requires high blur (backdrop-blur-[40px] or higher)",
+          "duration-100": "Glassmorphism uses fluid animations (duration-500 with spring easing)",
+          "duration-150": "Glassmorphism uses fluid animations (duration-500 with spring easing)",
+          "border-black": "Glassmorphism uses luminous white borders (border-white/15 to border-white/35)",
+          "from-indigo-600": "The purple-pink AI gradient is the exact cliche this style rejects; use deep night scenes with light wells",
+          "via-purple-600": "The purple-pink AI gradient is the exact cliche this style rejects; use deep night scenes with light wells",
+          "to-pink-500": "The purple-pink AI gradient is the exact cliche this style rejects; use deep night scenes with light wells"
+        }
+      },
+      {
+        "pattern": "^rounded-sm$",
+        "flags": "",
+        "source": "tokens",
+        "reasons": {
+          "rounded-none": "Glassmorphism requires large rounded corners (rounded-2xl or rounded-3xl)",
+          "rounded-sm": "Glassmorphism requires large rounded corners (rounded-2xl or rounded-3xl)",
+          "rounded": "Glassmorphism requires large rounded corners (rounded-2xl or rounded-3xl)",
+          "bg-white": "Glassmorphism uses semi-transparent surfaces (bg-white/5 to bg-white/12)",
+          "bg-black": "Glassmorphism requires semi-transparent surfaces, not opaque colors",
+          "backdrop-blur-sm": "Glassmorphism requires high blur (backdrop-blur-[40px] or higher)",
+          "backdrop-blur": "Glassmorphism requires high blur (backdrop-blur-[40px] or higher)",
+          "duration-100": "Glassmorphism uses fluid animations (duration-500 with spring easing)",
+          "duration-150": "Glassmorphism uses fluid animations (duration-500 with spring easing)",
+          "border-black": "Glassmorphism uses luminous white borders (border-white/15 to border-white/35)",
+          "from-indigo-600": "The purple-pink AI gradient is the exact cliche this style rejects; use deep night scenes with light wells",
+          "via-purple-600": "The purple-pink AI gradient is the exact cliche this style rejects; use deep night scenes with light wells",
+          "to-pink-500": "The purple-pink AI gradient is the exact cliche this style rejects; use deep night scenes with light wells"
+        }
+      },
+      {
+        "pattern": "^rounded$",
+        "flags": "",
+        "source": "tokens",
+        "reasons": {
+          "rounded-none": "Glassmorphism requires large rounded corners (rounded-2xl or rounded-3xl)",
+          "rounded-sm": "Glassmorphism requires large rounded corners (rounded-2xl or rounded-3xl)",
+          "rounded": "Glassmorphism requires large rounded corners (rounded-2xl or rounded-3xl)",
+          "bg-white": "Glassmorphism uses semi-transparent surfaces (bg-white/5 to bg-white/12)",
+          "bg-black": "Glassmorphism requires semi-transparent surfaces, not opaque colors",
+          "backdrop-blur-sm": "Glassmorphism requires high blur (backdrop-blur-[40px] or higher)",
+          "backdrop-blur": "Glassmorphism requires high blur (backdrop-blur-[40px] or higher)",
+          "duration-100": "Glassmorphism uses fluid animations (duration-500 with spring easing)",
+          "duration-150": "Glassmorphism uses fluid animations (duration-500 with spring easing)",
+          "border-black": "Glassmorphism uses luminous white borders (border-white/15 to border-white/35)",
+          "from-indigo-600": "The purple-pink AI gradient is the exact cliche this style rejects; use deep night scenes with light wells",
+          "via-purple-600": "The purple-pink AI gradient is the exact cliche this style rejects; use deep night scenes with light wells",
+          "to-pink-500": "The purple-pink AI gradient is the exact cliche this style rejects; use deep night scenes with light wells"
+        }
+      },
+      {
+        "pattern": "^bg-(?!white\\/|gradient|\\[|transparent)",
+        "flags": "",
+        "source": "tokens",
+        "reasons": {
+          "rounded-none": "Glassmorphism requires large rounded corners (rounded-2xl or rounded-3xl)",
+          "rounded-sm": "Glassmorphism requires large rounded corners (rounded-2xl or rounded-3xl)",
+          "rounded": "Glassmorphism requires large rounded corners (rounded-2xl or rounded-3xl)",
+          "bg-white": "Glassmorphism uses semi-transparent surfaces (bg-white/5 to bg-white/12)",
+          "bg-black": "Glassmorphism requires semi-transparent surfaces, not opaque colors",
+          "backdrop-blur-sm": "Glassmorphism requires high blur (backdrop-blur-[40px] or higher)",
+          "backdrop-blur": "Glassmorphism requires high blur (backdrop-blur-[40px] or higher)",
+          "duration-100": "Glassmorphism uses fluid animations (duration-500 with spring easing)",
+          "duration-150": "Glassmorphism uses fluid animations (duration-500 with spring easing)",
+          "border-black": "Glassmorphism uses luminous white borders (border-white/15 to border-white/35)",
+          "from-indigo-600": "The purple-pink AI gradient is the exact cliche this style rejects; use deep night scenes with light wells",
+          "via-purple-600": "The purple-pink AI gradient is the exact cliche this style rejects; use deep night scenes with light wells",
+          "to-pink-500": "The purple-pink AI gradient is the exact cliche this style rejects; use deep night scenes with light wells"
+        }
+      },
+      {
+        "pattern": "^border-(?!white\\/|\\[)",
+        "flags": "",
+        "source": "tokens",
+        "reasons": {
+          "rounded-none": "Glassmorphism requires large rounded corners (rounded-2xl or rounded-3xl)",
+          "rounded-sm": "Glassmorphism requires large rounded corners (rounded-2xl or rounded-3xl)",
+          "rounded": "Glassmorphism requires large rounded corners (rounded-2xl or rounded-3xl)",
+          "bg-white": "Glassmorphism uses semi-transparent surfaces (bg-white/5 to bg-white/12)",
+          "bg-black": "Glassmorphism requires semi-transparent surfaces, not opaque colors",
+          "backdrop-blur-sm": "Glassmorphism requires high blur (backdrop-blur-[40px] or higher)",
+          "backdrop-blur": "Glassmorphism requires high blur (backdrop-blur-[40px] or higher)",
+          "duration-100": "Glassmorphism uses fluid animations (duration-500 with spring easing)",
+          "duration-150": "Glassmorphism uses fluid animations (duration-500 with spring easing)",
+          "border-black": "Glassmorphism uses luminous white borders (border-white/15 to border-white/35)",
+          "from-indigo-600": "The purple-pink AI gradient is the exact cliche this style rejects; use deep night scenes with light wells",
+          "via-purple-600": "The purple-pink AI gradient is the exact cliche this style rejects; use deep night scenes with light wells",
+          "to-pink-500": "The purple-pink AI gradient is the exact cliche this style rejects; use deep night scenes with light wells"
+        }
+      },
+      {
+        "pattern": "^backdrop-blur$",
+        "flags": "",
+        "source": "tokens",
+        "reasons": {
+          "rounded-none": "Glassmorphism requires large rounded corners (rounded-2xl or rounded-3xl)",
+          "rounded-sm": "Glassmorphism requires large rounded corners (rounded-2xl or rounded-3xl)",
+          "rounded": "Glassmorphism requires large rounded corners (rounded-2xl or rounded-3xl)",
+          "bg-white": "Glassmorphism uses semi-transparent surfaces (bg-white/5 to bg-white/12)",
+          "bg-black": "Glassmorphism requires semi-transparent surfaces, not opaque colors",
+          "backdrop-blur-sm": "Glassmorphism requires high blur (backdrop-blur-[40px] or higher)",
+          "backdrop-blur": "Glassmorphism requires high blur (backdrop-blur-[40px] or higher)",
+          "duration-100": "Glassmorphism uses fluid animations (duration-500 with spring easing)",
+          "duration-150": "Glassmorphism uses fluid animations (duration-500 with spring easing)",
+          "border-black": "Glassmorphism uses luminous white borders (border-white/15 to border-white/35)",
+          "from-indigo-600": "The purple-pink AI gradient is the exact cliche this style rejects; use deep night scenes with light wells",
+          "via-purple-600": "The purple-pink AI gradient is the exact cliche this style rejects; use deep night scenes with light wells",
+          "to-pink-500": "The purple-pink AI gradient is the exact cliche this style rejects; use deep night scenes with light wells"
+        }
+      },
+      {
+        "pattern": "^backdrop-blur-sm$",
+        "flags": "",
+        "source": "tokens",
+        "reasons": {
+          "rounded-none": "Glassmorphism requires large rounded corners (rounded-2xl or rounded-3xl)",
+          "rounded-sm": "Glassmorphism requires large rounded corners (rounded-2xl or rounded-3xl)",
+          "rounded": "Glassmorphism requires large rounded corners (rounded-2xl or rounded-3xl)",
+          "bg-white": "Glassmorphism uses semi-transparent surfaces (bg-white/5 to bg-white/12)",
+          "bg-black": "Glassmorphism requires semi-transparent surfaces, not opaque colors",
+          "backdrop-blur-sm": "Glassmorphism requires high blur (backdrop-blur-[40px] or higher)",
+          "backdrop-blur": "Glassmorphism requires high blur (backdrop-blur-[40px] or higher)",
+          "duration-100": "Glassmorphism uses fluid animations (duration-500 with spring easing)",
+          "duration-150": "Glassmorphism uses fluid animations (duration-500 with spring easing)",
+          "border-black": "Glassmorphism uses luminous white borders (border-white/15 to border-white/35)",
+          "from-indigo-600": "The purple-pink AI gradient is the exact cliche this style rejects; use deep night scenes with light wells",
+          "via-purple-600": "The purple-pink AI gradient is the exact cliche this style rejects; use deep night scenes with light wells",
+          "to-pink-500": "The purple-pink AI gradient is the exact cliche this style rejects; use deep night scenes with light wells"
+        }
+      },
+      {
+        "pattern": "^duration-(100|150)$",
+        "flags": "",
+        "source": "tokens",
+        "reasons": {
+          "rounded-none": "Glassmorphism requires large rounded corners (rounded-2xl or rounded-3xl)",
+          "rounded-sm": "Glassmorphism requires large rounded corners (rounded-2xl or rounded-3xl)",
+          "rounded": "Glassmorphism requires large rounded corners (rounded-2xl or rounded-3xl)",
+          "bg-white": "Glassmorphism uses semi-transparent surfaces (bg-white/5 to bg-white/12)",
+          "bg-black": "Glassmorphism requires semi-transparent surfaces, not opaque colors",
+          "backdrop-blur-sm": "Glassmorphism requires high blur (backdrop-blur-[40px] or higher)",
+          "backdrop-blur": "Glassmorphism requires high blur (backdrop-blur-[40px] or higher)",
+          "duration-100": "Glassmorphism uses fluid animations (duration-500 with spring easing)",
+          "duration-150": "Glassmorphism uses fluid animations (duration-500 with spring easing)",
+          "border-black": "Glassmorphism uses luminous white borders (border-white/15 to border-white/35)",
+          "from-indigo-600": "The purple-pink AI gradient is the exact cliche this style rejects; use deep night scenes with light wells",
+          "via-purple-600": "The purple-pink AI gradient is the exact cliche this style rejects; use deep night scenes with light wells",
+          "to-pink-500": "The purple-pink AI gradient is the exact cliche this style rejects; use deep night scenes with light wells"
+        }
+      },
+      {
+        "pattern": "bg-white$",
+        "flags": "",
+        "source": "curated",
+        "reasons": {
+          "bg-white": "Glassmorphism requires translucent backgrounds (bg-white/10)",
+          "rounded-none": "Use rounded corners (rounded-xl+)",
+          "shadow-[4px_4px_0": "Use soft shadows, not hard offsets",
+          "border-black": "Use subtle white borders (border-white/20)"
+        }
+      },
+      {
+        "pattern": "bg-gray-[1-3]00$",
+        "flags": "",
+        "source": "curated",
+        "reasons": {
+          "bg-white": "Glassmorphism requires translucent backgrounds (bg-white/10)",
+          "rounded-none": "Use rounded corners (rounded-xl+)",
+          "shadow-[4px_4px_0": "Use soft shadows, not hard offsets",
+          "border-black": "Use subtle white borders (border-white/20)"
+        }
+      },
+      {
+        "pattern": "bg-slate-[1-3]00$",
+        "flags": "",
+        "source": "curated",
+        "reasons": {
+          "bg-white": "Glassmorphism requires translucent backgrounds (bg-white/10)",
+          "rounded-none": "Use rounded corners (rounded-xl+)",
+          "shadow-[4px_4px_0": "Use soft shadows, not hard offsets",
+          "border-black": "Use subtle white borders (border-white/20)"
+        }
+      },
+      {
+        "pattern": "rounded-none",
+        "flags": "",
+        "source": "curated",
+        "reasons": {
+          "bg-white": "Glassmorphism requires translucent backgrounds (bg-white/10)",
+          "rounded-none": "Use rounded corners (rounded-xl+)",
+          "shadow-[4px_4px_0": "Use soft shadows, not hard offsets",
+          "border-black": "Use subtle white borders (border-white/20)"
+        }
+      },
+      {
+        "pattern": "shadow-\\[\\d+px_\\d+px_0",
+        "flags": "",
+        "source": "curated",
+        "reasons": {
+          "bg-white": "Glassmorphism requires translucent backgrounds (bg-white/10)",
+          "rounded-none": "Use rounded corners (rounded-xl+)",
+          "shadow-[4px_4px_0": "Use soft shadows, not hard offsets",
+          "border-black": "Use subtle white borders (border-white/20)"
+        }
+      }
+    ],
+    "required": {
+      "button": {
+        "classes": [
+          "backdrop-blur-lg",
+          "bg-white/10",
+          "border",
+          "border-white/20",
+          "rounded-xl"
+        ],
+        "source": "curated"
+      },
+      "card": {
+        "classes": [
+          "backdrop-blur-xl",
+          "bg-white/10",
+          "border",
+          "border-white/20",
+          "rounded-2xl"
+        ],
+        "source": "curated"
+      },
+      "input": {
+        "classes": [
+          "bg-white/6",
+          "backdrop-blur-[40px]",
+          "backdrop-saturate-[180%]",
+          "border",
+          "border-white/15",
+          "rounded-2xl",
+          "text-white",
+          "placeholder-white/35",
+          "shadow-[inset_0_1px_0_rgba(255,255,255,0.15),inset_0_-1px_0_rgba(2,6,16,0.3)]",
+          "focus:outline-none",
+          "focus:border-white/35",
+          "focus:bg-white/10",
+          "focus:shadow-[0_0_0_3px_rgba(228,184,99,0.15),inset_0_1px_0_rgba(255,255,255,0.25)]",
+          "transition-all",
+          "duration-500",
+          "ease-[cubic-bezier(0.16,1,0.3,1)]"
+        ],
+        "source": "tokens"
+      }
+    },
+    "exempt": [
+      "bg-white/10",
+      "backdrop-blur-[40px]",
+      "backdrop-saturate-[180%]",
+      "border",
+      "border-white/20",
+      "rounded-2xl",
+      "text-white",
+      "shadow-[0_4px_16px_rgba(3,7,18,0.45),inset_0_1px_0_rgba(255,255,255,0.25),inset_0_-1px_0_rgba(2,6,16,0.3)]",
+      "bg-white/15",
+      "border-white/35",
+      "shadow-[0_10px_32px_rgba(3,7,18,0.55),inset_0_1px_0_rgba(255,255,255,0.35)]",
+      "-translate-y-0.5",
+      "transition-all",
+      "duration-500",
+      "ease-[cubic-bezier(0.16,1,0.3,1)]",
+      "bg-white/8",
+      "backdrop-blur-[60px]",
+      "border-white/15",
+      "rounded-3xl",
+      "shadow-[0_16px_40px_rgba(3,7,18,0.5),inset_0_1px_0_rgba(255,255,255,0.22),inset_0_-1px_0_rgba(2,6,16,0.35)]",
+      "[background-image:linear-gradient(to_bottom,rgba(255,255,255,0.12),transparent_50%)]",
+      "bg-white/6",
+      "placeholder-white/35",
+      "shadow-[inset_0_1px_0_rgba(255,255,255,0.15),inset_0_-1px_0_rgba(2,6,16,0.3)]",
+      "outline-none",
+      "shadow-[0_0_0_3px_rgba(228,184,99,0.15),inset_0_1px_0_rgba(255,255,255,0.25)]",
+      "backdrop-blur-lg",
+      "rounded-xl",
+      "backdrop-blur-xl"
+    ],
+    "unsupportedRules": [],
+    "recommended": {
+      "borderRadius": "rounded-xl or rounded-2xl",
+      "shadow": "shadow-xl shadow-black/10",
+      "transition": "transition-all duration-300",
+      "spacing": "p-6 md:p-8"
+    }
+  },
+  "provenance": {
+    "source": "static",
+    "contentHash": "fnv1a32:b9819946",
+    "url": "https://www.stylekit.top/api/styles/glassmorphism/brief"
+  },
+  "_stylekitSource": {
+    "kind": "http-api",
+    "contract": "stylekit-brief-v1",
+    "url": "https://www.stylekit.top/api/styles/glassmorphism/brief",
+    "degraded": false
+  }
+}

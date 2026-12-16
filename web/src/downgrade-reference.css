@@ -1,0 +1,173 @@
+/* Historical transfer cases: the searchable table is the primary reading surface. */
+.downgrade-page {
+  width: 100%;
+  max-width: 1120px;
+  min-width: 0;
+  margin: 0 auto;
+}
+
+.downgrade-page > * { min-width: 0; }
+.downgrade-heading { align-items: flex-end; margin-bottom: 25px; }
+.downgrade-heading > div { min-width: 0; }
+.downgrade-heading h1 { font-size: clamp(27px, 3.4vw, 34px); line-height: 1.45; }
+.downgrade-heading p { max-width: 64ch; line-height: 1.9; }
+.downgrade-heading > a { flex-shrink: 0; min-height: 40px; }
+
+.downgrade-notice {
+  padding: 24px 28px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--panel-solid);
+}
+
+.downgrade-notice h2 { margin: 0 0 12px; font-size: 17px; line-height: 1.6; }
+.downgrade-threshold { max-width: 76ch; font-size: 14px; line-height: 1.95; }
+.downgrade-threshold strong { font-size: inherit; font-weight: 600; color: var(--ink); }
+.downgrade-cautions { margin: 14px 0 0; padding-left: 19px; color: var(--muted); }
+.downgrade-cautions li { max-width: 80ch; padding-left: 3px; font-size: 12px; line-height: 1.95; }
+.downgrade-cautions li + li { margin-top: 6px; }
+.downgrade-cautions strong { color: var(--ink); font-weight: 500; }
+.downgrade-policy-links { display: flex; flex-wrap: wrap; gap: 8px 21px; margin-top: 15px; }
+.downgrade-policy-links a { color: var(--brand); font-size: 12px; text-decoration: underline; text-underline-offset: 4px; }
+.downgrade-policy-links a:hover { color: var(--ink); }
+
+.downgrade-data { min-width: 0; padding-top: 34px; }
+.downgrade-data-heading h2 { font-size: 22px; line-height: 1.6; }
+.downgrade-data-heading p { margin-top: 7px; color: var(--muted); font-size: 12px; line-height: 1.9; }
+.downgrade-filters {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1.2fr) minmax(0, 1fr) minmax(105px, .55fr);
+  gap: 15px;
+  margin: 22px 0 0;
+}
+
+.downgrade-filters > label { display: grid; gap: 7px; min-width: 0; color: var(--muted); font-size: 12px; }
+.downgrade-filters input,
+.downgrade-filters select {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--control);
+  color: var(--ink);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.downgrade-filters select { padding-right: 26px; text-overflow: ellipsis; }
+.downgrade-filters input::placeholder { color: var(--muted); opacity: .85; }
+.downgrade-filters :is(input, select):hover { border-color: color-mix(in srgb, var(--brand) 55%, var(--line)); }
+.downgrade-options { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px 20px; margin-top: 10px; }
+.downgrade-options .checkbox { display: inline-flex; gap: 9px; align-items: center; min-height: 44px; min-width: 0; color: var(--ink); font-size: 12px; cursor: pointer; }
+.downgrade-options .checkbox input { width: 17px; height: 17px; }
+.downgrade-options .text-link { min-height: 40px; padding: 4px 0; font-size: 12px; }
+.downgrade-results-meta { margin: 17px 0 12px; }
+.downgrade-results-meta p { max-width: 80ch; font-size: 12px; line-height: 1.8; }
+.downgrade-results-meta #downgrade-caption { color: var(--ink); }
+.downgrade-results-meta #downgrade-caption strong { font-weight: 600; font-variant-numeric: tabular-nums; }
+.downgrade-results-meta .downgrade-history-note { margin-top: 5px; color: var(--muted); font-size: 11px; }
+
+.downgrade-table {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  margin-bottom: 0;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--panel-solid);
+  box-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+.downgrade-table table { width: 100%; min-width: 650px; table-layout: fixed; font-size: 13px; }
+.downgrade-table thead { background: var(--soft); }
+.downgrade-table th { padding: 12px 18px; color: var(--muted); font-size: 11px; font-weight: 500; }
+.downgrade-table td { padding: 13px 18px; color: var(--ink); font-size: 13px; line-height: 1.8; vertical-align: middle; overflow-wrap: anywhere; }
+.downgrade-table :is(th, td):first-child { width: 85px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.downgrade-table :is(th, td):last-child { width: 143px; text-align: right; font-variant-numeric: tabular-nums; }
+.downgrade-table td:last-child { color: var(--brand); font-weight: 500; white-space: nowrap; }
+.downgrade-table td > strong { max-width: none; font-size: inherit; font-weight: 500; }
+.downgrade-table td > small { max-width: 100%; color: var(--muted); font-size: 10px; line-height: 1.7; }
+.downgrade-table tbody tr:hover { background: color-mix(in srgb, var(--soft) 65%, transparent); }
+.downgrade-table td[colspan] { height: 128px; padding: 25px; color: var(--muted); text-align: center; font-size: 13px; font-weight: 400; white-space: normal; }
+
+.downgrade-pagination { display: flex; align-items: center; justify-content: space-between; gap: 15px; margin-top: 15px; }
+.downgrade-pagination[hidden] { display: none; }
+.downgrade-pagination button { min-height: 42px; padding: 9px 16px; border: 1px solid var(--line); border-radius: 10px; background: var(--control); color: var(--ink); font-size: 12px; }
+.downgrade-pagination button:hover:not(:disabled) { border-color: var(--brand); color: var(--brand); background: var(--soft); }
+.downgrade-pagination button:disabled { cursor: default; background: var(--soft); color: var(--muted); border-style: solid; opacity: .65; }
+.downgrade-pagination p { color: var(--muted); font-size: 12px; text-align: center; font-variant-numeric: tabular-nums; }
+.downgrade-method { max-width: 84ch; margin-top: 25px; padding-top: 17px; border-top: 1px solid var(--line); color: var(--muted); font-size: 11px; line-height: 1.95; }
+
+.downgrade-compare-entry { display: inline-flex; align-items: center; gap: 8px; max-width: 100%; min-height: 40px; padding: 5px 0; color: var(--brand); font-size: 12px; line-height: 1.8; text-align: left; text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 4px; overflow-wrap: anywhere; }
+.downgrade-compare-entry:hover { color: var(--ink); text-decoration-color: currentColor; }
+.downgrade-compare-entry svg { width: 16px; height: 16px; }
+.downgrade-page :is(a, button, input, select):focus-visible,
+.downgrade-table:focus-visible,
+.downgrade-compare-entry:focus-visible { outline: 2px solid var(--brand); outline-offset: 3px; }
+
+@media (max-width: 850px) {
+  .downgrade-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .downgrade-notice { padding: 22px 24px; }
+}
+
+@media (max-width: 600px) {
+  .downgrade-heading { margin-bottom: 21px; }
+  .downgrade-heading p { font-size: 12px; }
+  .downgrade-heading > a { margin-top: 12px; }
+  .downgrade-notice { padding: 19px 18px; border-radius: 13px; }
+  .downgrade-notice h2 { font-size: 16px; }
+  .downgrade-threshold { font-size: 13px; line-height: 1.95; }
+  .downgrade-cautions { padding-left: 17px; }
+  .downgrade-cautions li { font-size: 11px; }
+  .downgrade-policy-links { gap: 8px 16px; }
+  .downgrade-policy-links a { font-size: 11px; }
+  .downgrade-data { padding-top: 28px; }
+  .downgrade-data-heading h2 { font-size: 20px; }
+  .downgrade-filters { gap: 13px; margin-top: 18px; }
+  .downgrade-filters > label:nth-child(-n + 2) { grid-column: 1 / -1; }
+  .downgrade-filters > label { font-size: 11px; }
+  .downgrade-filters :is(input, select) { min-height: 44px; font-size: 12px; }
+  .downgrade-options { gap: 4px 14px; margin-top: 8px; }
+  .downgrade-options .checkbox { font-size: 11px; }
+  .downgrade-options .text-link { font-size: 11px; }
+  .downgrade-results-meta { margin-top: 13px; }
+  .downgrade-results-meta p { font-size: 11px; }
+  .downgrade-results-meta .downgrade-history-note { font-size: 10px; }
+  .downgrade-table { border-radius: 12px; }
+  .downgrade-table table { min-width: 590px; }
+  .downgrade-table th { padding: 11px 13px; font-size: 10px; }
+  .downgrade-table td { padding: 12px 13px; font-size: 12px; }
+  .downgrade-table :is(th, td):first-child { width: 68px; }
+  .downgrade-table :is(th, td):last-child { width: 126px; }
+  .downgrade-pagination { gap: 9px; margin-top: 13px; }
+  .downgrade-pagination button { padding: 9px 12px; font-size: 11px; }
+  .downgrade-pagination p { font-size: 11px; }
+  .downgrade-method { margin-top: 22px; font-size: 10px; }
+  .downgrade-compare-entry { font-size: 11px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .downgrade-page :is(a, button, input, select),
+  .downgrade-compare-entry { transition: none; }
+}
+
+@media print {
+  .downgrade-heading > a,
+  .downgrade-filters,
+  .downgrade-options,
+  .downgrade-pagination,
+  .downgrade-compare-entry { display: none !important; }
+  .downgrade-notice,
+  .downgrade-table { background: #fff; border-color: #aaa; color: #000; border-radius: 0; }
+  .downgrade-table { overflow: visible; }
+  .downgrade-table table { min-width: 0; }
+  .downgrade-table :is(th, td) { padding: 7px 9px; color: #000; }
+}
