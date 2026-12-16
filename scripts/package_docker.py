@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 NAME = "ujs-transfer-guide-docker-20261023"
 SELECTION = [
     "Dockerfile", "compose.yaml", ".dockerignore", ".gitignore", ".env.example",
-    "README.md", "主题赛要求.md", "docs/packaging-preparation.md", "docs/docker-delivery.md",
+    "README.md", "docs/packaging-preparation.md", "docs/docker-delivery.md",
     "pyfa_json", "web/package.json", "web/server.mjs", "web/README.md",
     "web/.env.example", "web/.gitignore", "web/src", "web/internal", "web/scripts",
     "web/tests", "web/public", "scripts/package_docker.py",

@@ -1,6 +1,6 @@
 # 江大转专业指北：Docker Compose 交付说明
 
-交付版本：2026-10-23。项目按《主题赛要求.md》采用 Docker Compose 交付，提供可重新构建的源码和 Linux amd64 离线镜像。解压后的启动方法见 [Docker 运行指南](docker-delivery.md)。
+交付版本：2026-10-23。项目按赛事要求采用 Docker Compose 交付，提供可重新构建的源码和 Linux amd64 离线镜像。解压后的启动方法见 [Docker 运行指南](docker-delivery.md)。
 
 ## 交付物
 

@@ -82,7 +82,7 @@ for (const file of sourceFiles) {
 }
 if (outOfDateSource.length) warnings.push({ code: 'PREVIEW_NEEDS_REBUILD', message: '本地预览构建与源码不一致；本次不重建，正式交付由 Docker 构建源码。', files: outOfDateSource });
 
-const sourceSelection = ['Dockerfile', 'compose.yaml', '.dockerignore', '.gitignore', '.env.example', 'README.md', '主题赛要求.md', 'docs/packaging-preparation.md', 'docs/docker-delivery.md', 'scripts/package_docker.py', 'pyfa_json', 'web/package.json', 'web/server.mjs', 'web/README.md', 'web/.env.example', 'web/.gitignore', 'web/src', 'web/internal', 'web/scripts', 'web/tests', 'web/public'];
+const sourceSelection = ['Dockerfile', 'compose.yaml', '.dockerignore', '.gitignore', '.env.example', 'README.md', 'docs/packaging-preparation.md', 'docs/docker-delivery.md', 'scripts/package_docker.py', 'pyfa_json', 'web/package.json', 'web/server.mjs', 'web/README.md', 'web/.env.example', 'web/.gitignore', 'web/src', 'web/internal', 'web/scripts', 'web/tests', 'web/public'];
 let selectedFiles = [], selectedBytes = 0;
 for (const selection of sourceSelection) {
   const full = path.join(root, selection);
